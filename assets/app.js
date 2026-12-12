@@ -20,9 +20,20 @@
     nav.classList.toggle("is-open", open);
     burger.setAttribute("aria-expanded", String(open));
     burger.setAttribute("aria-label", open ? "关闭菜单" : "打开菜单");
+    document.body.classList.toggle("is-locked", open && sheetHidden());
   };
-  burger.addEventListener("click", () => setMenu(!nav.classList.contains("is-open")));
+  const sheetHidden = () => !document.getElementById("brandSheet") || document.getElementById("brandSheet").hidden;
+  burger.addEventListener("click", (e) => {
+    e.stopPropagation();
+    setMenu(!nav.classList.contains("is-open"));
+  });
   navLinks.forEach((a) => a.addEventListener("click", () => setMenu(false)));
+  document.addEventListener("click", (e) => {
+    if (nav.classList.contains("is-open") && !nav.contains(e.target)) setMenu(false);
+  });
+  window.addEventListener("resize", () => {
+    if (window.innerWidth > 733) setMenu(false);
+  });
 
   const spied = navLinks
     .map((a) => ({ a, sec: document.getElementById(a.getAttribute("href").slice(1)) }))
@@ -32,7 +43,12 @@
       (entries) => {
         entries.forEach((e) => {
           if (!e.isIntersecting) return;
-          navLinks.forEach((a) => a.classList.toggle("is-active", a.getAttribute("href") === "#" + e.target.id));
+          navLinks.forEach((a) => {
+            const on = a.getAttribute("href") === "#" + e.target.id;
+            a.classList.toggle("is-active", on);
+            if (on) a.setAttribute("aria-current", "true");
+            else a.removeAttribute("aria-current");
+          });
         });
       },
       { rootMargin: "-40% 0px -55% 0px" }
@@ -75,8 +91,13 @@
   $$(".brand-card-img, .tile--photo img, .sheet-hero img").forEach((img) => {
     const owner = img.closest(".brand-card, .tile, .sheet-hero");
     const fail = () => owner && owner.classList.add("is-noimg");
+    const loaded = () => img.classList.add("is-loaded");
+    img.addEventListener("load", loaded);
     img.addEventListener("error", fail);
-    if (img.complete && img.naturalWidth === 0) fail();
+    // a lazy image that has not been requested yet is also "complete" with size 0 — only treat
+    // a completed request (currentSrc set) as broken
+    if (img.complete && img.naturalWidth > 0) loaded();
+    else if (img.complete && img.currentSrc && img.naturalWidth === 0) fail();
   });
 
   /* ---------- brand filter chips ---------- */
@@ -139,6 +160,11 @@
   let opener = null;
   let hashSetInPage = false;
   let current = null;
+  const order = brands.map((b) => b.slug);
+  const main = document.querySelector("main");
+  const footer = document.querySelector("footer");
+  const prevBtn = $("#sheetPrev");
+  const nextBtn = $("#sheetNext");
 
   const STATUS = {
     live: { label: "1:1 复刻", cls: "pill--blue" },
@@ -198,21 +224,34 @@
       </div>`;
   }
 
-  function show(slug, viaPage) {
+  function show(slug, viaPage, focusEl) {
     const b = bySlug[slug];
     if (!b) return;
     current = slug;
     body.innerHTML = render(b);
+    body.scrollTop = 0;
     sheet.hidden = false;
     document.body.classList.add("is-locked");
+    if (main) main.inert = true;
+    if (footer) footer.inert = true;
     if (viaPage) hashSetInPage = true;
-    dialog.scrollTop = 0;
-    $(".sheet-close", sheet).focus();
+    (focusEl || $(".sheet-close", sheet)).focus();
   }
+  function step(dir, focusEl) {
+    const i = order.indexOf(current);
+    if (i < 0) return;
+    const next = order[(i + dir + order.length) % order.length];
+    history.replaceState(null, "", "#brand-" + next);
+    show(next, true, focusEl);
+  }
+  prevBtn.addEventListener("click", (e) => step(-1, e.currentTarget));
+  nextBtn.addEventListener("click", (e) => step(1, e.currentTarget));
   function hide() {
     if (sheet.hidden) return;
     sheet.hidden = true;
-    document.body.classList.remove("is-locked");
+    if (!nav.classList.contains("is-open")) document.body.classList.remove("is-locked");
+    if (main) main.inert = false;
+    if (footer) footer.inert = false;
     current = null;
     hashSetInPage = false;
     if (opener) {
@@ -257,6 +296,9 @@
     }
     if (e.key === "Escape") {
       close();
+    } else if (e.key === "ArrowLeft" || e.key === "ArrowRight") {
+      e.preventDefault();
+      step(e.key === "ArrowLeft" ? -1 : 1, e.key === "ArrowLeft" ? prevBtn : nextBtn);
     } else if (e.key === "Tab") {
       const focusable = $$("a[href], button", dialog).filter((el) => !el.hidden);
       const first = focusable[0];

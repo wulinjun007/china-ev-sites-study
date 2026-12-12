@@ -15,7 +15,27 @@
     <p class="viewer-title"><strong>蔚来</strong><span>1:1 复刻预览</span></p>
     <div class="viewer-actions"><a class="" href="https://www.nio.cn/" target="_blank" rel="noopener noreferrer">官网<svg class="arrow" viewBox="0 0 14 14" aria-hidden="true"><path d="M3.2 10.8 10.8 3.2M4.6 3.2h6.2v6.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="../replica/nio/index.html" target="_blank" rel="noopener noreferrer">新窗口打开<svg class="arrow" viewBox="0 0 14 14" aria-hidden="true"><path d="M3.2 10.8 10.8 3.2M4.6 3.2h6.2v6.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
   </header>
-  <iframe class="viewer-frame" src="../replica/nio/index.html" title="蔚来官网首页复刻预览" allow="autoplay; fullscreen"></iframe>
-  <p class="viewer-note">非官方复刻，仅供设计研究；素材外链自品牌官网，归权利方所有。</p>
+  <div class="viewer-stage">
+    <div class="viewer-skeleton" id="viewerSkeleton" aria-hidden="true">
+      <span class="viewer-skeleton-bar"></span>
+      <span class="viewer-skeleton-word">蔚来</span>
+    </div>
+    <iframe class="viewer-frame" id="viewerFrame" src="../replica/nio/index.html" title="蔚来官网首页复刻预览" allow="autoplay; fullscreen"></iframe>
+  </div>
+  <p class="viewer-note" id="viewerNote">非官方复刻，仅供设计研究；素材外链自品牌官网，归权利方所有。</p>
+  <script>
+    (function () {
+      var f = document.getElementById("viewerFrame");
+      var s = document.getElementById("viewerSkeleton");
+      var done = function () {
+        document.body.classList.add("is-ready");
+        setTimeout(function () { s && s.remove(); }, 700);
+      };
+      f.addEventListener("load", done);
+      setTimeout(done, 6000); // never keep the skeleton forever on a slow CDN
+      var note = document.getElementById("viewerNote");
+      setTimeout(function () { note && note.classList.add("is-hidden"); }, 9000);
+    })();
+  </script>
 </body>
 </html>

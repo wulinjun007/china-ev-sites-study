@@ -73,6 +73,7 @@ const brandCards = brands
     return `<button type="button" class="brand-card${b.heroImg ? "" : " brand-card--plain"}" data-slug="${b.slug}" data-group="${esc(b.group)}" data-status="${b.replica.status}" aria-haspopup="dialog" aria-label="${esc(b.name)}官网设计档案" style="--tint:${esc(b.tint)}">
         ${img}<span class="brand-card-mark" aria-hidden="true">${esc(b.en)}</span><span class="brand-card-shade"></span>
         <span class="brand-card-badges"><span class="pill ${st.cls}">${st.label}</span></span>
+        <span class="brand-card-hint" aria-hidden="true">查看档案${chevron}</span>
         <span class="brand-card-text"><span class="brand-card-name">${esc(b.name)}<small>${esc(b.en)}</small></span><span class="brand-card-tag">${esc(b.tagline)}</span></span>
       </button>`;
   })
@@ -171,7 +172,23 @@ const index = `<!DOCTYPE html>
   <meta name="description" content="对比亚迪、特斯拉、蔚来、小米等 19 个汽车品牌官网做前端结构提取与 1:1 复刻，整理首屏形态、导航与配色等设计档案，并收录相关 GitHub 开源项目与全球官网参考。非官方设计研究。">
   <meta name="referrer" content="no-referrer">
   <link rel="canonical" href="${SITE_URL}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="汽车官网图鉴">
+  <meta property="og:title" content="汽车官网图鉴 · 19 个品牌官网的设计研究与 1:1 复刻">
+  <meta property="og:description" content="19 个汽车品牌官网的前端结构研究、14 个 1:1 复刻、43 个 GitHub 开源项目与已核验的全球站点。">
+  <meta property="og:url" content="${SITE_URL}">
+  <meta property="og:image" content="${SITE_URL}assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="汽车官网图鉴 · 19 个品牌官网的设计研究">
+  <meta name="twitter:description" content="14 个官网 1:1 复刻、43 个 GitHub 项目、已核验的全球站点。">
+  <meta name="twitter:image" content="${SITE_URL}assets/og.png">
+  <meta name="theme-color" content="#fbfbfd">
+  <meta name="color-scheme" content="light">
   <link rel="icon" href="${favicon}">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://digitalassets.tesla.com" crossorigin>
   <link rel="stylesheet" href="assets/style.css">
   <script>document.documentElement.classList.add("js");</script>
 </head>
@@ -324,6 +341,8 @@ const index = `<!DOCTYPE html>
     <div class="sheet-backdrop" data-close></div>
     <div class="sheet-dialog" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
       <button type="button" class="sheet-close" data-close aria-label="关闭">&#10005;</button>
+      <button type="button" class="sheet-nav sheet-nav--prev" id="sheetPrev" aria-label="上一个品牌">${chevron}</button>
+      <button type="button" class="sheet-nav sheet-nav--next" id="sheetNext" aria-label="下一个品牌">${chevron}</button>
       <div class="sheet-body" id="sheetBody"></div>
     </div>
   </div>
@@ -351,14 +370,64 @@ const viewer = (b) => `<!DOCTYPE html>
     <p class="viewer-title"><strong>${esc(b.name)}</strong><span>1:1 复刻预览</span></p>
     <div class="viewer-actions">${ext(b.url, "官网" + arrow)}<a href="../replica/${b.slug}/index.html" target="_blank" rel="noopener noreferrer">新窗口打开${arrow}</a></div>
   </header>
-  <iframe class="viewer-frame" src="../replica/${b.slug}/index.html" title="${esc(b.name)}官网首页复刻预览" allow="autoplay; fullscreen"></iframe>
-  <p class="viewer-note">非官方复刻，仅供设计研究；素材外链自品牌官网，归权利方所有。</p>
+  <div class="viewer-stage">
+    <div class="viewer-skeleton" id="viewerSkeleton" aria-hidden="true">
+      <span class="viewer-skeleton-bar"></span>
+      <span class="viewer-skeleton-word">${esc(b.name)}</span>
+    </div>
+    <iframe class="viewer-frame" id="viewerFrame" src="../replica/${b.slug}/index.html" title="${esc(b.name)}官网首页复刻预览" allow="autoplay; fullscreen"></iframe>
+  </div>
+  <p class="viewer-note" id="viewerNote">非官方复刻，仅供设计研究；素材外链自品牌官网，归权利方所有。</p>
+  <script>
+    (function () {
+      var f = document.getElementById("viewerFrame");
+      var s = document.getElementById("viewerSkeleton");
+      var done = function () {
+        document.body.classList.add("is-ready");
+        setTimeout(function () { s && s.remove(); }, 700);
+      };
+      f.addEventListener("load", done);
+      setTimeout(done, 6000); // never keep the skeleton forever on a slow CDN
+      var note = document.getElementById("viewerNote");
+      setTimeout(function () { note && note.classList.add("is-hidden"); }, 9000);
+    })();
+  </script>
+</body>
+</html>
+`;
+
+const notFound = `<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>页面不存在 · 汽车官网图鉴</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#fbfbfd">
+  <link rel="icon" href="${favicon}">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <nav class="globalnav" aria-label="站点导航">
+    <div class="globalnav-inner">
+      <a class="globalnav-brand" href="index.html"><span class="globalnav-mark" aria-hidden="true">EV</span>汽车官网图鉴</a>
+      <div class="globalnav-end">${ext(REPO_URL, "GitHub" + arrow, "globalnav-cta")}</div>
+    </div>
+  </nav>
+  <main class="section" style="text-align:center;padding:120px 22px 140px">
+    <p class="eyebrow">404</p>
+    <h1 style="font-size:clamp(40px,6vw,72px);font-weight:600;letter-spacing:-0.02em;line-height:1.08">这个页面不存在。</h1>
+    <p class="section-sub" style="max-width:520px;margin:18px auto 0">链接可能已经失效，或者地址输错了。回到图鉴继续浏览 19 个品牌的官网档案。</p>
+    <p style="margin-top:34px"><a class="btn" href="index.html">回到图鉴</a></p>
+  </main>
+  <footer class="footer"><p class="footer-note" style="text-align:center">非官方设计研究 · 品牌素材归权利方所有</p></footer>
 </body>
 </html>
 `;
 
 /* ---------- write ---------- */
 fs.writeFileSync(path.join(ROOT, "index.html"), index);
+fs.writeFileSync(path.join(ROOT, "404.html"), notFound);
 fs.rmSync(path.join(ROOT, "view"), { recursive: true, force: true });
 fs.mkdirSync(path.join(ROOT, "view"), { recursive: true });
 const missing = [];
