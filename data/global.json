@@ -1,0 +1,45 @@
+{
+  "note": "2026-12-13 逐个实际访问核验的链接：状态码、跳转后的最终地址与页面标题。特斯拉、宝马、沃尔沃、保时捷全球首页等站点拒绝自动化访问，极氪荷兰/瑞典站与零跑国际站在当前网络下无法连接，均未列入。",
+  "verified": "2026-12-13",
+  "unverified": [
+    "www.tesla.com（拒绝自动化访问）",
+    "www.bmw.com（连接超时）",
+    "www.volvocars.com（拒绝自动化访问）",
+    "www.zeekr.nl / www.zeekr.se（当前网络无法连接）",
+    "www.leapmotor.global（当前网络无法连接）"
+  ],
+  "brandGlobal": [
+    { "brand": "byd", "title": "BYD 全球站", "url": "https://www.byd.com/", "region": "全球", "observed": "国内访问跳转至 /cn" },
+    { "brand": "byd", "title": "BYD Europe", "url": "https://www.byd.com/eu", "region": "欧洲", "observed": "Electric Cars, Sedans and SUVs | BYD Europe" },
+    { "brand": "byd", "title": "BYD Australia", "url": "https://www.byd.com/au", "region": "澳大利亚", "observed": "Electric Cars, Sedans and SUVs | BYD Australia" },
+    { "brand": "byd", "title": "BYD Auto Japan", "url": "https://www.byd.com/jp", "region": "日本", "observed": "BYD Auto Japan 株式会社（日语站）" },
+    { "brand": "xiaopeng", "title": "XPENG 全球站", "url": "https://www.xpeng.com/", "region": "全球", "observed": "XPENG – Smart Electric Vehicles, SUVs & MPVs" },
+    { "brand": "xiaopeng", "title": "XPENG Nederland", "url": "https://www.xpeng.com/nl", "region": "荷兰", "observed": "XPENG Nederland" },
+    { "brand": "xiaopeng", "title": "XPENG Deutschland", "url": "https://www.xpeng.com/de", "region": "德国", "observed": "XPENG Deutschland" },
+    { "brand": "zeekr", "title": "Zeekr 国际站", "url": "https://www.zeekr.com/", "region": "国际", "observed": "Digital House of Zeekr" },
+    { "brand": "nio", "title": "NIO 海外站", "url": "https://www.nio.com/", "region": "海外", "observed": "本次核验时自动跳转至 nio.cn" },
+    { "brand": "voyah", "title": "VOYAH 国际站", "url": "https://www.voyah.com/", "region": "国际", "observed": "英文页面" },
+    { "brand": "immotors", "title": "IM Motors 香港站", "url": "https://www.immotors.hk/", "region": "中国香港", "observed": "独立站点" },
+    { "brand": "avatr", "title": "AVATR Global", "url": "https://www.avatr.com/en", "region": "全球", "observed": "AVATR Global | Intelligent Luxury EV Companion" },
+    { "brand": "avatr", "title": "AVATR 香港站", "url": "https://www.avatr.hk/", "region": "中国香港", "observed": "独立站点" },
+    { "brand": "deepal", "title": "DEEPAL Australia", "url": "https://www.deepal.com.au/", "region": "澳大利亚", "observed": "World-Class, Luxury Electric Vehicles | DEEPAL Australia" },
+    { "brand": "changan", "title": "Changan Global", "url": "https://www.globalchangan.com/", "region": "全球", "observed": "Global CHANGAN | New Energy Vehicles & Smart Electric Vehicles" },
+    { "brand": "changan", "title": "Changan Europe", "url": "https://www.changaneurope.com/", "region": "欧洲", "observed": "Home | Changan Europe" }
+  ],
+  "references": [
+    { "title": "Porsche", "url": "https://www.porsche.com/usa/", "observed": "Porsche United States | Official Website" },
+    { "title": "Polestar", "url": "https://www.polestar.com/", "observed": "Polestar – Electric cars | Polestar US" },
+    { "title": "Lucid Motors", "url": "https://www.lucidmotors.com/", "observed": "Home | Lucid Motors" },
+    { "title": "Rivian", "url": "https://www.rivian.com/", "observed": "Rivian: Electric Vehicles Designed For Adventure" },
+    { "title": "Mercedes-Benz", "url": "https://www.mercedes-benz.com/", "observed": "Mercedes-Benz Brand Experience" },
+    { "title": "Audi", "url": "https://www.audi.com/", "observed": "Discover Audi | audi.com" },
+    { "title": "Lotus", "url": "https://www.lotuscars.com/", "observed": "Lotus Cars Official Website" },
+    { "title": "Ferrari", "url": "https://www.ferrari.com/", "observed": "Official Ferrari website" },
+    { "title": "Genesis", "url": "https://www.genesis.com/", "observed": "Luxury SUVs, Sedans and Electric Vehicles | Genesis" }
+  ],
+  "reading": [
+    { "title": "Apple Human Interface Guidelines", "url": "https://developer.apple.com/design/human-interface-guidelines/", "observed": "本站排版、色彩与导航的依据" },
+    { "title": "Apple 官网", "url": "https://www.apple.com/", "observed": "大标题、通栏区块与产品瓷片式排版的参照" },
+    { "title": "Best Automotive Brand Websites 2026", "url": "https://colorwhistle.com/automotive-brand-websites", "observed": "ColorWhistle 的汽车品牌官网盘点" }
+  ]
+}

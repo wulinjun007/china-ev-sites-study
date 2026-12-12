@@ -1,0 +1,713 @@
+{
+ "fetched": "2026-12-13",
+ "projects": [
+  {
+   "category": "replica",
+   "repo": "VadimNotJustDev/TeslaClone",
+   "url": "https://github.com/VadimNotJustDev/TeslaClone",
+   "name": "TeslaClone",
+   "desc": "",
+   "note": "特斯拉官网首页复刻",
+   "stars": 81,
+   "language": "JavaScript",
+   "pushed": "2021-02",
+   "topics": [],
+   "own": false
+  },
+  {
+   "category": "replica",
+   "repo": "rocketseat-content/youtube-clone-tesla-homepage",
+   "url": "https://github.com/rocketseat-content/youtube-clone-tesla-homepage",
+   "name": "youtube-clone-tesla-homepage",
+   "desc": "Tesla Homepage UI Clone",
+   "note": "特斯拉首页 UI 复刻教学项目",
+   "stars": 37,
+   "language": "TypeScript",
+   "pushed": "2020-09",
+   "topics": [
+    "react",
+    "styled-components",
+    "tesla",
+    "typescript",
+    "youtube"
+   ],
+   "own": false
+  },
+  {
+   "category": "replica",
+   "repo": "ksowah/TESLA-CLONE",
+   "url": "https://github.com/ksowah/TESLA-CLONE",
+   "name": "TESLA-CLONE",
+   "desc": "This is a cloned website of the official tesla page built with react js",
+   "note": "React 实现的特斯拉官网复刻",
+   "stars": 33,
+   "language": "JavaScript",
+   "pushed": "2022-03",
+   "topics": [],
+   "own": false
+  },
+  {
+   "category": "replica",
+   "repo": "FryTiger01/Tesla-Website-Clone",
+   "url": "https://github.com/FryTiger01/Tesla-Website-Clone",
+   "name": "Tesla-Website-Clone",
+   "desc": "cloning website tesla for html , css ,  javascript",
+   "note": "原生 HTML / CSS / JS 复刻特斯拉官网",
+   "stars": 11,
+   "language": "HTML",
+   "pushed": "2022-06",
+   "topics": [],
+   "own": false
+  },
+  {
+   "category": "replica",
+   "repo": "KaygNas/su7-webgpu",
+   "url": "https://github.com/KaygNas/su7-webgpu",
+   "name": "su7-webgpu",
+   "desc": "Attempt to replicate xiaomi su7 website",
+   "note": "尝试复刻小米 SU7 官网，基于 WebGPU",
+   "stars": 2,
+   "language": "TypeScript",
+   "pushed": "2024-05",
+   "topics": [],
+   "own": false
+  },
+  {
+   "category": "replica",
+   "repo": "yutianyaonb-66/Xpeng-Automotive",
+   "url": "https://github.com/yutianyaonb-66/Xpeng-Automotive",
+   "name": "Xpeng-Automotive",
+   "desc": "This project is a practice web application that mimics the XPeng Motors official website. It is built using Next.js and demonstrates modern React features, serv",
+   "note": "模仿小鹏官网的练习型 Web 应用",
+   "stars": 1,
+   "language": "TypeScript",
+   "pushed": "2025-09",
+   "topics": [],
+   "own": false
+  },
+  {
+   "category": "replica",
+   "repo": "Luscion/Zeekr-Project-",
+   "url": "https://github.com/Luscion/Zeekr-Project-",
+   "name": "Zeekr-Project-",
+   "desc": "Experimental design for Zeekr EV website",
+   "note": "极氪官网的实验性设计",
+   "stars": 0,
+   "language": "SCSS",
+   "pushed": "2024-10",
+   "topics": [],
+   "own": false
+  },
+  {
+   "category": "replica",
+   "repo": "Eslamraafat1/Car",
+   "url": "https://github.com/Eslamraafat1/Car",
+   "name": "Car",
+   "desc": "Animated car showcase website with scroll-driven effects. Next.js, Three.js, GSAP, Anime.js, Framer Motion and Lenis smooth scrolling.",
+   "note": "Next.js + Three.js 的滚动驱动汽车展示站",
+   "stars": 3,
+   "language": "TypeScript",
+   "pushed": "2026-11",
+   "topics": [
+    "gsap",
+    "nextjs",
+    "react",
+    "threejs"
+   ],
+   "own": false
+  },
+  {
+   "category": "replica",
+   "repo": "bedimcode/landing-page-lamborghini",
+   "url": "https://github.com/bedimcode/landing-page-lamborghini",
+   "name": "landing-page-lamborghini",
+   "desc": "Responsive Car Landing Page HTML CSS And JavaScript",
+   "note": "响应式汽车落地页（HTML / CSS / JS）",
+   "stars": 41,
+   "language": "SCSS",
+   "pushed": "2023-11",
+   "topics": [
+    "landing-page",
+    "landing-page-design",
+    "website-design"
+   ],
+   "own": false
+  },
+  {
+   "category": "replica",
+   "repo": "wulinjun007/zeekr-9x-showroom",
+   "url": "https://github.com/wulinjun007/zeekr-9x-showroom",
+   "name": "zeekr-9x-showroom",
+   "desc": "ZEEKR 9X interactive Three.js showroom: materials, HMI scenarios, model inspection and adaptive rendering",
+   "note": "极氪 9X 交互式 Three.js 展厅（本站作者的项目）",
+   "stars": 1,
+   "language": "TypeScript",
+   "pushed": "2026-09",
+   "topics": [],
+   "own": true
+  },
+  {
+   "category": "3d",
+   "repo": "rendercodeninja/automotive-configurator",
+   "url": "https://github.com/rendercodeninja/automotive-configurator",
+   "name": "automotive-configurator",
+   "desc": "A web demo app for configuring the visual look of a retail car using WebGL rendering. The project was created using ThreeJS WebGL library with model formats in",
+   "note": "WebGL 外观配置演示",
+   "stars": 129,
+   "language": "JavaScript",
+   "pushed": "2024-02",
+   "topics": [
+    "threejs",
+    "webgl",
+    "webpack"
+   ],
+   "own": false
+  },
+  {
+   "category": "3d",
+   "repo": "Prajyot-Desai/AutoVerse",
+   "url": "https://github.com/Prajyot-Desai/AutoVerse",
+   "name": "AutoVerse",
+   "desc": "A premium 3D car showroom and configurator built with React, TypeScript, and Three.js. Explore vehicles, customize colours and options, compare specifications,",
+   "note": "React + TypeScript 的 3D 展厅与配置器",
+   "stars": 25,
+   "language": "TypeScript",
+   "pushed": "2026-11",
+   "topics": [],
+   "own": false
+  },
+  {
+   "category": "3d",
+   "repo": "AlterClassIO/react-car-configurator",
+   "url": "https://github.com/AlterClassIO/react-car-configurator",
+   "name": "react-car-configurator",
+   "desc": "Starter code for the React Hooks course project",
+   "note": "React 课程项目：车辆配置器起始代码",
+   "stars": 30,
+   "language": "JavaScript",
+   "pushed": "2021-03",
+   "topics": [
+    "alterclass",
+    "alterclass-app",
+    "es6",
+    "javascript",
+    "react",
+    "reactjs"
+   ],
+   "own": false
+  },
+  {
+   "category": "3d",
+   "repo": "longtv2222/3D-Car-Viewer",
+   "url": "https://github.com/longtv2222/3D-Car-Viewer",
+   "name": "3D-Car-Viewer",
+   "desc": "A React app for viewing 3D cars and changing cars colors!",
+   "note": "React 3D 看车与换色",
+   "stars": 22,
+   "language": "TypeScript",
+   "pushed": "2026-03",
+   "topics": [
+    "aws-cdk",
+    "react",
+    "s3-website",
+    "threejs"
+   ],
+   "own": false
+  },
+  {
+   "category": "3d",
+   "repo": "droduit/react-audi-configurator",
+   "url": "https://github.com/droduit/react-audi-configurator",
+   "name": "react-audi-configurator",
+   "desc": "React app to configure Audi cars in a wink. Distinguish clearly the differences between colors and options",
+   "note": "React 奥迪车型配置器",
+   "stars": 8,
+   "language": "JavaScript",
+   "pushed": "2020-10",
+   "topics": [
+    "audi",
+    "automobile",
+    "car",
+    "configurator",
+    "q3",
+    "react"
+   ],
+   "own": false
+  },
+  {
+   "category": "3d",
+   "repo": "Yechuanjie/xiaomi-su7",
+   "url": "https://github.com/Yechuanjie/xiaomi-su7",
+   "name": "xiaomi-su7",
+   "desc": "🚗 小米 SU7 3D 模型演示",
+   "note": "小米 SU7 3D 模型演示",
+   "stars": 77,
+   "language": "TypeScript",
+   "pushed": "2026-12",
+   "topics": [],
+   "own": false
+  },
+  {
+   "category": "3d",
+   "repo": "carcutter/cars-webplayer-js",
+   "url": "https://github.com/carcutter/cars-webplayer-js",
+   "name": "cars-webplayer-js",
+   "desc": "WebPlayer: CarCutter's immersive car showrooms in any website, as a framework-agnostic web component.",
+   "note": "可嵌入网页的沉浸式看车 WebPlayer（厂商 SDK）",
+   "stars": 17,
+   "language": "TypeScript",
+   "pushed": "2026-12",
+   "topics": [
+    "360-degree",
+    "360-viewer",
+    "angular",
+    "automotive",
+    "car-dealer",
+    "car-showroom"
+   ],
+   "own": false
+  },
+  {
+   "category": "apple",
+   "repo": "rdev/liquid-glass-react",
+   "url": "https://github.com/rdev/liquid-glass-react",
+   "name": "liquid-glass-react",
+   "desc": "Apple's Liquid Glass effect for React",
+   "note": "Apple Liquid Glass 效果的 React 实现",
+   "stars": 6940,
+   "language": "TypeScript",
+   "pushed": "2025-06",
+   "topics": [],
+   "own": false
+  },
+  {
+   "category": "apple",
+   "repo": "bilalgursen/liquid-glass",
+   "url": "https://github.com/bilalgursen/liquid-glass",
+   "name": "liquid-glass",
+   "desc": "Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics.",
+   "note": "React 玻璃质感控件集",
+   "stars": 6372,
+   "language": "TypeScript",
+   "pushed": "2026-12",
+   "topics": [
+    "liquid-glass",
+    "react",
+    "ui-components",
+    "webgl"
+   ],
+   "own": false
+  },
+  {
+   "category": "apple",
+   "repo": "VII-Cae/hyalite--liquid-glass",
+   "url": "https://github.com/VII-Cae/hyalite--liquid-glass",
+   "name": "hyalite--liquid-glass",
+   "desc": "Real refraction liquid glass for the web: SDF lens maps + SVG displacement + backdrop-filter. One file, no WebGL.",
+   "note": "Web 端折射式液态玻璃：SDF 镜片贴图 + SVG 位移",
+   "stars": 288,
+   "language": "JavaScript",
+   "pushed": "2026-09",
+   "topics": [
+    "backdrop-filter",
+    "css",
+    "glassmorphism",
+    "liquid-glass",
+    "refraction",
+    "svg-filters"
+   ],
+   "own": false
+  },
+  {
+   "category": "apple",
+   "repo": "zakisheriff/Liquid-Glass",
+   "url": "https://github.com/zakisheriff/Liquid-Glass",
+   "name": "Liquid-Glass",
+   "desc": "Apple's iOS 26/27 Liquid Glass for Website (React/Next js)",
+   "note": "面向网站的 Liquid Glass（React / Next.js）",
+   "stars": 351,
+   "language": "TypeScript",
+   "pushed": "2026-11",
+   "topics": [
+    "apple",
+    "apple-liquid-glass",
+    "ios",
+    "ios26",
+    "ios26-liquid-glass",
+    "ios27"
+   ],
+   "own": false
+  },
+  {
+   "category": "apple",
+   "repo": "kubai087/glasswork",
+   "url": "https://github.com/kubai087/glasswork",
+   "name": "glasswork",
+   "desc": "A liquid glass material you can take apart, tune and copy as CSS: a refracting thick rim, wallpaper-adaptive ink and live wallpapers, in a playground.",
+   "note": "可拆解、可复制的 Liquid Glass CSS 材质",
+   "stars": 141,
+   "language": "JavaScript",
+   "pushed": "2026-11",
+   "topics": [
+    "backdrop-filter",
+    "css",
+    "design-engineering",
+    "glassmorphism",
+    "liquid-glass",
+    "playground"
+   ],
+   "own": false
+  },
+  {
+   "category": "apple",
+   "repo": "nikdelvin/liquid-glass",
+   "url": "https://github.com/nikdelvin/liquid-glass",
+   "name": "liquid-glass",
+   "desc": "🫧 Pixel-perfect recreation of Apple's iOS 26 Liquid Glass effect using only CSS and SVG filters. Includes LiquidGlass containers, LiquidText, and LiquidButton c",
+   "note": "Apple Liquid Glass 效果复现",
+   "stars": 122,
+   "language": "Astro",
+   "pushed": "2025-12",
+   "topics": [
+    "apple",
+    "astro",
+    "css-effects",
+    "glassmorphism",
+    "ios",
+    "ios-26"
+   ],
+   "own": false
+  },
+  {
+   "category": "apple",
+   "repo": "adrianhajdin/gsap_macbook_landing",
+   "url": "https://github.com/adrianhajdin/gsap_macbook_landing",
+   "name": "gsap_macbook_landing",
+   "desc": "Apple-style website built with React, Three.js, GSAP, and TailwindCSS. Create immersive 3D product scenes with realistic lighting, scroll-triggered animations,",
+   "note": "苹果风落地页：React + Three.js + GSAP",
+   "stars": 218,
+   "language": "JavaScript",
+   "pushed": "2025-10",
+   "topics": [
+    "3d",
+    "gsap",
+    "react19",
+    "tailwindcss",
+    "threejs"
+   ],
+   "own": false
+  },
+  {
+   "category": "apple",
+   "repo": "sanidhyy/apple-clone",
+   "url": "https://github.com/sanidhyy/apple-clone",
+   "name": "apple-clone",
+   "desc": "Modern iPhone 15 inspired website using Three.js and GSAP animations.",
+   "note": "iPhone 风格的 Three.js + GSAP 动效网站",
+   "stars": 173,
+   "language": "JavaScript",
+   "pushed": "2026-12",
+   "topics": [
+    "animations",
+    "apple",
+    "apple-clone",
+    "gsap",
+    "gsap-animation",
+    "iphone"
+   ],
+   "own": false
+  },
+  {
+   "category": "apple",
+   "repo": "bisrat-lab/apple-website-replica-with-React",
+   "url": "https://github.com/bisrat-lab/apple-website-replica-with-React",
+   "name": "apple-website-replica-with-React",
+   "desc": "Apple Replica Website with React",
+   "note": "React 复刻 Apple 官网",
+   "stars": 27,
+   "language": "JavaScript",
+   "pushed": "2026-02",
+   "topics": [],
+   "own": false
+  },
+  {
+   "category": "apple",
+   "repo": "this-ezzy/apple-clone-typescript",
+   "url": "https://github.com/this-ezzy/apple-clone-typescript",
+   "name": "apple-clone-typescript",
+   "desc": "Apple Clone is a meticulously crafted replica of one of Apple's website designs, aimed at showcasing and selling Apple products. This project seamlessly integra",
+   "note": "TypeScript 复刻 Apple 网站页面",
+   "stars": 12,
+   "language": "TypeScript",
+   "pushed": "2023-07",
+   "topics": [
+    "nextjs",
+    "tailwindcss",
+    "typescript"
+   ],
+   "own": false
+  },
+  {
+   "category": "community",
+   "repo": "timdorr/tesla-api",
+   "url": "https://github.com/timdorr/tesla-api",
+   "name": "tesla-api",
+   "desc": "🚘 A Ruby gem and unofficial documentation of Tesla's JSON API for the Model S, 3, X, and Y.",
+   "note": "非官方的特斯拉车主 API 文档（Ruby gem）",
+   "stars": 2073,
+   "language": "Ruby",
+   "pushed": "2026-03",
+   "topics": [
+    "api",
+    "car",
+    "iot",
+    "ruby",
+    "tesla"
+   ],
+   "own": false
+  },
+  {
+   "category": "community",
+   "repo": "shihabal3amri/DiAuto",
+   "url": "https://github.com/shihabal3amri/DiAuto",
+   "name": "DiAuto",
+   "desc": "Wireless and USB Android Auto receiver for BYD DiLink. No extra phone app or dongle.",
+   "note": "比亚迪 DiLink 的无线 / USB Android Auto 接收端",
+   "stars": 604,
+   "language": "Kotlin",
+   "pushed": "2026-11",
+   "topics": [
+    "android",
+    "android-auto",
+    "byd",
+    "dilink",
+    "kotlin"
+   ],
+   "own": false
+  },
+  {
+   "category": "community",
+   "repo": "AndyShaman/BYDMate",
+   "url": "https://github.com/AndyShaman/BYDMate",
+   "name": "BYDMate",
+   "desc": "BYD DiLink app (3.0/5.0/5.1, UI7): split screen 1/3+2/3, navigation on instrument cluster, Yandex Navigator on HUD, blind-spot cameras, Russian voice AI agent,",
+   "note": "比亚迪 DiLink 车机应用",
+   "stars": 591,
+   "language": "Kotlin",
+   "pushed": "2026-12",
+   "topics": [
+    "abrp",
+    "ai",
+    "android",
+    "atto3",
+    "automation",
+    "blind-spot-camera"
+   ],
+   "own": false
+  },
+  {
+   "category": "community",
+   "repo": "jkaberg/hass-byd-vehicle",
+   "url": "https://github.com/jkaberg/hass-byd-vehicle",
+   "name": "hass-byd-vehicle",
+   "desc": "Custom HASS integration for BYD vehicles.",
+   "note": "比亚迪车辆 Home Assistant 集成",
+   "stars": 357,
+   "language": "Python",
+   "pushed": "2026-12",
+   "topics": [
+    "byd",
+    "hacs-plugin",
+    "home-assistant"
+   ],
+   "own": false
+  },
+  {
+   "category": "community",
+   "repo": "C3H3-AI/ha-lixiang",
+   "url": "https://github.com/C3H3-AI/ha-lixiang",
+   "name": "ha-lixiang",
+   "desc": "理想汽车 Home Assistant 集成 —— 实时车辆状态 + 远程控制 + Lovelace 卡片",
+   "note": "理想汽车 Home Assistant 集成",
+   "stars": 33,
+   "language": "Python",
+   "pushed": "2026-12",
+   "topics": [
+    "hacs",
+    "hacs-integration",
+    "home-assistant",
+    "homeassistant",
+    "integration",
+    "li-auto"
+   ],
+   "own": false
+  },
+  {
+   "category": "community",
+   "repo": "egordanilenko/ha-voyah-ru",
+   "url": "https://github.com/egordanilenko/ha-voyah-ru",
+   "name": "ha-voyah-ru",
+   "desc": "Custom Home Assistant integration for Voyah vehicles via Voyah Assist API",
+   "note": "岚图车辆 Home Assistant 集成（俄语社区）",
+   "stars": 16,
+   "language": "Python",
+   "pushed": "2026-10",
+   "topics": [
+    "hacs",
+    "homeassistant",
+    "voyah"
+   ],
+   "own": false
+  },
+  {
+   "category": "community",
+   "repo": "xor777/denza-lab",
+   "url": "https://github.com/xor777/denza-lab",
+   "name": "denza-lab",
+   "desc": "Denza Apps – a useful companion app for Denza cars, running on the BYD DiLink head unit. Plus the remote tooling and reverse-engineering research behind it.",
+   "note": "腾势车机 companion 应用",
+   "stars": 17,
+   "language": "Kotlin",
+   "pushed": "2026-11",
+   "topics": [
+    "android",
+    "byd",
+    "denza",
+    "dilink",
+    "head-unit",
+    "kotlin"
+   ],
+   "own": false
+  },
+  {
+   "category": "community",
+   "repo": "qwec01/ARCFOX_dbc",
+   "url": "https://github.com/qwec01/ARCFOX_dbc",
+   "name": "ARCFOX_dbc",
+   "desc": "极狐汽车IBUS2总线及BMS总线DBC文件",
+   "note": "极狐汽车 CAN 总线 DBC 文件",
+   "stars": 7,
+   "language": "",
+   "pushed": "2024-03",
+   "topics": [],
+   "own": false
+  },
+  {
+   "category": "community",
+   "repo": "borconi/openzeekr",
+   "url": "https://github.com/borconi/openzeekr",
+   "name": "openzeekr",
+   "desc": "Clean Android companion app for Zeekr (EU) - cloud remote control + BLE digital-key research. Bring your own keys.",
+   "note": "极氪（欧盟）Android companion 应用",
+   "stars": 96,
+   "language": "Kotlin",
+   "pushed": "2026-12",
+   "topics": [],
+   "own": false
+  },
+  {
+   "category": "community",
+   "repo": "Fryyyyy/zeekr_ev_api",
+   "url": "https://github.com/Fryyyyy/zeekr_ev_api",
+   "name": "zeekr_ev_api",
+   "desc": "API for interacting with Zeekr EVs",
+   "note": "极氪车辆 API（社区）",
+   "stars": 52,
+   "language": "Python",
+   "pushed": "2026-12",
+   "topics": [],
+   "own": false
+  },
+  {
+   "category": "community",
+   "repo": "andreadegiovine/homeassistant-stellantis-vehicles",
+   "url": "https://github.com/andreadegiovine/homeassistant-stellantis-vehicles",
+   "name": "homeassistant-stellantis-vehicles",
+   "desc": "Integrate Stellantis vehicles on Home Assistant (Leapmotor, PSA, Uconnect)",
+   "note": "Stellantis 车型 Home Assistant 集成（含零跑）",
+   "stars": 318,
+   "language": "Python",
+   "pushed": "2026-12",
+   "topics": [
+    "api",
+    "citroen",
+    "connected-vehicle",
+    "ds",
+    "fiat",
+    "home-assistant"
+   ],
+   "own": false
+  },
+  {
+   "category": "community",
+   "repo": "ProtossBlaster/leapmotor-mate",
+   "url": "https://github.com/ProtossBlaster/leapmotor-mate",
+   "name": "leapmotor-mate",
+   "desc": "Trip tracking, charge logging and remote control for Leapmotor vehicles (B05/B10/C10/T03 — battery-electric and REEV range-extender) — Home Assistant add-on or",
+   "note": "零跑行程记录、充电日志与远程控制",
+   "stars": 155,
+   "language": "Python",
+   "pushed": "2026-12",
+   "topics": [],
+   "own": false
+  },
+  {
+   "category": "community",
+   "repo": "kerniger/leapmotor-ha",
+   "url": "https://github.com/kerniger/leapmotor-ha",
+   "name": "leapmotor-ha",
+   "desc": "Unofficial Home Assistant integration for Leapmotor vehicles",
+   "note": "零跑车辆非官方 Home Assistant 集成",
+   "stars": 85,
+   "language": "Python",
+   "pushed": "2026-10",
+   "topics": [],
+   "own": false
+  },
+  {
+   "category": "community",
+   "repo": "markoceri/leapconnect",
+   "url": "https://github.com/markoceri/leapconnect",
+   "name": "leapconnect",
+   "desc": "Web application to control your leapmotor vehicle",
+   "note": "零跑车辆控制 Web 应用",
+   "stars": 50,
+   "language": "Python",
+   "pushed": "2026-12",
+   "topics": [
+    "api",
+    "c10",
+    "homeassistant",
+    "leapmotor",
+    "t03"
+   ],
+   "own": false
+  },
+  {
+   "category": "community",
+   "repo": "Ponyix/xiaomiev-mate",
+   "url": "https://github.com/Ponyix/xiaomiev-mate",
+   "name": "xiaomiev-mate",
+   "desc": "Xiaomi EV Mate 是一个面向小米汽车车主的私有化数据管理工具，用于统一查看车辆状态、行程记录、充电分析、车况历史、统计数据和月度报告。",
+   "note": "小米汽车车主的私有化数据管理工具",
+   "stars": 47,
+   "language": "Shell",
+   "pushed": "2026-11",
+   "topics": [],
+   "own": false
+  },
+  {
+   "category": "community",
+   "repo": "suyunkai/geely-galaxy-assistant",
+   "url": "https://github.com/suyunkai/geely-galaxy-assistant",
+   "name": "geely-galaxy-assistant",
+   "desc": "吉利银河app青龙面板脚本，可实现自动签到，MQTT接入Homeassistant",
+   "note": "吉利银河 App 自动签到脚本，可接入 Home Assistant",
+   "stars": 77,
+   "language": "JavaScript",
+   "pushed": "2026-04",
+   "topics": [],
+   "own": false
+  }
+ ]
+}

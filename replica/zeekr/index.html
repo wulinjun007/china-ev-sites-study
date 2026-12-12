@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="no-referrer">
+  <title>极氪官网</title>
+  <meta name="description" content="极氪官网首页复刻（学习用途）">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="z-menu" viewBox="0 0 20 20"><path d="M2.5 2.5h15v15h-15z" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M6.5 2.5v4h-4" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+    <symbol id="z-globe" viewBox="0 0 20 20"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M2.5 10h15M10 2.5c-2.6 2.4-2.6 12.6 0 15M10 2.5c2.6 2.4 2.6 12.6 0 15" fill="none" stroke="currentColor" stroke-width="1.3"/></symbol>
+    <symbol id="z-user" viewBox="0 0 20 20"><circle cx="10" cy="6.5" r="3.4" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M3.5 17.5c.8-3.4 3.4-5 6.5-5s5.7 1.6 6.5 5" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+    <symbol id="z-apple" viewBox="0 0 24 24"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3.1 2.4 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.6-1-2.7-3.9zM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.8-1.5z"/></symbol>
+    <symbol id="z-android" viewBox="0 0 24 24"><path fill="currentColor" d="M7.2 9h9.6v7.2a1.2 1.2 0 0 1-1.2 1.2h-.6v2.4h-1.8v-2.4h-2.4v2.4H9v-2.4h-.6a1.2 1.2 0 0 1-1.2-1.2zM5 9.4a1 1 0 0 1 1 1v4.2a1 1 0 1 1-2 0v-4.2a1 1 0 0 1 1-1zm14 0a1 1 0 0 1 1 1v4.2a1 1 0 1 1-2 0v-4.2a1 1 0 0 1 1-1zM7.9 4.1 6.8 2.5a.3.3 0 0 1 .5-.4l1.2 1.7a6.6 6.6 0 0 1 5.6 0l1.2-1.7a.3.3 0 0 1 .5.4L14.7 4a5.6 5.6 0 0 1 3 4.6H4.8a5.6 5.6 0 0 1 3.1-4.6zM8.6 6.5a.7.7 0 1 0 0-1.4.7.7 0 0 0 0 1.4zm6.8 0a.7.7 0 1 0 0-1.4.7.7 0 0 0 0 1.4z"/></symbol>
+  </svg>
+
+  <header class="site-header" id="siteHeader">
+    <button type="button" class="menu-icon" aria-label="菜单"><svg viewBox="0 0 20 20"><use href="#z-menu"></use></svg></button>
+    <nav class="header-nav" aria-label="主导航">
+      <button type="button" class="nav-item">车型</button>
+      <button type="button" class="nav-item">极氪坐标</button>
+      <button type="button" class="nav-item">极氪服务</button>
+      <button type="button" class="nav-item">关于极氪</button>
+    </nav>
+    <a class="wordmark" href="https://www.zeekrlife.com/home" target="_blank" rel="noopener noreferrer" aria-label="ZEEKR">ZEEKR</a>
+    <div class="header-right">
+      <button type="button" class="nav-item js-testdrive">预约试驾</button>
+      <button type="button" class="nav-item">即刻预定</button>
+      <button type="button" class="nav-item nav-item--icon" aria-label="选择地区"><svg viewBox="0 0 20 20"><use href="#z-globe"></use></svg><span>中国</span></button>
+      <button type="button" class="nav-item nav-item--icon" aria-label="账户"><svg viewBox="0 0 20 20"><use href="#z-user"></use></svg></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <img class="hero-bg" src="https://zeekrlife-oss.zeekrlife.com/frontend/atom/atom_json/JSON-1732771792090/%C3%A9%C2%A6%C2%96%C3%A5%C2%B1%C2%8F-2fe899e999041445594d7e4bf920d06e.jpg?x-oss-process=image/format,webp" alt="2027款极氪7X">
+      <div class="hero-content">
+        <h1>2027款极氪7X</h1>
+        <p class="hero-sub">全球家庭豪华SUV</p>
+        <p class="hero-actions">
+          <a class="pill pill--ghost" href="https://www.zeekrlife.com/home" target="_blank" rel="noopener noreferrer">了解更多</a>
+          <a class="pill pill--cream" href="https://www.zeekrlife.com/home" target="_blank" rel="noopener noreferrer">即刻预定</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- 全系车型 -->
+    <section class="models">
+      <h2 class="section-title">全系车型</h2>
+      <div class="model-tabs" role="tablist" aria-label="车型选择">
+        <button type="button" class="tab is-active" role="tab" aria-selected="true" data-img="https://zeekrlife-oss.zeekrlife.com/frontend/atom/atom_json/JSON-1732771792090/pc%C3%A5%C2%85%C2%A8%C3%A7%C2%B3%C2%BB%C3%A8%C2%BD%C2%A6%C3%A5%C2%9E%C2%8B-9X-3c70039c764e43a2e594f8abbbac96c2.png?x-oss-process=image/format,webp">9X</button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-img="https://zeekrlife-oss.zeekrlife.com/frontend/atom/atom_json/JSON-1732771792090/%C3%A5%C2%85%C2%A8%C3%A7%C2%B3%C2%BB%C3%A8%C2%BD%C2%A6%C3%A5%C2%9E%C2%8B-8X-fbdafb0db411bce4c7bb7c8ec7a4bd6d.png?x-oss-process=image/format,webp">8X</button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-img="https://zeekrlife-oss.zeekrlife.com/frontend/atom/atom_json/JSON-1732771792090/7X-6d4286f836fb3e98debe6d47d33af32e.jpg?x-oss-process=image/format,webp">7X</button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-img="https://zeekrlife-oss.zeekrlife.com/frontend/atom/atom_json/JSON-1732771792090/X-b7bd139b4c984a0c7d6269b3b3f9bdc9.png?x-oss-process=image/format,webp">X</button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-img="https://zeekrlife-oss.zeekrlife.com/frontend/atom/atom_json/JSON-1732771792090/%C3%A5%C2%85%C2%A8%C3%A7%C2%B3%C2%BB%C3%A8%C2%BD%C2%A6%C3%A5%C2%9E%C2%8B-%C3%A7%C2%84%C2%95%C3%A6%C2%96%C2%B0007gt-1be42d7e777d51b2daf3addf7e60eebc.png?x-oss-process=image/format,webp">007GT</button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-img="https://zeekrlife-oss.zeekrlife.com/frontend/atom/atom_json/JSON-1732771792090/%C3%A5%C2%85%C2%A8%C3%A7%C2%B3%C2%BB%C3%A8%C2%BD%C2%A6%C3%A5%C2%9E%C2%8B-001-e78e316d491946b9ce0c89f9066e1a49.jpg?x-oss-process=image/format,webp">001</button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-img="https://zeekrlife-oss.zeekrlife.com/frontend/atom/atom_json/JSON-1732771792090/001FR-7158c30314b8eeb76fbbfcf17e971562.png?x-oss-process=image/format,webp">001 FR</button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-img="https://zeekrlife-oss.zeekrlife.com/frontend/atom/atom_json/JSON-1732771792090/%C3%A5%C2%85%C2%A8%C3%A7%C2%B3%C2%BB%C3%A8%C2%BD%C2%A6%C3%A5%C2%9E%C2%8B-%C3%A7%C2%84%C2%95%C3%A6%C2%96%C2%B0007-21677c5dd28a694a40a60c7bc597c80c.png?x-oss-process=image/format,webp">007</button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-img="https://zeekrlife-oss.zeekrlife.com/frontend/atom/atom_json/JSON-1732771792090/Pc%C3%A7%C2%AB%C2%AF%C3%A5%C2%85%C2%A8%C3%A7%C2%B3%C2%BB%C3%A8%C2%BD%C2%A6%C3%A5%C2%9E%C2%8B-009-855d54690a9997d4c54fd25963de0783.jpg?x-oss-process=image/format,webp">009</button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-img="https://zeekrlife-oss.zeekrlife.com/frontend/atom/atom_json/JSON-1732771792090/%C3%A5%C2%85%C2%A8%C3%A7%C2%B3%C2%BB%C3%A8%C2%BD%C2%A6%C3%A5%C2%9E%C2%8B-009%C3%A5%C2%85%C2%89%C3%A8%C2%BE%C2%89%C3%A8%C2%80%C2%80%C3%A9%C2%87%C2%91%C3%A7%C2%89%C2%88-ae528f1cfe93e78b1e08779d84a726c1.png?x-oss-process=image/format,webp">009 光辉系列</button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-img="https://zeekrlife-oss.zeekrlife.com/frontend/atom/atom_json/JSON-1732771792090/MIX-6a5b54c0f07cb82eb15b14156e1e3f55.png?x-oss-process=image/format,webp">MIX</button>
+      </div>
+      <div class="model-stage"><img id="modelImage" src="https://zeekrlife-oss.zeekrlife.com/frontend/atom/atom_json/JSON-1732771792090/pc%C3%A5%C2%85%C2%A8%C3%A7%C2%B3%C2%BB%C3%A8%C2%BD%C2%A6%C3%A5%C2%9E%C2%8B-9X-3c70039c764e43a2e594f8abbbac96c2.png?x-oss-process=image/format,webp" alt="极氪9X"></div>
+      <p class="section-actions">
+        <a class="pill pill--ghost pill--dark" href="https://www.zeekrlife.com/home" target="_blank" rel="noopener noreferrer">了解更多</a>
+        <a class="pill pill--black" href="https://www.zeekrlife.com/home" target="_blank" rel="noopener noreferrer">即刻预定</a>
+      </p>
+    </section>
+
+    <!-- 一站式服务 -->
+    <section class="services">
+      <h2 class="section-title">一站式服务</h2>
+      <div class="service-stage">
+        <img class="service-img is-active" src="https://zeekrlife-oss.zeekrlife.com/frontend/atom/atom_json/JSON-1732771792090/%C3%A6%C2%9C%C2%8D%C3%A5%C2%8A%C2%A1-%C3%A6%C2%99%C2%BA%C3%A6%C2%85%C2%A7%C3%A5%C2%B7%C2%A5%C3%A5%C2%8E%C2%82-744018b2fa213c8debe0dfc5c8991a17.jpg?x-oss-process=image/format,webp" alt="智慧工厂">
+        <img class="service-img" src="https://zeekrlife-oss.zeekrlife.com/frontend/atom/atom_json/JSON-1732771792090/%C3%A6%C2%9C%C2%8D%C3%A5%C2%8A%C2%A1-%C3%A5%C2%9D%C2%90%C3%A6%C2%A0%C2%87-46858c8f9e79e8d065b1f27655349b27.jpg?x-oss-process=image/format,webp" alt="极氪坐标">
+      </div>
+      <div class="service-tabs">
+        <button type="button" class="service-tab is-active" data-index="0"><strong>智慧工厂</strong><span>智能 ｜ 品质｜环保</span></button>
+        <button type="button" class="service-tab" data-index="1"><strong>极氪坐标</strong><span>与用户共创极致体验的出行生活</span></button>
+      </div>
+    </section>
+
+    <!-- 最新资讯 -->
+    <section class="news">
+      <h2 class="section-title">最新资讯</h2>
+      <div class="news-grid">
+        <a class="news-card" href="https://www.zeekrlife.com/home" target="_blank" rel="noopener noreferrer">
+          <img src="https://zeekrlife-oss.zeekrlife.com/IMAGE/2/manage/10/zeekrlife-od-osp/20260703/94e7b2072bb64ffd84024590f53e3717.jpg?x-oss-process=image/format,webp" alt="">
+          <p>七座“齐家版”预售订单超6成，焕新极氪009正式上市，限时售价41.38万元起</p>
+        </a>
+        <a class="news-card" href="https://www.zeekrlife.com/home" target="_blank" rel="noopener noreferrer">
+          <img src="https://zeekrlife-oss.zeekrlife.com/IMAGE/2/manage/11/zeekrlife-od-osp/20260703/507fd7a194db481ab82e3613da6fe17b.jpg?x-oss-process=image/format,webp" alt="">
+          <p>“新公路之王”极氪8X正式上市：限时售价32.98万元起</p>
+        </a>
+        <a class="news-card" href="https://www.zeekrlife.com/home" target="_blank" rel="noopener noreferrer">
+          <img src="https://zeekrlife-oss.zeekrlife.com/IMAGE/2/manage/9/zeekrlife-od-osp/20260203/734386abbd0543fab1f837e67f996089.png?x-oss-process=image/format,webp" alt="">
+          <p>Naim Audio与极氪聚力共创，重塑车载听觉标杆</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- 预约试驾 -->
+    <section class="drive" id="drive">
+      <div class="drive-stats">
+        <dl>
+          <div><dt>900V</dt><dd>高压架构</dd></div>
+          <div><dt>880公里</dt><dd>最长CLTC续航里程</dd></div>
+          <div><dt>2.85秒</dt><dd>最快零百加速时间 *</dd></div>
+          <div><dt>Thor-U芯片</dt><dd>算力700TOPS</dd></div>
+        </dl>
+        <p class="drive-footnote">*数据源于工程实测，加速时间不含第一英尺起步</p>
+      </div>
+      <form class="drive-form" id="driveForm" novalidate>
+        <h3>预约试驾</h3>
+        <div class="field"><label>预约车型</label><span class="field-value">焕新极氪007GT</span></div>
+        <div class="field field--inline"><label>预约方式</label>
+          <div class="choice"><input type="radio" id="way1" name="way" checked><label for="way1">到店试驾</label></div>
+          <div class="choice"><input type="radio" id="way2" name="way"><label for="way2">上门试驾</label></div>
+        </div>
+        <div class="field"><label>预约地点</label><select class="field-select" id="driveCity"><option value="">请选择地点</option><option>杭州</option><option>上海</option><option>北京</option><option>深圳</option><option>成都</option></select></div>
+        <div class="field"><label>联系方式</label><input class="field-input" id="drivePhone" type="tel" inputmode="numeric" maxlength="11" autocomplete="off"></div>
+        <div class="field field--code"><label>验证码</label><input class="field-input" id="driveCode" type="text" inputmode="numeric" maxlength="6" autocomplete="off"><button type="button" class="code-btn" id="codeBtn">获取验证码</button></div>
+        <label class="agree"><input type="checkbox" id="driveAgree"><span>我已仔细阅读并同意</span><a href="https://zeekrlife-resource-web.zeekrlife.com/pages/zeekr/user/keyCustomresPrivacyClause.html" target="_blank" rel="noopener noreferrer">《留资活动隐私声明》</a></label>
+        <button type="submit" class="submit-btn" id="driveSubmit" disabled>立即预约</button>
+        <p class="form-tip" id="driveTip" role="status"></p>
+      </form>
+    </section>
+
+    <!-- 极氪APP -->
+    <section class="app">
+      <div class="app-inner">
+        <h2>极氪APP</h2>
+        <p>共创极致体验的出行生活</p>
+        <a class="pill pill--ghost pill--dark app-btn" href="https://www.zeekrlife.com/home" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24"><use href="#z-apple"></use></svg>iPhone版</a>
+        <a class="pill pill--ghost pill--dark app-btn" href="https://www.zeekrlife.com/home" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24"><use href="#z-android"></use></svg>Android版</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <a class="wordmark wordmark--footer" href="https://www.zeekrlife.com/home" target="_blank" rel="noopener noreferrer" aria-label="ZEEKR">ZEEKR</a>
+      <nav class="footer-links" aria-label="页脚">
+        <span>隐私保护及法律规则</span>
+        <span>极氪家合作招募</span>
+        <span>加入我们</span>
+        <span class="footer-contact">联系我们<em>400-003-6036</em></span>
+      </nav>
+    </div>
+    <div class="footer-legal">
+      <span class="is-dim">© 2022 浙江极氪智能科技有限公司</span>
+      <span>浙ICP备2021025402号-1</span>
+      <span>浙公网安备33029202000085号</span>
+      <span>营业执照</span>
+      <span>车载应用备案信息公示清单</span>
+    </div>
+  </footer>
+
+  <div class="cookie-bar" id="cookieBar" role="region" aria-label="Cookie 提示">
+    <p>我们使用Cookie和类似技术用于为您提供更好的网站使用体验，并且提高性能、分析浏览，您点击“同意”，即表示您同意本网站使用Cookie。根据最新监管要求我们更新了极氪的个人信息保护政策，更多信息请查阅<a href="https://zeekrlife-resource-web.zeekrlife.com/pages/zeekr/user/keyCustomresPrivacyClause.html" target="_blank" rel="noopener noreferrer">《个人信息保护政策》</a>。</p>
+    <button type="button" class="cookie-btn" id="cookieAccept">同意</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="no-referrer">
+  <title>阿维塔_阿维塔汽车官网</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <nav class="header-nav" aria-label="主导航">
+      <button type="button" class="nav-trigger" data-mega="models" aria-expanded="false">车型</button>
+      <button type="button" class="nav-trigger" data-mega="tech" aria-expanded="false">核心科技</button>
+      <button type="button" class="nav-trigger" data-mega="beyond" aria-expanded="false">超越出行</button>
+      <a class="nav-link" href="#brandStory">关于我们</a>
+    </nav>
+
+    <a class="brand-logo" href="#hero" aria-label="阿维塔 AVATR 首页">
+      <svg class="brand-emblem" viewBox="0 0 36 44" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <polygon points="6,4 30,4 22,22 30,40 6,40 14,22"></polygon>
+        <line x1="6" y1="4" x2="30" y2="40" stroke-width="1.1" opacity="0.65"></line>
+      </svg>
+      <span class="brand-wordmark">AVATR</span>
+    </a>
+
+    <div class="header-right">
+      <button type="button" class="lang-switch js-lang">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+          <circle cx="12" cy="12" r="8.5"></circle>
+          <ellipse cx="12" cy="12" rx="4" ry="8.5"></ellipse>
+          <line x1="3.8" y1="9.5" x2="20.2" y2="9.5"></line>
+          <line x1="3.8" y1="14.5" x2="20.2" y2="14.5"></line>
+        </svg>
+        <span>中文</span>
+      </button>
+      <a class="header-cta" href="https://www.avatr.com/testdrive" target="_blank" rel="noopener noreferrer">预约试驾</a>
+    </div>
+
+    <!-- 下拉菜单面板 -->
+    <div class="mega-panel" id="mega-models" hidden>
+      <div class="mega-inner mega-models-grid">
+        <a class="mega-car" href="#explore" data-pick-model="3">
+          <div class="mega-car-media" style="background-image:url('https://static.avatr.com/pc-website/images/header/v4/07L.png')" data-hover="https://static.avatr.com/pc-website/images/header/v4/active/07L.jpg"></div>
+          <span>阿维塔 07L</span>
+        </a>
+        <a class="mega-car" href="#hero">
+          <div class="mega-car-media" style="background-image:url('https://static.avatr.com/pc-website/images/header/v4/T09.png')" data-hover="https://static.avatr.com/pc-website/images/header/v4/active/T09.jpg"></div>
+          <span>阿维塔 T09</span>
+        </a>
+        <a class="mega-car" href="#hero">
+          <div class="mega-car-media" style="background-image:url('https://static.avatr.com/pc-website/images/header/v4/CT09.png')" data-hover="https://static.avatr.com/pc-website/images/header/v4/active/CT09.jpg"></div>
+          <span>阿维塔 T09 概念版</span>
+        </a>
+        <a class="mega-car" href="#explore" data-pick-model="0">
+          <div class="mega-car-media" style="background-image:url('https://static.avatr.com/pc-website/images/header/v4/06.png')" data-hover="https://static.avatr.com/pc-website/images/header/v4/active/06.jpg"></div>
+          <span>阿维塔 06</span>
+        </a>
+        <a class="mega-car" href="#explore" data-pick-model="1">
+          <div class="mega-car-media" style="background-image:url('https://static.avatr.com/pc-website/images/header/v4/06T.png')" data-hover="https://static.avatr.com/pc-website/images/header/v4/active/06T.jpg"></div>
+          <span>阿维塔 06T</span>
+        </a>
+        <a class="mega-car" href="#explore" data-pick-model="5">
+          <div class="mega-car-media" style="background-image:url('https://static.avatr.com/pc-website/images/header/v4/12.png')" data-hover="https://static.avatr.com/pc-website/images/header/v4/active/12.jpg"></div>
+          <span>新阿维塔 12</span>
+        </a>
+        <a class="mega-car" href="#explore" data-pick-model="2">
+          <div class="mega-car-media" style="background-image:url('https://static.avatr.com/pc-website/images/header/v4/07.png')" data-hover="https://static.avatr.com/pc-website/images/header/v4/active/07.jpg"></div>
+          <span>阿维塔 07</span>
+        </a>
+        <a class="mega-car" href="#explore" data-pick-model="4">
+          <div class="mega-car-media" style="background-image:url('https://static.avatr.com/pc-website/images/header/v4/11.png')" data-hover="https://static.avatr.com/pc-website/images/header/v4/active/11.jpg"></div>
+          <span>阿维塔 11</span>
+        </a>
+        <a class="mega-car" href="#explore" data-pick-model="6">
+          <div class="mega-car-media" style="background-image:url('https://static.avatr.com/pc-website/images/header/v4/011.png')" data-hover="https://static.avatr.com/pc-website/images/header/v4/active/011.jpg"></div>
+          <span>阿维塔 011</span>
+        </a>
+        <a class="mega-car" href="#explore" data-pick-model="7">
+          <div class="mega-car-media" style="background-image:url('https://static.avatr.com/pc-website/images/header/v4/012.png')" data-hover="https://static.avatr.com/pc-website/images/header/v4/active/012.jpg"></div>
+          <span>阿维塔 012</span>
+        </a>
+        <a class="mega-car" href="#hero">
+          <div class="mega-car-media" style="background-image:url('https://static.avatr.com/pc-website/images/header/v4/XPECTRA.png')" data-hover="https://static.avatr.com/pc-website/images/header/v4/active/XPECTRA.jpg"></div>
+          <span>XPECTRA</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="mega-panel" id="mega-tech" hidden>
+      <div class="mega-inner mega-cards-row">
+        <a class="mega-card" href="#chnSection">
+          <img src="https://static.avatr.com/pc-website/images/header/Tech_chn.jpg" alt="CHN 智能电动汽车技术平台">
+          <span>CHN 平台</span>
+        </a>
+        <a class="mega-card" href="#chnSection">
+          <img src="https://static.avatr.com/pc-website/images/header/Tech_reev.jpg" alt="昆仑增程">
+          <span>昆仑增程</span>
+        </a>
+        <a class="mega-card" href="#chnSection">
+          <img src="https://static.avatr.com/pc-website/images/header/Tech_chassis.jpg" alt="太行智控底盘">
+          <span>太行智控底盘</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="mega-panel" id="mega-beyond" hidden>
+      <div class="mega-inner mega-cards-row">
+        <a class="mega-card" href="#networkSection">
+          <img src="https://static.avatr.com/pc-website/images/header/shops.jpg" alt="阿维塔门店网络">
+          <span>阿维塔门店网络</span>
+        </a>
+        <a class="mega-card" href="#networkSection">
+          <img src="https://static.avatr.com/pc-website/images/header/power.jpg" alt="阿维塔补能体系">
+          <span>阿维塔补能体系</span>
+        </a>
+        <a class="mega-card" href="#networkSection">
+          <img src="https://static.avatr.com/pc-website/images/header/care.jpg" alt="阿维塔悦心服务">
+          <span>阿维塔悦心服务</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. 首屏全屏轮播 -->
+    <section class="hero" id="hero" aria-label="主推车型轮播">
+      <div class="hero-slides" id="heroSlides">
+        <article class="hero-slide is-active">
+          <img src="https://static.avatr.com/pc-website/images/reev11/v1/pc/banner11.jpg" alt="阿维塔 11">
+          <div class="hero-copy">
+            <h1>阿维塔 11</h1>
+            <p>未来智能豪华SUV</p>
+            <a class="hero-btn" href="#explore" data-pick-model="4">了解详情</a>
+          </div>
+        </article>
+        <article class="hero-slide">
+          <img src="https://static.avatr.com/pc-website/images/car06T/v4/pc/banner.jpg?v=1" alt="阿维塔 06T">
+          <div class="hero-copy">
+            <h2>阿维塔 06T</h2>
+            <p>智美全场景运动轿车</p>
+            <a class="hero-btn" href="#explore" data-pick-model="1">了解详情</a>
+          </div>
+        </article>
+        <article class="hero-slide">
+          <img src="https://static.avatr.com/pc-website/images/car07L/v3/pc/KV1_v2.jpg" alt="阿维塔 07L">
+          <div class="hero-copy">
+            <h2>阿维塔 07L</h2>
+            <p>智美大五座豪华SUV</p>
+            <a class="hero-btn" href="#explore" data-pick-model="3">了解详情</a>
+          </div>
+        </article>
+        <article class="hero-slide">
+          <img src="https://static.avatr.com/pc-website/images/CT09/v1/pc/pc_kv.jpg" alt="阿维塔 T09 概念版">
+          <div class="hero-copy">
+            <h2>阿维塔 T09 概念版</h2>
+            <p>&nbsp;</p>
+            <a class="hero-btn" href="#brandStory">了解详情</a>
+          </div>
+        </article>
+        <article class="hero-slide">
+          <img src="https://static.avatr.com/pc-website/images/car06/v5/pc/banner.jpg" alt="阿维塔 06">
+          <div class="hero-copy">
+            <h2>阿维塔 06</h2>
+            <p>智美豪华运动轿车</p>
+            <a class="hero-btn" href="#explore" data-pick-model="0">了解详情</a>
+          </div>
+        </article>
+        <article class="hero-slide">
+          <img src="https://static.avatr.com/pc-website/images/car12/v5/pc/banner.jpg" alt="新阿维塔 12">
+          <div class="hero-copy">
+            <h2>新阿维塔 12</h2>
+            <p>未来智能豪华轿车</p>
+            <a class="hero-btn" href="#explore" data-pick-model="5">了解详情</a>
+          </div>
+        </article>
+        <article class="hero-slide">
+          <img src="https://static.avatr.com/pc-website/images/car07/v1/pc/KV_07.jpg" alt="阿维塔 07">
+          <div class="hero-copy">
+            <h2>阿维塔 07</h2>
+            <p>智美都市豪华SUV</p>
+            <a class="hero-btn" href="#explore" data-pick-model="2">了解详情</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="hero-indicators" id="heroIndicators" role="tablist" aria-label="轮播指示器"></div>
+    </section>
+
+    <!-- 2. 探索车型 + 颜色切换 -->
+    <section class="explore" id="explore" aria-labelledby="exploreTitle">
+      <div class="container">
+        <h2 class="section-heading" id="exploreTitle">探索车型</h2>
+        <ul class="model-tabs" id="modelTabs" role="tablist" aria-label="车型列表"></ul>
+
+        <div class="model-stage">
+          <img id="modelStageImg" src="https://static.avatr.com/pc-website/images/home3.0/e06-color/v2/car-color_01.jpg" alt="阿维塔 06">
+        </div>
+
+        <div class="color-bar">
+          <div class="color-swatches" id="colorSwatches" aria-label="外观颜色选择"></div>
+          <span class="color-label" id="colorLabel">曜黑</span>
+        </div>
+
+        <div class="explore-foot">
+          <button type="button" class="explore-more js-model-cta" id="modelDetailBtn">了解阿维塔 06</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 品牌宣传大图 -->
+    <section class="poster poster--brand" id="brandStory" aria-label="品牌故事">
+      <img src="https://static.avatr.com/pc-website/images/home3.0/pc/brand_01.jpg" alt="阿维塔品牌">
+      <div class="poster-overlay">
+        <button type="button" class="poster-link js-demo-link">了解我们</button>
+      </div>
+    </section>
+
+    <!-- 4. 设计中心大图 -->
+    <section class="poster poster--design" aria-label="设计中心">
+      <img src="https://static.avatr.com/pc-website/images/home3.0/pc/design_center.jpg" alt="阿维塔设计中心">
+      <div class="poster-overlay">
+        <button type="button" class="poster-link js-demo-link">了解更多</button>
+      </div>
+    </section>
+
+    <!-- 5. 全新一代 智能电动汽车技术平台 (CHN) -->
+    <section class="chn" id="chnSection" aria-label="全新一代智能电动汽车技术平台">
+      <div class="chn-slides" id="chnSlides">
+        <div class="chn-slide is-active">
+          <img src="https://static.avatr.com/pc-website/images/home3.0/pc/chn_01.jpg" alt="CHN 智能电动汽车技术平台 01">
+        </div>
+        <div class="chn-slide">
+          <img src="https://static.avatr.com/pc-website/images/home3.0/pc/chn_02.jpg" alt="CHN 智能电动汽车技术平台 02">
+        </div>
+        <div class="chn-slide">
+          <img src="https://static.avatr.com/pc-website/images/home3.0/pc/chn_03.jpg" alt="CHN 智能电动汽车技术平台 03">
+        </div>
+      </div>
+      <div class="chn-overlay">
+        <p class="chn-kicker">全新一代</p>
+        <h2 class="chn-title">智能电动汽车技术平台</h2>
+        <button type="button" class="poster-link poster-link--dim js-demo-link">了解更多</button>
+      </div>
+      <div class="chn-controls">
+        <button type="button" class="chn-arrow" id="chnPrev" aria-label="上一张">&#8249;</button>
+        <div class="chn-dots" id="chnDots"></div>
+        <button type="button" class="chn-arrow" id="chnNext" aria-label="下一张">&#8250;</button>
+      </div>
+    </section>
+
+    <!-- 6. 门店网络 / 补能体系 / 悦心服务 -->
+    <section class="network" id="networkSection" aria-label="超越出行服务网络">
+      <div class="container">
+        <div class="network-banner">
+          <img src="https://static.avatr.com/pc-website/images/home3.0/pc/shops.jpg?v=2" alt="阿维塔门店网络">
+          <div class="network-card-copy">
+            <h3>阿维塔门店网络</h3>
+            <p>发现你身边的悦己新体验</p>
+            <button type="button" class="card-more js-demo-link">了解更多</button>
+          </div>
+        </div>
+
+        <div class="network-grid">
+          <div class="network-tile">
+            <img class="tile-bg" src="https://static.avatr.com/pc-website/images/home3.0/pc/power.jpg" alt="阿维塔补能体系">
+            <div class="network-card-copy">
+              <img class="tile-logo" src="https://static.avatr.com/pc-website/images/home3.0/logo-power.png" alt="AVATR POWER">
+              <p>阿维塔补能体系</p>
+              <button type="button" class="card-more js-demo-link">了解更多</button>
+            </div>
+          </div>
+
+          <div class="network-tile">
+            <img class="tile-bg" src="https://static.avatr.com/pc-website/images/home3.0/pc/care.jpg?v=2" alt="阿维塔悦心服务">
+            <div class="network-card-copy">
+              <img class="tile-logo" src="https://static.avatr.com/pc-website/images/home3.0/logo-care.png" alt="AVATR CARE">
+              <p>阿维塔悦心服务</p>
+              <button type="button" class="card-more js-demo-link">了解更多</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. 预约试驾分栏区 -->
+    <section class="drive" id="testdrive" aria-label="预约试驾">
+      <div class="drive-gallery" id="driveGallery">
+        <img class="drive-img is-active" src="https://fs.avatr.com/avatar-boss-admin-view/img/6632732fd6726aa330d1d6646ceadca1.jpg?height=2430&width=3180&size=307&imageMogr2/format/webp" alt="阿维塔预约试驾展示 1">
+        <img class="drive-img" src="https://fs.avatr.com/avatar-boss-admin-view/img/cad6e57aba97378697f9a52f81233110.jpg?height=2430&width=3180&size=448&imageMogr2/format/webp" alt="阿维塔预约试驾展示 2">
+        <img class="drive-img" src="https://fs.avatr.com/avatar-boss-admin-view/img/f6a30befbeedcb21f6531c34fd52f3b4.jpg?height=2430&width=3180&size=522&imageMogr2/format/webp" alt="阿维塔预约试驾展示 3">
+        <div class="drive-dots" id="driveDots"></div>
+      </div>
+
+      <div class="drive-panel">
+        <h2 class="drive-title">预约试驾</h2>
+        <form class="drive-form" id="driveForm" novalidate>
+          <div class="field">
+            <label for="driveModel">试驾车型</label>
+            <select id="driveModel" name="model">
+              <option value="阿维塔 06">阿维塔 06</option>
+              <option value="阿维塔 06T">阿维塔 06T</option>
+              <option value="阿维塔 07">阿维塔 07</option>
+              <option value="阿维塔 07L">阿维塔 07L</option>
+              <option value="阿维塔 11">阿维塔 11</option>
+              <option value="阿维塔 12">阿维塔 12</option>
+            </select>
+          </div>
+
+          <div class="field field--inline">
+            <input type="text" id="driveCity" name="city" placeholder="请选择试驾地点" autocomplete="off">
+            <button type="button" class="locate-btn" id="locateBtn">获取位置</button>
+          </div>
+
+          <div class="field">
+            <input type="tel" id="drivePhone" name="phone" placeholder="请输入手机号码" maxlength="11" autocomplete="off">
+          </div>
+
+          <div class="field field--inline">
+            <input type="text" id="driveCode" name="code" placeholder="请输入验证码" maxlength="6" autocomplete="off">
+            <button type="button" class="code-btn" id="codeBtn">获取验证码</button>
+          </div>
+
+          <label class="agree-row">
+            <input type="checkbox" id="driveAgree">
+            <span>我已阅读并同意</span>
+            <a href="https://www.avatr.com/protocol?type=10181001" target="_blank" rel="noopener noreferrer">隐私政策</a>
+          </label>
+
+          <button type="submit" class="submit-btn">立即预约</button>
+          <p class="form-msg" id="formMsg" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- 8. 下载阿维塔 APP -->
+    <section class="download" id="downloadApp" aria-labelledby="downloadTitle">
+      <img class="download-mark" src="https://static.avatr.com/pc-website/images/download/bgm-a.png" alt="" aria-hidden="true">
+      <div class="download-inner">
+        <div class="download-copy">
+          <h2 id="downloadTitle">下载阿维塔 APP</h2>
+          <p class="download-desc">
+            <span>全方位了解阿维塔汽车，第一时间解锁新车权益</span>
+            <span>看车友分享用车心得、精品好物，打造一站式悦己生活体验</span>
+          </p>
+          <div class="download-qr">
+            <img src="https://static.avatr.com/pc-website/images/download/app-qrcode.png" alt="阿维塔 APP 下载二维码" width="144" height="144">
+            <div class="download-qr-meta">
+              <p class="qr-title">扫码下载 APP</p>
+              <p class="qr-sub">版本：4.9.2</p>
+              <p class="qr-sub">开发者：阿维塔科技(重庆)股份有限公司</p>
+              <p class="qr-links">
+                <a href="https://www.avatr.com/protocol?type=10181001" target="_blank" rel="noopener noreferrer">隐私协议</a>
+                <a href="https://www.avatr.com/protocol?type=10181009" target="_blank" rel="noopener noreferrer">应用权限</a>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="download-phone">
+          <img src="https://static.avatr.com/pc-website/images/download/phone_v6@2x.png" alt="阿维塔 APP 界面预览">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-disclaimer">
+        本页面的视频/图片/海报所涉及的功能和配置并不完全代表实车搭载承诺，车辆实际配置、功能请以销售门店交付车辆为准，部分软件功能需要整车OTA后实现。阿维塔汽车有权在法律法规允许范围内进行解释及保留更改技术参数、配置等产品信息的权利。
+      </p>
+
+      <div class="footer-links">
+        <a href="https://www.avatr.com/protocol?type=10181027" target="_blank" rel="noopener noreferrer">法律声明</a>
+        <a href="https://www.avatr.com/protocol?type=10181001" target="_blank" rel="noopener noreferrer">隐私政策</a>
+        <a href="https://www.avatr.com/invite" target="_blank" rel="noopener noreferrer">合作与加盟</a>
+        <a href="https://m.avatr.com/activity/owner-guide" target="_blank" rel="noopener noreferrer">车主指南</a>
+        <a href="https://www.avatr.com/recycling" target="_blank" rel="noopener noreferrer">电池回收</a>
+        <a href="tel:951990">阿维塔客户中心：951990</a>
+        <a href="mailto:contactus@avatr.com">联系我们：contactus@avatr.com</a>
+        <a href="mailto:oversea@avatr.com">海外市场：oversea@avatr.com</a>
+      </div>
+
+      <div class="footer-legal">
+        <span>© 2026 阿维塔科技（重庆）股份有限公司</span>
+        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">渝ICP备2021009535号</a>
+        <a href="https://www.beian.gov.cn/portal/registerSystemInfo?recordcode=50019002503094" target="_blank" rel="noopener noreferrer">渝公网安备 50019002503094号</a>
+        <a href="https://www.avatr.com/picture?url=https%3A%2F%2Fstatic.avatr.com%2Fassets%2Fimages%2Fbusiness-license__website.jpg" target="_blank" rel="noopener noreferrer">营业执照</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>

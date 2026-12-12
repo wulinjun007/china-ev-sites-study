@@ -1,0 +1,104 @@
+{
+ "byd": {
+  "url": "https://www.byd.com/material/__CN/domestic-official/order-optional/ocean/haibao/2-haibao-07-ev/ev-p.jpg",
+  "status": 200,
+  "type": "image/jpeg",
+  "image": true
+ },
+ "tesla": {
+  "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Promo-Model-3-Y-Desktop-CN-v3.jpg",
+  "status": 200,
+  "type": "image/jpeg",
+  "image": true
+ },
+ "aito": {
+  "url": "https://aito.auto/dam/content/dam/aito/cn/homepage/main/img/261127/m8-new-pc.webp",
+  "status": 200,
+  "type": "image/webp;chars",
+  "image": false
+ },
+ "xiaomiev": {
+  "url": "https://s1.xiaomiev.com/activity-outer-assets/0328/images/n70_20260907/pc/n90.png",
+  "status": 200,
+  "type": "image/png",
+  "image": true
+ },
+ "lixiang": {
+  "url": "https://p.ampmake.com/lilibrary/711614947747780/ed8bb56e-32a3-4073-8172-f0eb23d321d7.jpg@d_progressive",
+  "status": 200,
+  "type": "image/jpeg",
+  "image": true
+ },
+ "leapmotor": {
+  "url": "https://ueapp-oss-static.leapmotor.com/img/web/webBannerConfigPicture/20261119/550990e3a6df4529b2182429cfb94a88.jpg?x-oss-process=image/format,webp",
+  "status": 200,
+  "type": "image/webp",
+  "image": false
+ },
+ "nio": {
+  "url": "https://cdn-public.nio.com/www-nio-cn/cms/zh_CN/page_new_homepage/1748155909545-1748155908238-5F2840021DD50F71.png",
+  "status": 200,
+  "type": "image/png",
+  "image": true
+ },
+ "xiaopeng": {
+  "url": "https://xps01.xiaopeng.com/cms/material/pic/2026/10-28/pic_20261028101223_62513.jpg",
+  "status": 200,
+  "type": "image/jpeg",
+  "image": true
+ },
+ "galaxy": {
+  "url": "https://dm30webimages.geely.com/GeelyPromotion/AYINHE/M7/2026/1126/kv.pc1.jpg",
+  "status": 200,
+  "type": "image/jpeg",
+  "image": true
+ },
+ "deepal": {
+  "url": "https://files.deepal.com.cn/operate/official/2005476769730994178/202611/E426FF6C5710EE9EF2DDD2390FDE1011.jpg",
+  "status": 200,
+  "type": "image/jpeg",
+  "image": true
+ },
+ "zeekr": {
+  "url": "https://zeekrlife-oss.zeekrlife.com/frontend/atom/atom_json/JSON-1732771792090/%C3%A9%C2%A6%C2%96%C3%A5%C2%B1%C2%8F-2fe899e999041445594d7e4bf920d06e.jpg?x-oss-process=image/format,webp",
+  "status": 200,
+  "type": "image/webp",
+  "image": false
+ },
+ "changan": {
+  "url": "https://www.changan.com.cn/uploads/chan_photosthumb/0b9d2744beee4627bfd3217c1b1eb40d.jpg",
+  "status": 200,
+  "type": "image/jpeg",
+  "image": true
+ },
+ "fangchengbao": {
+  "url": "https://www.fangchengbao.com/material/__CN/fangchengbao/product-detail/shayu/kv/pc-01.jpg",
+  "status": 200,
+  "type": "image/jpeg",
+  "image": true
+ },
+ "denza": {
+  "url": "https://www.denza.com/material/tengshiauto_cn/brand/pc-1215.jpg",
+  "status": 200,
+  "type": "image/jpeg",
+  "image": true
+ },
+ "avatr": {
+  "url": "https://static.avatr.com/pc-website/images/reev11/v1/pc/banner11.jpg",
+  "status": 200,
+  "type": "image/jpeg",
+  "image": true
+ },
+ "immotors": {
+  "url": "https://portal-static.immotors.com/images/portal/1784182742284%2540yhbw4sxu.jpg",
+  "status": 200,
+  "type": "image/jpeg",
+  "image": true
+ },
+ "voyah": {
+  "url": "https://www.voyah.com.cn/website/advertisingbanner/image/1ea30c18-f0ea-4b91-9c51-dddc46c589981770618535951.png",
+  "status": 200,
+  "type": "image/png",
+  "image": true
+ }
+}

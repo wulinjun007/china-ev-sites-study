@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="no-referrer">
+  <title>品牌世界</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <!-- 首屏全屏品牌宣传视频 -->
+    <section class="hero" id="hero" aria-label="品牌宣传视频">
+      <video
+        id="heroVideo"
+        class="hero-video"
+        src="https://www.denza.com/material/tengshi_cn2/pinpai/20260421/banner-1920x836-new.mp4"
+        poster="https://www.denza.com/material/tengshiauto_cn/brand/tvc-fm.jpg"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="auto"
+      ></video>
+
+      <div class="hero-controls" aria-label="视频控制">
+        <button type="button" class="ctrl-btn ctrl-btn--circle" id="playToggle" aria-label="暂停视频" aria-pressed="false">
+          <svg class="icon-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <line x1="9" y1="6.5" x2="9" y2="17.5"></line>
+            <line x1="15" y1="6.5" x2="15" y2="17.5"></line>
+          </svg>
+          <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <polygon points="9.5,6.5 18,12 9.5,17.5"></polygon>
+          </svg>
+        </button>
+
+        <button type="button" class="ctrl-btn" id="muteToggle" aria-label="取消静音" aria-pressed="true">
+          <svg class="icon-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="4,9 9,9 14,5 14,19 9,15 4,15"></polygon>
+            <line x1="17" y1="9" x2="22" y2="15"></line>
+            <line x1="22" y1="9" x2="17" y2="15"></line>
+          </svg>
+          <svg class="icon-sound" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="4,9 9,9 14,5 14,19 9,15 4,15"></polygon>
+            <path d="M17.5 8.5a5 5 0 0 1 0 7"></path>
+            <path d="M20 6a8.5 8.5 0 0 1 0 12"></path>
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- 品牌故事 -->
+    <section class="story" id="story" aria-labelledby="storyHeading">
+      <div class="story-inner">
+        <h1 class="story-heading" id="storyHeading">品牌故事</h1>
+        <div class="story-copy">
+          <p>腾势汽车——科技安全新豪华汽车品牌，由比亚迪与奔驰于2010年联合创立，2024年正式成为比亚迪全资豪华品牌，进入科技领势豪华新篇章，坚持以科技致豪华，与用户创未来。</p>
+          <p>作为科技新豪华定义者、开创者，腾势汽车以整车智能战略打造MPV、SUV、轿车全品类豪华矩阵，搭载全球颠覆性专属技术——易三方整车智能控制技术平台，把可持续进化新豪华出行生态带给全球家庭。</p>
+        </div>
+      </div>
+
+      <figure class="story-visual">
+        <img
+          src="https://www.denza.com/material/tengshiauto_cn/brand/pc-1215.jpg"
+          alt="腾势全品类豪华矩阵车型阵容"
+          width="1440"
+          height="450"
+        >
+      </figure>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-left">
+      <div class="footer-row footer-row--top">
+        <button type="button" class="footer-link js-license">营业执照</button>
+        <span class="footer-text">客服电话：950856</span>
+      </div>
+      <div class="footer-row footer-row--bottom">
+        <span class="footer-dim">粤ICP备2022028674号</span>
+        <span class="footer-dim">©腾势汽车销售服务有限公司 版权所有</span>
+      </div>
+    </div>
+
+    <div class="footer-right">
+      <div class="social-list" aria-label="官方渠道">
+        <div class="social-item">
+          <button type="button" class="social-btn" aria-label="腾势App">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <rect x="7" y="3.5" width="10" height="17" rx="2"></rect>
+              <line x1="10.5" y1="17.5" x2="13.5" y2="17.5"></line>
+            </svg>
+          </button>
+          <div class="qr-pop">
+            <img src="https://www.denza.com/material/tengshiauto_cn/footer/BYDApp.png" alt="比亚迪/腾势App二维码">
+            <span>官方 App</span>
+          </div>
+        </div>
+
+        <div class="social-item">
+          <button type="button" class="social-btn" aria-label="腾势汽车小程序">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+              <path d="M13 7a3 3 0 1 1 3 3h-4v4a3 3 0 1 1-3-3"></path>
+            </svg>
+          </button>
+          <div class="qr-pop">
+            <img src="https://www.denza.com/material/tengshiauto_cn/footer/%E8%85%BE%E5%8A%BF%E6%B1%BD%E8%BD%A6%E5%B0%8F%E7%A8%8B%E5%BA%8F.png" alt="腾势汽车小程序二维码">
+            <span>腾势汽车小程序</span>
+          </div>
+        </div>
+
+        <div class="social-item">
+          <button type="button" class="social-btn" aria-label="车友交流">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+              <ellipse cx="10.5" cy="14" rx="5.5" ry="4"></ellipse>
+              <path d="M14.5 9.5a3.5 3.5 0 0 1 3.5 3.5"></path>
+              <path d="M15.5 7a5.5 5.5 0 0 1 5 5.5"></path>
+            </svg>
+          </button>
+          <div class="qr-pop">
+            <img src="https://www.denza.com/material/tengshiauto_cn/footer/%E8%BD%A6%E5%8F%8B%E4%BA%A4%E6%B5%81.png" alt="车友交流二维码">
+            <span>车友交流</span>
+          </div>
+        </div>
+
+        <div class="social-item">
+          <button type="button" class="social-btn" aria-label="微信公众号">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M9.5 6.5c-3.3 0-6 2.1-6 4.7 0 1.4.8 2.7 2 3.5L5 17l2.5-1.1c.6.2 1.3.3 2 .3"></path>
+              <path d="M15 10c-2.8 0-5 1.8-5 4s2.2 4 5 4c.6 0 1.2-.1 1.7-.3L19 19l-.5-2c1-.7 1.5-1.8 1.5-3 0-2.2-2.2-4-5-4Z"></path>
+            </svg>
+          </button>
+          <div class="qr-pop qr-pop--double">
+            <div class="qr-card">
+              <img src="https://www.denza.com/material/tengshiauto_cn/footer/%E8%85%BE%E5%8A%BF%E6%B1%BD%E8%BD%A6%E5%85%AC%E4%BC%97%E5%8F%B7-new.jpg" alt="腾势汽车公众号二维码">
+              <span>腾势汽车公众号</span>
+            </div>
+            <div class="qr-card">
+              <img src="https://www.denza.com/material/tengshiauto_cn/footer/%E8%85%BE%E5%8A%BF%E7%B2%BE%E8%AF%9A%E6%9C%8D%E5%8A%A1%E8%AE%A2%E9%98%85%E5%8F%B7.png" alt="腾势精诚服务订阅号二维码">
+              <span>精诚服务订阅号</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-item">
+          <button type="button" class="social-btn" aria-label="抖音号">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 5v9.5a3.5 3.5 0 1 1-2.8-3.4"></path>
+              <path d="M14 5c.8 2 2.4 3.2 4.5 3.5"></path>
+            </svg>
+          </button>
+          <div class="qr-pop">
+            <img src="https://www.denza.com/material/tengshiauto_cn/footer/%E8%85%BE%E5%8A%BF%E8%A7%86%E9%A2%91%E6%8A%96%E9%9F%B3%E5%8F%B7-pc.jpg" alt="腾势视频抖音号二维码">
+            <span>腾势抖音号</span>
+          </div>
+        </div>
+
+        <div class="social-item">
+          <button type="button" class="social-btn social-btn--text" aria-label="小红书">小红书</button>
+        </div>
+
+        <div class="social-item">
+          <button type="button" class="social-btn" aria-label="哔哩哔哩">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+              <rect x="5" y="7.5" width="14" height="10.5" rx="2.5"></rect>
+              <path d="M9 5l2 2.5M15 5l-2 2.5"></path>
+              <line x1="9.5" y1="12" x2="9.5" y2="14"></line>
+              <line x1="14.5" y1="12" x2="14.5" y2="14"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <button type="button" class="lang-btn js-lang">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+          <circle cx="12" cy="12" r="8.5"></circle>
+          <ellipse cx="12" cy="12" rx="4" ry="8.5"></ellipse>
+          <line x1="3.8" y1="9.5" x2="20.2" y2="9.5"></line>
+          <line x1="3.8" y1="14.5" x2="20.2" y2="14.5"></line>
+        </svg>
+        <span>中国/中文</span>
+      </button>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>

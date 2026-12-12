@@ -1,0 +1,804 @@
+{
+  "note": "19 个品牌官网的设计档案。字段来源：tagline / headline / models / sections / hotline 取自各官网（2026-12-08 至 12-09 抓取，12-13 复核）；palette 为官网样式表中的颜色变量；字体为官网声明的首选字体。极狐、岚图两项取自 2026-12-13 的页面结构，未做完整复刻，部分字段留空。",
+  "captured": "2026-12-13",
+  "brands": [
+    {
+      "slug": "byd",
+      "name": "比亚迪",
+      "en": "BYD",
+      "group": "比亚迪系",
+      "url": "https://www.byd.com/cn",
+      "tagline": "新能源汽车世界冠军",
+      "headline": "第二代海豹07EV",
+      "models": [
+        "第二代海豹07EV",
+        "第三代唐EV",
+        "第二代海豹07DM-i",
+        "第三代秦PLUS DM-i",
+        "2027款海豹06EV",
+        "大汉EV"
+      ],
+      "sections": [
+        "首页轮播",
+        "双网车型矩阵",
+        "直播回顾",
+        "迪友圈社区",
+        "App 下载"
+      ],
+      "hero": {
+        "type": "carousel",
+        "slides": 7
+      },
+      "fixedHeader": true,
+      "testDrive": true,
+      "hotline": "400-830-3666",
+      "palette": [
+        "#111318",
+        "#5c6370",
+        "#f5f6f8",
+        "#ffffff"
+      ],
+      "font": "PingFang SC（系统字体）",
+      "tint": "#1b1f2a",
+      "replica": {
+        "status": "live",
+        "note": "轮播、下拉菜单、社区等版块已复刻。"
+      }
+    },
+    {
+      "slug": "tesla",
+      "name": "特斯拉",
+      "en": "Tesla",
+      "group": "特斯拉",
+      "url": "https://www.tesla.cn/",
+      "tagline": "纯电动车、太阳能和清洁能源",
+      "headline": "Model 3 与 Model Y",
+      "models": [
+        "Model Y L",
+        "Model Y",
+        "Model 3",
+        "Roadster"
+      ],
+      "sections": [
+        "首页轮播",
+        "车型卡片轮播",
+        "金融服务",
+        "Tesla 商店",
+        "能源产品"
+      ],
+      "hero": {
+        "type": "carousel",
+        "slides": 3,
+        "video": true
+      },
+      "fixedHeader": true,
+      "testDrive": true,
+      "hotline": null,
+      "palette": [
+        "#171a20",
+        "#393c41",
+        "#3e6ae1",
+        "#f4f4f4"
+      ],
+      "font": "Universal Sans Text",
+      "tint": "#171a20",
+      "replica": {
+        "status": "live",
+        "note": "含巨型菜单、三张轮播与车型卡片。"
+      }
+    },
+    {
+      "slug": "aito",
+      "name": "问界",
+      "en": "AITO",
+      "group": "鸿蒙智行",
+      "url": "https://aito.auto/",
+      "tagline": "赛力斯华为联合设计",
+      "headline": null,
+      "models": [
+        "问界新M5 Ultra",
+        "问界M6",
+        "问界M7",
+        "问界新M8",
+        "问界M9"
+      ],
+      "sections": [
+        "首页轮播",
+        "车型",
+        "门店",
+        "服务",
+        "金融"
+      ],
+      "hero": {
+        "type": "carousel",
+        "slides": 3
+      },
+      "fixedHeader": true,
+      "testDrive": true,
+      "hotline": "400-008-9999",
+      "palette": [
+        "#1a1a1a",
+        "#e5e5e5",
+        "#f4f5f6",
+        "#ffffff"
+      ],
+      "font": "HarmonyOS Sans SC",
+      "tint": "#26282c",
+      "replica": {
+        "status": "live",
+        "note": "三张首页轮播与车型导航已复刻。"
+      }
+    },
+    {
+      "slug": "xiaomiev",
+      "name": "小米汽车",
+      "en": "Xiaomi EV",
+      "group": "小米集团",
+      "url": "https://www.xiaomiev.com/",
+      "tagline": "小米汽车",
+      "headline": null,
+      "models": [
+        "SU7",
+        "YU7"
+      ],
+      "sections": [
+        "首页轮播",
+        "所有车型",
+        "核心技术",
+        "小米汽车工厂",
+        "门店查询",
+        "服务介绍"
+      ],
+      "hero": {
+        "type": "carousel"
+      },
+      "fixedHeader": null,
+      "testDrive": true,
+      "hotline": "400-182-6888",
+      "palette": [],
+      "font": null,
+      "tint": "#1d1d1f",
+      "replica": {
+        "status": "building",
+        "note": "页面结构已还原，样式与交互脚本待补。"
+      }
+    },
+    {
+      "slug": "lixiang",
+      "name": "理想汽车",
+      "en": "Li Auto",
+      "group": "造车新势力",
+      "url": "https://www.lixiang.com/",
+      "tagline": "创造移动的家，创造幸福的家",
+      "headline": "新一代理想MEGA",
+      "models": [
+        "理想MEGA",
+        "理想i6",
+        "理想i8",
+        "理想i9",
+        "理想L6",
+        "理想L8",
+        "理想L9"
+      ],
+      "sections": [
+        "车型矩阵主视觉",
+        "技术",
+        "充电",
+        "零售中心",
+        "服务中心"
+      ],
+      "hero": {
+        "type": "video",
+        "label": "车型矩阵 · 视频主视觉"
+      },
+      "fixedHeader": true,
+      "testDrive": true,
+      "hotline": "400-686-0900",
+      "palette": [
+        "#191919",
+        "#666666",
+        "#f5f5f5",
+        "#002d28"
+      ],
+      "font": "PingFang SC / SF Pro",
+      "tint": "#191919",
+      "replica": {
+        "status": "live",
+        "note": "车型矩阵主视觉与全页版块已复刻。"
+      }
+    },
+    {
+      "slug": "leapmotor",
+      "name": "零跑汽车",
+      "en": "Leapmotor",
+      "group": "造车新势力",
+      "url": "https://cn.leapmotor.com/home.html",
+      "tagline": "零跑汽车",
+      "headline": "零跑汽车",
+      "models": [
+        "Lafa5",
+        "A10",
+        "A05",
+        "B01",
+        "B10",
+        "D99",
+        "C16",
+        "C11",
+        "C10",
+        "D19",
+        "T03",
+        "C01"
+      ],
+      "sections": [
+        "零跑全系车型",
+        "全域自研",
+        "零跑智享服务",
+        "零跑门店",
+        "新闻资讯",
+        "下载零跑App"
+      ],
+      "hero": {
+        "type": "video"
+      },
+      "fixedHeader": true,
+      "testDrive": true,
+      "hotline": "400-008-1234",
+      "palette": [
+        "#0b0d10",
+        "#333333",
+        "#ffffff"
+      ],
+      "font": "Arial / PingFang SC",
+      "tint": "#0b3b8c",
+      "replica": {
+        "status": "live",
+        "note": "视频主视觉与全系车型导航已复刻。"
+      }
+    },
+    {
+      "slug": "nio",
+      "name": "蔚来",
+      "en": "NIO",
+      "group": "造车新势力",
+      "url": "https://www.nio.cn/",
+      "tagline": "NIO蔚来汽车官方网站",
+      "headline": "探索蔚来全系车型",
+      "models": [
+        "ET9",
+        "ET7",
+        "ET5",
+        "ET5T",
+        "ES9",
+        "ES8",
+        "ES6"
+      ],
+      "sections": [
+        "全系车型",
+        "创新科技",
+        "加电与服务",
+        "关于蔚来",
+        "找到我们"
+      ],
+      "hero": {
+        "type": "video"
+      },
+      "fixedHeader": true,
+      "testDrive": true,
+      "hotline": null,
+      "palette": [
+        "#000000",
+        "#000f16",
+        "#8e8e8e",
+        "#ffffff"
+      ],
+      "font": "BlueSkyStandard（定制字体）",
+      "tint": "#00263a",
+      "replica": {
+        "status": "live",
+        "note": "视频首屏与全系车型版块已复刻。"
+      }
+    },
+    {
+      "slug": "xiaopeng",
+      "name": "小鹏汽车",
+      "en": "XPENG",
+      "group": "造车新势力",
+      "url": "https://www.xiaopeng.com/",
+      "tagline": "未来出行探索者",
+      "headline": "MONA L05 正式上市",
+      "models": [
+        "MONA L05",
+        "MONA M03",
+        "MONA L03",
+        "P7",
+        "P7+",
+        "G9",
+        "G9L",
+        "G7",
+        "G6",
+        "X9"
+      ],
+      "sections": [
+        "首页轮播",
+        "车型",
+        "AI科技",
+        "充电",
+        "门店",
+        "金融",
+        "售后"
+      ],
+      "hero": {
+        "type": "carousel"
+      },
+      "fixedHeader": true,
+      "testDrive": true,
+      "hotline": null,
+      "palette": [
+        "#0c0e12",
+        "#97d700",
+        "#f7f8fa",
+        "#ffffff"
+      ],
+      "font": "system-ui（系统字体）",
+      "tint": "#0c0e12",
+      "replica": {
+        "status": "building",
+        "note": "页面结构与样式已还原，交互脚本待补。"
+      }
+    },
+    {
+      "slug": "galaxy",
+      "name": "吉利银河",
+      "en": "Geely Galaxy",
+      "group": "吉利系",
+      "url": "https://galaxy.geely.com/",
+      "tagline": "新能源架构造车引领者",
+      "headline": "吉利银河M7远航家",
+      "models": [
+        "吉利银河M7远航家",
+        "吉利银河M8",
+        "全新吉利星愿",
+        "吉利银河星耀6 EF",
+        "银河战舰700",
+        "全新吉利银河E5",
+        "吉利银河TT",
+        "吉利银河星舰7 EV"
+      ],
+      "sections": [
+        "首页轮播",
+        "车型",
+        "关于银河",
+        "银河科技生态",
+        "预约试驾",
+        "App 与公众号"
+      ],
+      "hero": {
+        "type": "carousel",
+        "slides": 8
+      },
+      "fixedHeader": true,
+      "testDrive": true,
+      "hotline": "4006-223-223",
+      "palette": [
+        "#191919",
+        "#3a7ff8",
+        "#6e737b",
+        "#ffffff"
+      ],
+      "font": "HYQiHei-35S",
+      "tint": "#1c3f94",
+      "replica": {
+        "status": "live",
+        "note": "九张轮播、智行银河与资讯版块已复刻；轮播为首屏主视觉。"
+      }
+    },
+    {
+      "slug": "deepal",
+      "name": "深蓝汽车",
+      "en": "DEEPAL",
+      "group": "长安系",
+      "url": "https://www.deepal.com.cn/",
+      "tagline": "科技深蓝 先达未来",
+      "headline": "全新深蓝L07",
+      "models": [
+        "深蓝L07",
+        "深蓝L06",
+        "深蓝S07",
+        "深蓝G318",
+        "深蓝S05",
+        "深蓝S09",
+        "深蓝SL03"
+      ],
+      "sections": [
+        "车系视频轮播",
+        "品牌",
+        "资讯中心",
+        "门店信息",
+        "预约体验"
+      ],
+      "hero": {
+        "type": "video"
+      },
+      "fixedHeader": true,
+      "testDrive": true,
+      "hotline": null,
+      "palette": [
+        "#141414",
+        "#333333",
+        "#f5f6f8",
+        "#ffffff"
+      ],
+      "font": "SourceHanSans",
+      "tint": "#14213d",
+      "replica": {
+        "status": "live",
+        "note": "视频轮播与车型导航已复刻；资讯缩略图以占位图显示。"
+      }
+    },
+    {
+      "slug": "zeekr",
+      "name": "极氪",
+      "en": "ZEEKR",
+      "group": "吉利系",
+      "url": "https://www.zeekrlife.com/home",
+      "tagline": "极氪官网",
+      "headline": "2027款极氪7X · 全球家庭豪华SUV",
+      "models": [
+        "9X",
+        "8X",
+        "7X",
+        "X",
+        "007GT",
+        "001",
+        "001 FR",
+        "007",
+        "009",
+        "009 光辉系列",
+        "MIX"
+      ],
+      "sections": [
+        "首屏主视觉",
+        "全系车型",
+        "一站式服务",
+        "最新资讯",
+        "预约试驾",
+        "极氪APP"
+      ],
+      "hero": {
+        "type": "image"
+      },
+      "fixedHeader": true,
+      "testDrive": true,
+      "hotline": "400-003-6036",
+      "palette": [
+        "#fff4e2",
+        "#000000",
+        "#ff5841",
+        "#2175f2"
+      ],
+      "font": "PingFang SC（系统字体）",
+      "tint": "#101820",
+      "replica": {
+        "status": "live",
+        "note": "含 11 个车型切换、服务轮播与资讯卡片。"
+      }
+    },
+    {
+      "slug": "sgmw",
+      "name": "上汽通用五菱",
+      "en": "SGMW",
+      "group": "上汽系",
+      "url": "https://www.sgmw.com.cn/",
+      "tagline": "人民需要什么，五菱就造什么！",
+      "headline": null,
+      "models": [
+        "五菱红标",
+        "五菱银标",
+        "华境",
+        "宝骏汽车"
+      ],
+      "sections": [
+        "首页视频",
+        "品牌矩阵",
+        "品牌中心",
+        "人才招聘"
+      ],
+      "hero": {
+        "type": "video"
+      },
+      "fixedHeader": false,
+      "testDrive": false,
+      "hotline": "400-861-2345",
+      "palette": [
+        "#212121",
+        "#666666",
+        "#ffffff"
+      ],
+      "font": "PingFang SC（系统字体）",
+      "tint": "#0a2f6b",
+      "replica": {
+        "status": "limited",
+        "note": "原站图床禁止外链，线上无法显示素材，仅本地可完整预览。"
+      }
+    },
+    {
+      "slug": "changan",
+      "name": "长安汽车",
+      "en": "Changan",
+      "group": "长安系",
+      "url": "https://www.changan.com.cn/",
+      "tagline": "长安汽车官方网站",
+      "headline": "科技长安 · 智慧伙伴",
+      "models": [],
+      "sections": [
+        "全屏轮播",
+        "科技长安·智慧伙伴",
+        "即刻开始愉悦驾乘",
+        "省钱 省心 增值"
+      ],
+      "hero": {
+        "type": "carousel",
+        "slides": 6
+      },
+      "fixedHeader": true,
+      "testDrive": false,
+      "hotline": null,
+      "palette": [
+        "#3c4650",
+        "#ee8e35",
+        "#8e8e8e",
+        "#ffffff"
+      ],
+      "font": "changan（品牌字体）",
+      "tint": "#1f4e9a",
+      "replica": {
+        "status": "live",
+        "note": "六张全屏轮播与分屏面板已复刻。"
+      }
+    },
+    {
+      "slug": "fangchengbao",
+      "name": "方程豹",
+      "en": "FANGCHENGBAO",
+      "group": "比亚迪系",
+      "url": "https://www.fangchengbao.com/",
+      "tagline": "方程豹汽车官网",
+      "headline": null,
+      "models": [
+        "方程豹S",
+        "方程豹S GT",
+        "钛9",
+        "钛7EV闪充版",
+        "钛7",
+        "钛3",
+        "SHARK"
+      ],
+      "sections": [
+        "首页轮播",
+        "全系车型",
+        "豹科技",
+        "门店",
+        "服务",
+        "资讯中心",
+        "App"
+      ],
+      "hero": {
+        "type": "carousel",
+        "slides": 9
+      },
+      "fixedHeader": true,
+      "testDrive": true,
+      "hotline": null,
+      "palette": [
+        "#0a0a0b",
+        "#1a1d25",
+        "#5c606a",
+        "#f4f5f7"
+      ],
+      "font": "system-ui（系统字体）",
+      "tint": "#0a0a0b",
+      "replica": {
+        "status": "live",
+        "note": "九张轮播、七款车型切换与资讯卡片已复刻。"
+      }
+    },
+    {
+      "slug": "denza",
+      "name": "腾势",
+      "en": "DENZA",
+      "group": "比亚迪系",
+      "url": "https://www.denza.com/cn",
+      "tagline": "科技安全新豪华汽车品牌",
+      "headline": "品牌故事",
+      "models": [],
+      "sections": [
+        "全屏品牌视频",
+        "品牌故事",
+        "车型全家福",
+        "页脚（服务与社交入口）"
+      ],
+      "hero": {
+        "type": "video"
+      },
+      "fixedHeader": false,
+      "testDrive": false,
+      "hotline": "950856",
+      "palette": [
+        "#111316",
+        "#ffffff"
+      ],
+      "font": "HYQiHei",
+      "tint": "#111316",
+      "replica": {
+        "status": "live",
+        "note": "品牌视频（可暂停 / 静音）与品牌故事已复刻。"
+      }
+    },
+    {
+      "slug": "avatr",
+      "name": "阿维塔",
+      "en": "AVATR",
+      "group": "长安系",
+      "url": "https://www.avatr.com/",
+      "tagline": "阿维塔汽车官网",
+      "headline": "阿维塔 11 · 未来智能豪华SUV",
+      "models": [
+        "阿维塔 06",
+        "阿维塔 06T",
+        "阿维塔 07",
+        "阿维塔 07L",
+        "阿维塔 11",
+        "阿维塔 12",
+        "阿维塔 011",
+        "阿维塔 012",
+        "阿维塔 T09 概念版"
+      ],
+      "sections": [
+        "首页轮播",
+        "探索车型（换色）",
+        "品牌故事",
+        "设计中心",
+        "智能电动汽车技术平台",
+        "门店 / 补能 / 服务",
+        "预约试驾",
+        "下载 App"
+      ],
+      "hero": {
+        "type": "carousel",
+        "slides": 7
+      },
+      "fixedHeader": true,
+      "testDrive": true,
+      "hotline": "951990",
+      "palette": [
+        "#181818",
+        "#b4d719",
+        "#7e7e7e",
+        "#ffffff"
+      ],
+      "font": "AVATRFont-Regular（定制字体）",
+      "tint": "#26303a",
+      "replica": {
+        "status": "live",
+        "note": "含七张轮播、车型换色与技术平台切换。"
+      }
+    },
+    {
+      "slug": "immotors",
+      "name": "智己汽车",
+      "en": "IM Motors",
+      "group": "上汽系",
+      "url": "https://www.immotors.com/website/ls9_detail",
+      "tagline": "智能时代出行的变革者",
+      "headline": "上汽旗舰 · 智己LS9",
+      "models": [
+        "智己LS8",
+        "智己LS6",
+        "智己L6",
+        "智己LS9",
+        "智己LS7",
+        "智己L7"
+      ],
+      "sections": [
+        "首屏主视觉",
+        "一眼不凡的上汽旗舰",
+        "四款高定专属车色",
+        "内饰与细节",
+        "详细配置表",
+        "驾控 / 智能 / 豪华 / 安全章节",
+        "查看更多"
+      ],
+      "hero": {
+        "type": "image",
+        "label": "单图主视觉 · 长滚动详情页"
+      },
+      "fixedHeader": true,
+      "testDrive": true,
+      "hotline": "400-100-7777",
+      "palette": [
+        "#232934",
+        "#e57349",
+        "#a8abb3",
+        "#f5f5f5"
+      ],
+      "font": "PingFang SC（系统字体）",
+      "tint": "#232934",
+      "replica": {
+        "status": "live",
+        "note": "按原站页面配置还原 26 组轮播与 6 张通栏图。"
+      }
+    },
+    {
+      "slug": "arcfox",
+      "name": "极狐",
+      "en": "ARCFOX",
+      "group": "北汽系",
+      "url": "https://www.arcfox.com.cn/",
+      "tagline": "蓝谷麦格纳旗下全新生态品牌",
+      "headline": "2027款极狐阿尔法S5",
+      "models": [
+        "27款阿尔法S5",
+        "全新阿尔法S5",
+        "阿尔法T7",
+        "极狐贝塔T1",
+        "极狐贝塔S3",
+        "全新阿尔法T5"
+      ],
+      "sections": [
+        "首页轮播",
+        "问道",
+        "车型",
+        "门店",
+        "车主服务",
+        "金融",
+        "资讯"
+      ],
+      "hero": {
+        "type": "carousel"
+      },
+      "fixedHeader": null,
+      "testDrive": true,
+      "hotline": "400-000-8899",
+      "palette": [],
+      "font": null,
+      "tint": "#1c2b3a",
+      "replica": {
+        "status": "building",
+        "note": "复刻尚未开始。"
+      }
+    },
+    {
+      "slug": "voyah",
+      "name": "岚图",
+      "en": "VOYAH",
+      "group": "东风系",
+      "url": "https://www.voyah.com.cn/",
+      "tagline": "智慧岚图，成就幸福",
+      "headline": "2027款岚图泰山 · 中式旗舰纯电大六座",
+      "models": [],
+      "sections": [
+        "首页轮播",
+        "岚图品牌",
+        "车型",
+        "门店中心",
+        "智慧岚图",
+        "岚图汽车App",
+        "岚图服务"
+      ],
+      "hero": {
+        "type": "carousel",
+        "slides": 7
+      },
+      "fixedHeader": true,
+      "testDrive": true,
+      "hotline": "400-888-8488",
+      "palette": [],
+      "font": null,
+      "tint": "#1d2f4e",
+      "replica": {
+        "status": "building",
+        "note": "复刻尚未开始。"
+      }
+    }
+  ]
+}

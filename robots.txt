@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wulinjun007.github.io/china-ev-sites-study/sitemap.xml

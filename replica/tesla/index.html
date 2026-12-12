@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="no-referrer">
+  <title>纯电动车、太阳能和清洁能源 | 特斯拉中国</title>
+  <meta name="description" content="特斯拉中国首页复刻（学习用途）">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-tesla" viewBox="0 0 342 35"><path fill="currentColor" d="M0 .1a9.7 9.7 0 0 0 7 7h11l.5.1v27.6h6.8V7.3L26 7h11a9.8 9.8 0 0 0 7-7H0zm238.6 0h-6.8v34.8H263a9.7 9.7 0 0 0 6-6.8h-30.3V0zm-52.3 6.8c3.6-1 6.6-3.8 7.4-6.9l-38.1.1v20.6h31.1v7.2h-24.4a13.6 13.6 0 0 0-8.7 7h39.9v-21h-31.2v-7zm116.2 28h6.7v-14h24.6v14h6.7v-21h-38zM85.3 7h26a9.6 9.6 0 0 0 7.1-7H78.3a9.6 9.6 0 0 0 7 7m0 13.8h26a9.6 9.6 0 0 0 7.1-7H78.3a9.6 9.6 0 0 0 7 7m0 14.1h26a9.6 9.6 0 0 0 7.1-7H78.3a9.6 9.6 0 0 0 7 7M308.5 7h26a9.6 9.6 0 0 0 7-7h-40a9.6 9.6 0 0 0 7 7"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><path fill="currentColor" d="M12 20.5a8.5 8.5 0 1 1 0-17 8.5 8.5 0 0 1 0 17m0 1.5c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10m0-6a1 1 0 1 0 0 2 1 1 0 0 0 0-2m.053-3.533a8 8 0 0 1 .92-.767 7 7 0 0 0 .746-.61 2.3 2.3 0 0 0 .468-.635q.189-.38.188-.883 0-.56-.246-1.048-.237-.486-.771-.792-.534-.305-1.362-.305-.862 0-1.411.347a2 2 0 0 0-.788.89q-.09.201-.148.413c-.111.414-.445.767-.874.767-.428 0-.784-.35-.71-.772q.106-.61.386-1.15.452-.875 1.37-1.394Q10.742 6 12.07 6q1.395 0 2.273.544.885.536 1.271 1.337T16 9.489q0 .817-.254 1.403-.255.577-.616.94-.353.363-.943.817-.468.372-.747.635-.27.264-.451.627-.075.149-.113.302c-.108.424-.422.787-.86.787-.437 0-.806-.356-.76-.79a2.95 2.95 0 0 1 .797-1.743"/></symbol>
+    <symbol id="i-person" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2M6.858 18.752c.605-1.868 2.722-3.24 5.142-3.24s4.537 1.372 5.142 3.24C15.712 19.844 13.933 20.5 12 20.5s-3.712-.656-5.142-1.748m11.469-1.095c-1.02-2.165-3.483-3.645-6.327-3.645s-5.307 1.48-6.327 3.645A8.46 8.46 0 0 1 3.5 12c0-4.687 3.813-8.5 8.5-8.5s8.5 3.813 8.5 8.5a8.46 8.46 0 0 1-2.173 5.657M12 6a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7m0 5.5c-1.103 0-2-.897-2-2s.897-2 2-2 2 .897 2 2-.897 2-2 2"/></symbol>
+    <symbol id="i-wheel" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="2.6" fill="currentColor"/><path d="M3.2 11h5.2M15.6 11h5.2M12 14.6V21" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path fill="currentColor" d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9l-5 4V5a2 2 0 0 1 2-2zm3.5 7.5a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6zm4.5 0a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6zm4.5 0a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6z"/></symbol>
+  </svg>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="header-nav" aria-label="主导航">
+      <a class="logo" href="https://www.tesla.cn/" target="_blank" rel="noopener noreferrer" aria-label="特斯拉中国">
+        <svg class="logo-svg" viewBox="0 0 342 35"><use href="#i-tesla"></use></svg>
+      </a>
+
+      <ul class="nav-center">
+        <li class="has-menu" data-menu="vehicles"><button type="button" class="nav-link" aria-expanded="false" aria-controls="mega-vehicles"><span>车辆</span></button></li>
+        <li class="has-menu" data-menu="energy"><button type="button" class="nav-link" aria-expanded="false" aria-controls="mega-energy"><span>能源</span></button></li>
+        <li class="has-menu" data-menu="charging"><button type="button" class="nav-link" aria-expanded="false" aria-controls="mega-charging"><span>充电</span></button></li>
+        <li><button type="button" class="nav-link"><span>发现</span></button></li>
+        <li><a class="nav-link" href="https://shop.tesla.cn/?redirect=no" target="_blank" rel="noopener noreferrer"><span>在线商店</span></a></li>
+      </ul>
+
+      <div class="nav-right">
+        <a class="icon-link" href="https://www.tesla.cn/support" target="_blank" rel="noopener noreferrer" aria-label="问题解答"><svg viewBox="0 0 24 24"><use href="#i-help"></use></svg></a>
+        <a class="icon-link" href="https://www.tesla.cn/teslaaccount" target="_blank" rel="noopener noreferrer" aria-label="账户"><svg viewBox="0 0 24 24"><use href="#i-person"></use></svg></a>
+      </div>
+    </nav>
+
+    <div class="mega" id="mega-vehicles" data-mega="vehicles">
+      <div class="mega-row">
+        <div class="mega-item">
+          <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto,w_220,c_scale/dpr_2.0/Mega-Menu-Vehicles-Model-3-APAC-LHD.jpg" alt="Model 3">
+          <p class="mega-name">Model 3</p>
+          <p class="mega-links"><a href="https://www.tesla.cn/model3-choose" target="_blank" rel="noopener noreferrer">了解</a><a class="is-primary" href="https://www.tesla.cn/model3/design" target="_blank" rel="noopener noreferrer">订购</a></p>
+        </div>
+        <div class="mega-item">
+          <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto,w_220,c_scale/dpr_2.0/Mega-Menu-Vehicles-Model-Y-CN.png" alt="Model Y">
+          <p class="mega-name">Model Y</p>
+          <p class="mega-links"><a href="https://www.tesla.cn/modely" target="_blank" rel="noopener noreferrer">了解</a><a class="is-primary" href="https://www.tesla.cn/modely/design" target="_blank" rel="noopener noreferrer">订购</a></p>
+        </div>
+        <div class="mega-item">
+          <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto,w_220,c_scale/dpr_2.0/Mega-Menu-Vehicles-Model-Y-L-CN.png" alt="Model Y L">
+          <p class="mega-name">Model Y L</p>
+          <p class="mega-links"><a href="https://www.tesla.cn/modely-L" target="_blank" rel="noopener noreferrer">了解</a><a class="is-primary" href="https://www.tesla.cn/modely/design?cfg=$MTY69" target="_blank" rel="noopener noreferrer">订购</a></p>
+        </div>
+        <div class="mega-item">
+          <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto,w_220,c_scale/dpr_2.0/Mega-Menu-Roadster.jpg" alt="Roadster">
+          <p class="mega-name">Roadster</p>
+          <p class="mega-links"><a class="is-primary" href="https://www.tesla.cn/roadster/reserve" target="_blank" rel="noopener noreferrer">预订</a></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="mega" id="mega-energy" data-mega="energy">
+      <div class="mega-row mega-row--compact">
+        <div class="mega-item">
+          <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto,w_220,c_scale/dpr_2.0/Mega-Menu-Energy-Powerwall-Global.png" alt="Powerwall">
+          <p class="mega-name">Powerwall</p>
+          <p class="mega-links"><a href="https://www.tesla.cn/powerwall" target="_blank" rel="noopener noreferrer">了解</a></p>
+        </div>
+        <div class="mega-item">
+          <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto,w_220,c_scale/dpr_2.0/Mega-Menu-Energy-Megapack.png" alt="Megapack">
+          <p class="mega-name">Megapack</p>
+          <p class="mega-links"><a href="https://www.tesla.cn/megapack" target="_blank" rel="noopener noreferrer">了解</a></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="mega" id="mega-charging" data-mega="charging">
+      <div class="mega-row">
+        <div class="mega-item">
+          <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto,w_220,c_scale/dpr_2.0/Mega-Menu-Charging-Charging-CN.png" alt="充电">
+          <p class="mega-name">充电</p>
+          <p class="mega-links"><a href="https://www.tesla.cn/charging" target="_blank" rel="noopener noreferrer">了解</a><a href="https://shop.tesla.cn/category/charging#charging.at-home" target="_blank" rel="noopener noreferrer">在线商店</a></p>
+        </div>
+        <div class="mega-item">
+          <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto,w_220,c_scale/dpr_2.0/Mega-Menu-Charging-Home-Charging-CN.png" alt="家庭充电">
+          <p class="mega-name">家庭充电</p>
+          <p class="mega-links"><a href="https://www.tesla.cn/home-charging" target="_blank" rel="noopener noreferrer">了解</a><a href="https://shop.tesla.cn/category/charging#charging.at-home" target="_blank" rel="noopener noreferrer">在线商店</a></p>
+        </div>
+        <div class="mega-item">
+          <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto,w_220,c_scale/dpr_2.0/Mega-Menu-Charging-Supercharging-APAC.png" alt="超级充电">
+          <p class="mega-name">超级充电</p>
+          <p class="mega-links"><a href="https://www.tesla.cn/supercharger" target="_blank" rel="noopener noreferrer">了解</a><a href="https://www.tesla.cn/findus" target="_blank" rel="noopener noreferrer">查找</a></p>
+        </div>
+      </div>
+    </div>
+  </header>
+  <div class="page-overlay" id="pageOverlay"></div>
+
+  <main>
+    <!-- Hero carousel -->
+    <section class="hero" id="hero" aria-label="精选内容">
+      <div class="hero-slide is-active">
+        <img class="hero-media" src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Promo-Model-3-Y-Desktop-CN-v3.jpg" alt="Model 3 和 Model Y">
+        <div class="hero-content">
+          <h1>Model 3, Model Y</h1>
+          <p class="hero-sub"><a href="https://www.tesla.cn/campaign/sales-promo-overview" target="_blank" rel="noopener noreferrer">限时 0 息金融方案和更多现行福利活动</a></p>
+          <p class="hero-actions">
+            <a class="btn btn--wide" href="https://www.tesla.cn/model3/design" target="_blank" rel="noopener noreferrer">订购 Model 3</a>
+            <a class="btn btn--wide" href="https://www.tesla.cn/modely/design" target="_blank" rel="noopener noreferrer">订购 Model Y</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="hero-slide">
+        <video class="hero-media" muted loop playsinline preload="metadata" poster="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Promo-TAD-Desktop-CN-Poster.png" src="https://digitalassets.tesla.com/tesla-contents/video/upload/f_auto,q_auto/Homepage-Promo-TAD-Desktop-CN.mp4"></video>
+        <div class="hero-content">
+          <h1>特斯拉辅助驾驶</h1>
+          <p class="hero-actions hero-actions--tight">
+            <a class="btn btn--wide" href="https://www.tesla.cn/tesla-assisted-driving" target="_blank" rel="noopener noreferrer">了解更多</a>
+            <a class="btn btn--white btn--wide" href="https://www.tesla.cn/drive" target="_blank" rel="noopener noreferrer">预约试驾</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="hero-slide hero-slide--dark">
+        <img class="hero-media hero-media--dim" src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto,w_220,c_scale/dpr_2.0/Mega-Menu-Roadster.jpg" alt="">
+        <div class="hero-content">
+          <img class="roadster-logo" src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Roadster-Logo-Final-Tablet.png" alt="Roadster">
+          <p class="hero-actions hero-actions--tight">
+            <a class="btn btn--wide" href="https://www.tesla.cn/roadster/reserve" target="_blank" rel="noopener noreferrer">立即预订</a>
+          </p>
+        </div>
+      </div>
+
+      <button type="button" class="hero-arrow hero-arrow--prev" aria-label="上一屏"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+      <button type="button" class="hero-arrow hero-arrow--next" aria-label="下一屏"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+      <div class="hero-dots" role="tablist" aria-label="轮播导航"></div>
+    </section>
+
+    <!-- Vehicle cards -->
+    <section class="cards-section" aria-label="车型">
+      <div class="card-carousel" id="vehicleCarousel">
+        <article class="promo-card">
+          <img class="promo-card__bg" src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Model-Y-L-Premium-Localized-Desktop-CN.jpg" alt="Model Y L">
+          <div class="promo-card__body">
+            <h2>Model Y L</h2>
+            <p class="promo-actions">
+              <a class="btn" href="https://www.tesla.cn/modely/design" target="_blank" rel="noopener noreferrer">立即订购</a>
+              <a class="btn btn--white" href="https://www.tesla.cn/modely#L" target="_blank" rel="noopener noreferrer">了解更多</a>
+            </p>
+          </div>
+        </article>
+        <article class="promo-card">
+          <img class="promo-card__bg" src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Model-Y-Desktop-LHD-CN.jpg" alt="Model Y">
+          <div class="promo-card__body">
+            <h2>Model Y</h2>
+            <p class="promo-actions">
+              <a class="btn" href="https://www.tesla.cn/modely/design" target="_blank" rel="noopener noreferrer">立即订购</a>
+              <a class="btn btn--white" href="https://www.tesla.cn/modely" target="_blank" rel="noopener noreferrer">了解更多</a>
+            </p>
+          </div>
+        </article>
+        <article class="promo-card">
+          <img class="promo-card__bg" src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Promo-Model-3-Y-Desktop-CN-v3.jpg" alt="Model 3">
+          <div class="promo-card__body">
+            <h2>Model 3</h2>
+            <p class="promo-actions">
+              <a class="btn" href="https://www.tesla.cn/model3/design" target="_blank" rel="noopener noreferrer">立即订购</a>
+              <a class="btn btn--white" href="https://www.tesla.cn/model3-choose" target="_blank" rel="noopener noreferrer">了解更多</a>
+            </p>
+          </div>
+        </article>
+        <article class="promo-card">
+          <img class="promo-card__bg" src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto,w_220,c_scale/dpr_2.0/Mega-Menu-Roadster.jpg" alt="Roadster">
+          <div class="promo-card__body">
+            <img class="promo-card__logo" src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Roadster-Logo-Final-Tablet.png" alt="Roadster">
+            <p class="promo-note">图片为 Roadster 发布会演示版本，实际预订及交付版本可能存在差异，具体以预订页面及最终交付为准。</p>
+            <p class="promo-actions">
+              <a class="btn" href="https://www.tesla.cn/roadster/reserve" target="_blank" rel="noopener noreferrer">立即预订</a>
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Feature grid -->
+    <section class="features" aria-label="金融服务与商店">
+      <article class="feature-card">
+        <div class="feature-card__text">
+          <h1>金融服务</h1>
+          <h4>访问我们的金融计算器，查看限时金融特惠方案。</h4>
+          <a class="btn btn--white btn--mid" href="https://www.tesla.cn/financing-calculator" target="_blank" rel="noopener noreferrer">了解更多</a>
+        </div>
+        <img class="feature-card__img" src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Grid-Financial-CN.png" alt="体验 Tesla">
+      </article>
+      <article class="feature-card">
+        <div class="feature-card__text">
+          <h1>Tesla 商店</h1>
+          <h4>访问 Tesla 在线商店，选购车辆配件和 Tesla 周边商品。</h4>
+          <a class="btn btn--white btn--mid" href="https://shop.tesla.cn/" target="_blank" rel="noopener noreferrer">立即订购</a>
+        </div>
+        <img class="feature-card__img" src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Grid-Accessories-Global.png" alt="配件">
+      </article>
+    </section>
+
+    <!-- Energy cards -->
+    <section class="cards-section cards-section--energy" aria-label="能源">
+      <div class="card-carousel" id="energyCarousel">
+        <article class="promo-card">
+          <img class="promo-card__bg" src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Powerwall-2-Desktop.jpg" alt="Powerwall">
+          <div class="promo-card__body promo-card__body--mid">
+            <h1>Powerwall</h1>
+            <p class="promo-sub">在停电期间保持家庭照明</p>
+            <p class="promo-actions">
+              <a class="btn" href="https://www.tesla.cn/powerwall" target="_blank" rel="noopener noreferrer">了解更多</a>
+            </p>
+          </div>
+        </article>
+        <article class="promo-card">
+          <img class="promo-card__bg" src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Megapack-Desktop-v2.jpg" alt="Megapack">
+          <div class="promo-card__body promo-card__body--mid">
+            <h1>Megapack</h1>
+            <p class="promo-sub">超大型电化学商用储能系统</p>
+            <p class="promo-actions">
+              <a class="btn" href="https://www.tesla.cn/megapack" target="_blank" rel="noopener noreferrer">了解更多</a>
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <nav aria-label="页脚">
+        <a href="https://www.tesla.cn/about" target="_blank" rel="noopener noreferrer">Tesla © 2026</a>
+        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">沪ICP备2021004806号-1</a>
+        <a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31011502017892" target="_blank" rel="noopener noreferrer">沪公网安备 31011502017892 号</a>
+        <a href="https://www.tesla.cn/businesslicense" target="_blank" rel="noopener noreferrer">营业执照</a>
+        <a href="https://www.tesla.cn/legal" target="_blank" rel="noopener noreferrer">隐私和法律</a>
+        <a href="https://www.tesla.cn/contact" target="_blank" rel="noopener noreferrer">联系我们</a>
+        <a href="https://www.tesla.cn/blog" target="_blank" rel="noopener noreferrer">最新消息</a>
+      </nav>
+    </footer>
+  </main>
+
+  <button type="button" class="chat-fab" aria-label="在线咨询"><svg viewBox="0 0 24 24"><use href="#i-chat"></use></svg></button>
+
+  <div class="testdrive-bar">
+    <a class="testdrive-btn" href="https://www.tesla.cn/drive" target="_blank" rel="noopener noreferrer">
+      <svg class="testdrive-icon" viewBox="0 0 24 24"><use href="#i-wheel"></use></svg>
+      <span>预约试驾</span>
+    </a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

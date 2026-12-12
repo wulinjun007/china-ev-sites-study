@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="no-referrer">
+  <title>吉利银河-新能源架构造车引领者-吉利银河汽车官方网站</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Fixed Auto-Hiding Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a class="header-logo" href="#hero" aria-label="吉利银河首页">
+        <img
+          src="https://dm30webimages.geely.com/GeelyPromotion/AYINHE/L7/logo/bai1.png"
+          alt="吉利银河"
+          width="110"
+          height="23"
+        >
+      </a>
+
+      <nav class="header-nav" aria-label="主导航">
+        <ul class="nav-list">
+          <li class="nav-item nav-item--mega" id="modelsNavTrigger">
+            <button
+              type="button"
+              class="nav-link nav-link--btn"
+              id="modelsToggleBtn"
+              aria-expanded="false"
+              aria-controls="modelsMegaMenu"
+            >车型</button>
+          </li>
+
+          <li class="nav-item">
+            <a
+              class="nav-link"
+              href="https://www.galaxy-geely.com/brandworldsector"
+              target="_blank"
+              rel="noopener noreferrer"
+            >关于银河</a>
+          </li>
+
+          <li class="nav-item">
+            <a
+              class="nav-link"
+              href="https://www.galaxy-geely.com/technologysector"
+              target="_blank"
+              rel="noopener noreferrer"
+            >银河科技生态</a>
+          </li>
+
+          <li class="nav-item">
+            <a
+              class="nav-link"
+              href="https://www.galaxy-geely.com/zh-CN/dealer"
+              target="_blank"
+              rel="noopener noreferrer"
+            >门店查询</a>
+          </li>
+
+          <li class="nav-item">
+            <a
+              class="nav-link"
+              href="http://www.galaxy-geely.com/servicestationamap"
+              target="_blank"
+              rel="noopener noreferrer"
+            >服务站查询</a>
+          </li>
+
+          <li class="nav-item nav-item--dropdown" id="businessDropdown">
+            <button
+              type="button"
+              class="nav-link nav-link--btn"
+              id="businessToggleBtn"
+              aria-expanded="false"
+              aria-controls="businessMenu"
+            >商务合作</button>
+            <div class="nav-dropdown" id="businessMenu" role="menu">
+              <a
+                class="nav-dropdown-link"
+                href="https://www.galaxy-geely.com/businessCooperation"
+                target="_blank"
+                rel="noopener noreferrer"
+                role="menuitem"
+              >银河A/星网</a>
+              <a
+                class="nav-dropdown-link"
+                href="https://www.galaxy-geely.com/businessCooperationV"
+                target="_blank"
+                rel="noopener noreferrer"
+                role="menuitem"
+              >银河形象店</a>
+              <a
+                class="nav-dropdown-link"
+                href="https://www.galaxy-geely.com/energy"
+                target="_blank"
+                rel="noopener noreferrer"
+                role="menuitem"
+              >浩瀚能源加盟</a>
+            </div>
+          </li>
+
+          <li class="nav-item nav-item--cta">
+            <a class="header-cta" href="#newTestDrive" id="headerTestDriveBtn">预约试驾</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 车型 Mega-Menu -->
+  <div class="mega-backdrop" id="megaBackdrop" aria-hidden="true"></div>
+  <section
+    class="mega-menu"
+    id="modelsMegaMenu"
+    aria-label="吉利银河全系车型"
+    aria-hidden="true"
+  >
+    <div class="mega-menu-inner">
+      <div class="mega-menu-head">
+        <div class="mega-tabs" role="tablist" aria-label="车型分类">
+          <button type="button" class="mega-tab is-active" data-category="all" role="tab" aria-selected="true">全部车型</button>
+          <button type="button" class="mega-tab" data-category="suv" role="tab" aria-selected="false">SUV</button>
+          <button type="button" class="mega-tab" data-category="sedan" role="tab" aria-selected="false">轿车</button>
+          <button type="button" class="mega-tab" data-category="mpv" role="tab" aria-selected="false">MPV</button>
+        </div>
+        <div class="mega-meta">
+          <span class="mega-hint">点击任意车型直达预约试驾</span>
+          <button type="button" class="mega-close" id="megaCloseBtn" aria-label="关闭车型菜单">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3 3L13 13M13 3L3 13" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="mega-grid" id="megaModelGrid"></div>
+    </div>
+  </section>
+
+  <main>
+    <!-- Band 1: Full-Screen Hero Carousel (y: 0–900px) -->
+    <section class="hero-section" id="hero" aria-label="热门车型展示">
+      <div class="hero-viewport" id="heroViewport">
+        <div class="hero-track" id="heroTrack">
+          <!-- Slide 1: 吉利银河M7远航家 -->
+          <article class="hero-slide is-active" data-slide-index="0" data-model="吉利银河M7远航家">
+            <img
+              class="hero-bg"
+              src="https://dm30webimages.geely.com/GeelyPromotion/AYINHE/M7/2026/1126/kv.pc1.jpg"
+              alt="吉利银河M7远航家 主流精品电混SUV引领者"
+            >
+            <div class="hero-scrim"></div>
+            <div class="hero-content">
+              <p class="hero-tagline">主流精品电混SUV引领者</p>
+              <h2 class="hero-title">吉利银河M7远航家</h2>
+              <div class="hero-actions">
+                <a
+                  class="hero-btn"
+                  href="https://www.galaxy-geely.com/M7#newTestDrive"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >预约试驾</a>
+                <a
+                  class="hero-btn"
+                  href="https://matrix.geely.com/mall-design/overview/2048586492373643265"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >立即定购</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 2: 吉利银河M8 -->
+          <article class="hero-slide" data-slide-index="1" data-model="吉利银河M8">
+            <img
+              class="hero-bg"
+              src="https://dm30webimages.geely.com/GeelyPromotion/AYINHE/M8/2026/1123/kv.pc.jpg"
+              alt="吉利银河M8 长续航旗舰大五座SUV"
+              loading="lazy"
+            >
+            <div class="hero-scrim"></div>
+            <div class="hero-content">
+              <p class="hero-tagline">长续航旗舰大五座SUV</p>
+              <h2 class="hero-title">吉利银河M8</h2>
+              <p class="hero-price">预售指导价19.98万元起</p>
+              <div class="hero-actions">
+                <a
+                  class="hero-btn"
+                  href="https://www.galaxy-geely.com/M8#newTestDrive"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >立即预约</a>
+                <a
+                  class="hero-btn"
+                  href="https://matrix.geely.com/mall-design/overview/2124789462216347650"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >立即订购</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 3: 全新吉利星愿 -->
+          <article class="hero-slide" data-slide-index="2" data-model="全新吉利星愿">
+            <img
+              class="hero-bg"
+              src="https://dm30webimages.geely.com/GeelyPromotion/ANEW2/E22H/2026/1106/kv.pc1.jpg"
+              alt="全新吉利星愿 新质感灵动纯电轿车"
+              loading="lazy"
+            >
+            <div class="hero-scrim"></div>
+            <div class="hero-content">
+              <p class="hero-tagline">新质感灵动纯电轿车</p>
+              <h2 class="hero-title">全新吉利星愿</h2>
+              <div class="hero-actions">
+                <a class="hero-btn js-select-model" href="#newTestDrive" data-model="全新吉利星愿">预约试驾</a>
+                <a class="hero-btn hero-btn--solid js-select-model" href="#newTestDrive" data-model="全新吉利星愿">立即定购</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 4: 吉利银河星耀6 EF -->
+          <article class="hero-slide" data-slide-index="3" data-model="吉利银河星耀6 EF">
+            <img
+              class="hero-bg"
+              src="https://dm30webimages.geely.com/GeelyPromotion/AYINHE/P162/EF/2026/1030/kv.pc.jpg"
+              alt="吉利银河星耀6 EF 新一代甲醇电混家轿"
+              loading="lazy"
+            >
+            <div class="hero-scrim"></div>
+            <div class="hero-content">
+              <p class="hero-tagline">新一代甲醇电混家轿</p>
+              <h2 class="hero-title">吉利银河星耀6 EF</h2>
+              <p class="hero-price">上市限时焕新价 7.68万元起</p>
+              <div class="hero-actions">
+                <a
+                  class="hero-btn"
+                  href="https://www.galaxy-geely.com/xingyao6ef#newTestDrive"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >预约试驾</a>
+                <a
+                  class="hero-btn"
+                  href="https://matrix.geely.com/mall-design/overview/2116089251331035138"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >立即定购</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 5: 银河战舰700 -->
+          <article class="hero-slide" data-slide-index="4" data-model="银河战舰700">
+            <img
+              class="hero-bg"
+              src="https://dm30webimages.geely.com/GeelyPromotion/AYINHE/ZJ700/2026/1009/kv.pc.jpg"
+              alt="银河战舰700 AI全地形硬核SUV"
+              loading="lazy"
+            >
+            <div class="hero-scrim"></div>
+            <div class="hero-content">
+              <p class="hero-tagline">AI全地形硬核SUV</p>
+              <h2 class="hero-title">银河战舰700</h2>
+              <p class="hero-price">上市先享指导价17.98万元起</p>
+              <div class="hero-actions">
+                <a class="hero-btn js-select-model" href="#newTestDrive" data-model="银河战舰700">预约试驾</a>
+                <a class="hero-btn hero-btn--solid js-select-model" href="#newTestDrive" data-model="银河战舰700">立即定购</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 6: 全新吉利银河E5 -->
+          <article class="hero-slide" data-slide-index="5" data-model="全新吉利银河E5">
+            <img
+              class="hero-bg"
+              src="https://dm30webimages.geely.com/GeelyPromotion/AYINHE/E5/newE5/2026/kv/1130pc.jpg"
+              alt="全新吉利银河E5 全球AI智充SUV"
+              loading="lazy"
+            >
+            <div class="hero-scrim"></div>
+            <div class="hero-content">
+              <p class="hero-tagline">全球AI智充SUV</p>
+              <h2 class="hero-title">全新吉利银河E5</h2>
+              <p class="hero-price">上市限时先享价9.78万元起</p>
+              <div class="hero-actions">
+                <a class="hero-btn js-select-model" href="#newTestDrive" data-model="全新吉利银河E5">预约试驾</a>
+                <a class="hero-btn hero-btn--solid js-select-model" href="#newTestDrive" data-model="全新吉利银河E5">立即定购</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 7: 吉利银河TT -->
+          <article class="hero-slide" data-slide-index="6" data-model="吉利银河TT">
+            <img
+              class="hero-bg"
+              src="https://dm30webimages.geely.com/GeelyPromotion/AYINHE/TT/2026/0910/kv.pc.jpg"
+              alt="吉利银河TT C级AI纯电运动轿车"
+              loading="lazy"
+            >
+            <div class="hero-scrim"></div>
+            <div class="hero-content">
+              <p class="hero-tagline">C级AI纯电运动轿车</p>
+              <h2 class="hero-title">吉利银河TT</h2>
+              <p class="hero-price">全球上市</p>
+              <div class="hero-actions">
+                <a class="hero-btn js-select-model" href="#newTestDrive" data-model="吉利银河TT">预约试驾</a>
+                <a class="hero-btn hero-btn--solid js-select-model" href="#newTestDrive" data-model="吉利银河TT">立即定购</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 8: 吉利银河星舰7 EV 远航家 -->
+          <article class="hero-slide" data-slide-index="7" data-model="吉利银河星舰7 EV 远航家">
+            <img
+              class="hero-bg"
+              src="https://dm30webimages.geely.com/GeelyPromotion/AYINHE/E145/2026/0509/kv.pc2.jpg"
+              alt="吉利银河星舰7 EV 远航家 国民精品长续航SUV"
+              loading="lazy"
+            >
+            <div class="hero-scrim"></div>
+            <div class="hero-content hero-content--title-first">
+              <h2 class="hero-title">吉利银河星舰7 EV 远航家</h2>
+              <p class="hero-tagline">国民精品长续航SUV</p>
+              <div class="hero-actions">
+                <a class="hero-btn js-select-model" href="#newTestDrive" data-model="吉利银河星舰7 EV 远航家">预约试驾</a>
+                <a class="hero-btn hero-btn--solid js-select-model" href="#newTestDrive" data-model="吉利银河星舰7 EV 远航家">立即定购</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Hero Arrows -->
+        <button type="button" class="hero-arrow hero-arrow--prev" id="heroPrevBtn" aria-label="上一张车型海报">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M12.5 4L6.5 10L12.5 16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <button type="button" class="hero-arrow hero-arrow--next" id="heroNextBtn" aria-label="下一张车型海报">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M7.5 4L13.5 10L7.5 16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+
+        <!-- Hero Dots -->
+        <div class="hero-dots" id="heroDots" role="tablist" aria-label="轮播页签"></div>
+      </div>
+    </section>
+
+    <!-- Band 2: Two-Card Showcase (y: 900–1800px) -->
+    <section class="showcase-section" id="showcase" aria-label="旗舰新品展示">
+      <img
+        class="showcase-bg"
+        src="https://galaxy.geely.com/-/media/5F60F99796934554906A81EF758F2F6D.ashx"
+        alt=""
+        aria-hidden="true"
+        loading="lazy"
+      >
+      <div class="showcase-inner">
+        <div class="showcase-grid">
+          <article class="showcase-card reveal-up js-select-model" data-model="吉利银河TT" tabindex="0" role="button" aria-label="了解并预约试驾吉利银河TT">
+            <div class="showcase-media">
+              <img
+                src="https://dm30webimages.geely.com/GeelyPromotion/AYINHE/pinpai/2026/2P/tt.pc.jpg"
+                alt="吉利银河TT C级AI纯电运动轿车"
+                width="690"
+                height="510"
+                loading="lazy"
+              >
+            </div>
+            <div class="showcase-caption">
+              <div class="showcase-text">
+                <h3>吉利银河TT</h3>
+                <p>C级AI纯电运动轿车</p>
+              </div>
+              <span class="showcase-more">预约试驾 &rarr;</span>
+            </div>
+          </article>
+
+          <article class="showcase-card reveal-up js-select-model" data-model="银河战舰700" tabindex="0" role="button" aria-label="了解并预约试驾银河战舰700">
+            <div class="showcase-media">
+              <img
+                src="https://dm30webimages.geely.com/GeelyPromotion/AYINHE/pinpai/2026/2P/700.pc.jpg"
+                alt="银河战舰700 AI全地形硬核SUV"
+                width="690"
+                height="510"
+                loading="lazy"
+              >
+            </div>
+            <div class="showcase-caption">
+              <div class="showcase-text">
+                <h3>银河战舰700</h3>
+                <p>AI全地形硬核SUV</p>
+              </div>
+              <span class="showcase-more">预约试驾 &rarr;</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 3: 预约试驾 Form Section (y: 1800–2602px) -->
+    <section class="testdrive-section" id="newTestDrive" aria-label="预约试驾">
+      <img
+        class="testdrive-bg"
+        src="https://dm30webimages.geely.com/GeelyPromotion/AYINHE/ZJ700/2026/1009/sj.pc.jpg"
+        alt="吉利银河预约试驾"
+        loading="lazy"
+      >
+      <div class="testdrive-inner">
+        <div class="testdrive-panel reveal-left" id="testDrivePanel">
+          <div class="testdrive-title">预约试驾</div>
+
+          <form class="testdrive-form" id="testDriveForm" novalidate>
+            <div class="form-field">
+              <label class="sr-only" for="tdModel">选择意向车型</label>
+              <select class="form-control form-select" id="tdModel" name="model" required></select>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label class="sr-only" for="tdCity">选择城市</label>
+                <select class="form-control form-select" id="tdCity" name="city" required></select>
+              </div>
+              <div class="form-field">
+                <label class="sr-only" for="tdDealer">选择门店</label>
+                <select class="form-control form-select" id="tdDealer" name="dealer" required></select>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label class="sr-only" for="tdName">您的姓名</label>
+              <input
+                class="form-control"
+                type="text"
+                id="tdName"
+                name="name"
+                placeholder="请输入您的姓名"
+                maxlength="24"
+                autocomplete="name"
+                required
+              >
+            </div>
+
+            <div class="form-field">
+              <label class="sr-only" for="tdPhone">手机号码</label>
+              <input
+                class="form-control"
+                type="tel"
+                id="tdPhone"
+                name="phone"
+                placeholder="请输入手机号码"
+                maxlength="11"
+                inputmode="numeric"
+                autocomplete="tel"
+                required
+              >
+            </div>
+
+            <div class="form-field form-field--code">
+              <label class="sr-only" for="tdCode">验证码</label>
+              <input
+                class="form-control"
+                type="text"
+                id="tdCode"
+                name="code"
+                placeholder="请输入验证码"
+                maxlength="6"
+                inputmode="numeric"
+                autocomplete="one-time-code"
+                required
+              >
+              <button type="button" class="code-btn" id="sendCodeBtn">获取验证码</button>
+            </div>
+
+            <p class="form-feedback" id="formFeedback" role="alert" aria-live="polite"></p>
+
+            <label class="privacy-row">
+              <input type="checkbox" id="tdPrivacy" name="privacy">
+              <span class="privacy-box" aria-hidden="true"></span>
+              <span class="privacy-text">
+                我已阅读并同意
+                <a
+                  href="https://www.galaxy-geely.com/policy"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >隐私政策</a>
+              </span>
+            </label>
+
+            <button type="submit" class="submit-btn" id="submitTestDriveBtn">立即预约</button>
+          </form>
+
+          <!-- Client-Side Success State -->
+          <div class="testdrive-success" id="testDriveSuccess" hidden>
+            <div class="success-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <circle cx="14" cy="14" r="13" stroke="#191919" stroke-width="1.6"/>
+                <path d="M8.5 14.2L12.3 18L19.5 10.5" stroke="#191919" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="success-heading">预约申请已生成</h3>
+            <p class="success-note">当前为本地交互演示，表单数据未发送至外部服务器。</p>
+            <dl class="success-summary" id="successSummary"></dl>
+            <button type="button" class="submit-btn" id="resetTestDriveBtn">重新预约</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 4: App / WeChat Band (y: 2602–3502px) -->
+    <section class="ecosystem-section" id="ecosystem" aria-label="吉利银河APP与微信公众号">
+      <img
+        class="ecosystem-bg"
+        src="https://dm30webimages.geely.com/GeelyPromotion/ANEW2/pinpai/bj.pc.jpg"
+        alt=""
+        aria-hidden="true"
+        loading="lazy"
+      >
+      <div class="ecosystem-inner">
+        <div class="ecosystem-blocks">
+          <div class="ecosystem-row reveal-up">
+            <div class="ecosystem-qr">
+              <img
+                src="https://dm30webimages.geely.com/GeelyPromotion/AYINHE/app/APPxiazai.png"
+                alt="下载吉利银河APP二维码"
+                width="138"
+                height="138"
+                loading="lazy"
+              >
+              <div class="ecosystem-qr-label">开启智慧车生活</div>
+            </div>
+            <div class="ecosystem-copy">
+              <p>下载吉利银河APP</p>
+              <h2>智行银河</h2>
+              <h3>尽享驾趣新时代</h3>
+            </div>
+          </div>
+
+          <div class="ecosystem-row ecosystem-row--wechat reveal-up">
+            <div class="ecosystem-qr ecosystem-qr--wechat">
+              <img
+                src="https://dm30webimages.geely.com/GeelyPromotion/AYINHE/app/weixin.png"
+                alt="吉利银河企业微信公众号二维码"
+                width="131"
+                height="131"
+                loading="lazy"
+              >
+              <div class="ecosystem-qr-label">开启智慧车生活</div>
+            </div>
+            <div class="ecosystem-copy">
+              <p>关注吉利银河企业微信公众号</p>
+              <h2>掌握最新资讯</h2>
+              <h3>享受最给力的购车优惠</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="ecosystem-device reveal-up">
+          <img
+            src="https://dm30webimages.geely.com/GeelyPromotion/AYINHE/app/2026/yhpc.png"
+            alt="吉利银河APP界面展示"
+            width="718"
+            height="753"
+            loading="lazy"
+          >
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Band 5: Footer (y: 3502–3633px) -->
+  <footer class="site-footer" id="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <nav class="footer-links" aria-label="底部导航">
+          <a href="https://zgh.com/" target="_blank" rel="noopener noreferrer">吉利控股集团</a>
+          <a href="https://www.galaxy-geely.com/energyservices" target="_blank" rel="noopener noreferrer">能源服务</a>
+          <a href="https://www.galaxy-geely.com/policy" target="_blank" rel="noopener noreferrer">隐私政策</a>
+          <a href="https://www.galaxy-geely.com/powersearch" target="_blank" rel="noopener noreferrer">动力电池回收网点</a>
+          <a href="https://job.geely.com/" target="_blank" rel="noopener noreferrer">加入我们</a>
+          <a href="tel:4006223223" class="footer-contact">联系我们</a>
+          <a href="tel:4006223223" class="footer-hotline">4006-223-223</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 浙江吉利控股集团有限公司 版权所有</span>
+        <span class="footer-sep" aria-hidden="true">|</span>
+        <span>浙ICP备11045738号</span>
+        <span class="footer-sep" aria-hidden="true">|</span>
+        <span>浙公网安备33010802013177号</span>
+        <span class="footer-sep" aria-hidden="true">|</span>
+        <span>吉利银河车载应用备案信息</span>
+        <span class="footer-sep" aria-hidden="true">|</span>
+        <span>中国互联网诚信示范单位</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cookie Consent Banner (matches first-viewport screenshot) -->
+  <aside class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie 隐私提示">
+    <button type="button" class="cookie-close" id="cookieCloseBtn" aria-label="关闭提示">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+        <path d="M2 2L12 12M12 2L2 12" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <p class="cookie-text">
+      我们使用 Cookie 以便您获得最佳体验、提供网站流量分析功能和社交媒体功能。我们的 Cookie 政策提供了有关我们如何使用 Cookie 的详细信息。单击“同意”即表示您同意我们使用Cookie，并请参阅我们的<a href="https://galaxy.geely.com/policy" target="_blank" rel="noopener noreferrer">【隐私政策】</a>以获取更多信息
+    </p>
+    <button type="button" class="cookie-accept" id="cookieAcceptBtn">同意</button>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>

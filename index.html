@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>汽车官网图鉴 · 19 个品牌官网的设计研究与 1:1 复刻</title>
+  <meta name="description" content="对比亚迪、特斯拉、蔚来、小米等 19 个汽车品牌官网做前端结构提取与 1:1 复刻，整理首屏形态、导航与配色等设计档案，并收录相关 GitHub 开源项目与全球官网参考。非官方设计研究。">
+  <meta name="referrer" content="no-referrer">
+  <link rel="canonical" href="https://wulinjun007.github.io/china-ev-sites-study/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%230071e3%22%2F%3E%3Cpath%20d%3D%22M14%2040l8-16%208%2016M38%2040l8-16%208%2016%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要内容</a>
+  <nav class="globalnav" aria-label="站点导航">
+    <div class="globalnav-inner">
+      <a class="globalnav-brand" href="#top"><span class="globalnav-mark" aria-hidden="true">EV</span>汽车官网图鉴</a>
+      <div class="globalnav-links" id="navLinks"><a href="#brands">品牌</a><a href="#patterns">设计档案</a><a href="#projects">GitHub 项目</a><a href="#global">全球参考</a><a href="#about">关于</a></div>
+      <div class="globalnav-end">
+        <a class="globalnav-cta" href="https://github.com/wulinjun007/china-ev-sites-study" target="_blank" rel="noopener noreferrer">GitHub<svg class="arrow" viewBox="0 0 14 14" aria-hidden="true"><path d="M3.2 10.8 10.8 3.2M4.6 3.2h6.2v6.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <button type="button" class="globalnav-burger" id="navBurger" aria-expanded="false" aria-controls="navLinks" aria-label="打开菜单"><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">汽车官网 · 设计研究</p>
+        <h1>19 个汽车品牌官网，<br>一屏纵览。</h1>
+        <p class="hero-sub">提取每个官网的前端结构并逐一手写复刻，再把首屏形态、导航、配色与字体整理成可横向对比的设计档案。</p>
+        <p class="hero-actions"><a class="btn" href="#brands">浏览品牌</a><a class="link link--ondark" href="#projects">查看 GitHub 项目<svg class="chev" viewBox="0 0 8 14" aria-hidden="true"><path d="M1.4 1.6 6.6 7l-5.2 5.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a></p>
+      </div>
+      <div class="hero-tiles">
+        <a class="tile tile--photo" href="#brands">
+          <img src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Promo-Model-3-Y-Desktop-CN-v3.jpg" alt="" decoding="async" referrerpolicy="no-referrer">
+          <span class="tile-body"><span class="tile-eyebrow">1:1 复刻预览</span><span class="tile-title">已上线 14 个品牌首页</span><span class="tile-sub">原站素材外链、代码逐站手写，在浏览器里直接打开对照。</span><span class="tile-link">打开复刻馆<svg class="chev" viewBox="0 0 8 14" aria-hidden="true"><path d="M1.4 1.6 6.6 7l-5.2 5.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span></span>
+        </a>
+        <a class="tile tile--ink" href="#patterns">
+          <span class="tile-body"><span class="tile-eyebrow">设计档案</span><span class="tile-title">17 个官网用轮播或视频开场</span><span class="tile-sub">首屏形态、固定导航、试驾入口与客服热线的横向统计。</span><span class="tile-link">查看统计<svg class="chev" viewBox="0 0 8 14" aria-hidden="true"><path d="M1.4 1.6 6.6 7l-5.2 5.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="数据概览">
+      <div class="stat"><p class="stat-num">19</p><p class="stat-label">品牌官网</p></div>
+      <div class="stat"><p class="stat-num">14</p><p class="stat-label">已上线 1:1 复刻</p></div>
+      <div class="stat"><p class="stat-num">43</p><p class="stat-label">相关 GitHub 项目</p></div>
+      <div class="stat"><p class="stat-num">28</p><p class="stat-label">已核验的全球链接</p></div>
+    </section>
+
+    <section class="section section--soft" id="brands">
+      <div class="section-head">
+        <h2>品牌官网图鉴。</h2>
+        <p class="section-sub">点击任意品牌，查看它的首屏形态、首页版块、车型、配色与字体，并可在线打开复刻预览。</p>
+      </div>
+      <div class="chips" role="group" aria-label="按系别筛选"><button type="button" class="chip is-on" data-filter="all" aria-pressed="true">全部 <span>19</span></button><button type="button" class="chip" data-filter="status:live" aria-pressed="false">已上线复刻 <span>14</span></button><button type="button" class="chip" data-filter="group:比亚迪系" aria-pressed="false">比亚迪系 <span>3</span></button><button type="button" class="chip" data-filter="group:特斯拉" aria-pressed="false">特斯拉 <span>1</span></button><button type="button" class="chip" data-filter="group:鸿蒙智行" aria-pressed="false">鸿蒙智行 <span>1</span></button><button type="button" class="chip" data-filter="group:小米集团" aria-pressed="false">小米集团 <span>1</span></button><button type="button" class="chip" data-filter="group:造车新势力" aria-pressed="false">造车新势力 <span>4</span></button><button type="button" class="chip" data-filter="group:吉利系" aria-pressed="false">吉利系 <span>2</span></button><button type="button" class="chip" data-filter="group:长安系" aria-pressed="false">长安系 <span>3</span></button><button type="button" class="chip" data-filter="group:上汽系" aria-pressed="false">上汽系 <span>2</span></button><button type="button" class="chip" data-filter="group:北汽系" aria-pressed="false">北汽系 <span>1</span></button><button type="button" class="chip" data-filter="group:东风系" aria-pressed="false">东风系 <span>1</span></button></div>
+      <p class="chips-result" id="chipsResult" aria-live="polite">共 19 个品牌</p>
+      <div class="brand-grid" id="brandGrid">
+      <button type="button" class="brand-card" data-slug="byd" data-group="比亚迪系" data-status="live" aria-haspopup="dialog" aria-label="比亚迪官网设计档案" style="--tint:#1b1f2a">
+        <img class="brand-card-img" src="https://www.byd.com/material/__CN/domestic-official/order-optional/ocean/haibao/2-haibao-07-ev/ev-p.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="brand-card-mark" aria-hidden="true">BYD</span><span class="brand-card-shade"></span>
+        <span class="brand-card-badges"><span class="pill pill--blue">1:1 复刻</span></span>
+        <span class="brand-card-text"><span class="brand-card-name">比亚迪<small>BYD</small></span><span class="brand-card-tag">新能源汽车世界冠军</span></span>
+      </button>
+      <button type="button" class="brand-card" data-slug="tesla" data-group="特斯拉" data-status="live" aria-haspopup="dialog" aria-label="特斯拉官网设计档案" style="--tint:#171a20">
+        <img class="brand-card-img" src="https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Promo-Model-3-Y-Desktop-CN-v3.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="brand-card-mark" aria-hidden="true">Tesla</span><span class="brand-card-shade"></span>
+        <span class="brand-card-badges"><span class="pill pill--blue">1:1 复刻</span></span>
+        <span class="brand-card-text"><span class="brand-card-name">特斯拉<small>Tesla</small></span><span class="brand-card-tag">纯电动车、太阳能和清洁能源</span></span>
+      </button>
+      <button type="button" class="brand-card" data-slug="aito" data-group="鸿蒙智行" data-status="live" aria-haspopup="dialog" aria-label="问界官网设计档案" style="--tint:#26282c">
+        <img class="brand-card-img" src="https://aito.auto/dam/content/dam/aito/cn/homepage/main/img/261127/m8-new-pc.webp" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="brand-card-mark" aria-hidden="true">AITO</span><span class="brand-card-shade"></span>
+        <span class="brand-card-badges"><span class="pill pill--blue">1:1 复刻</span></span>
+        <span class="brand-card-text"><span class="brand-card-name">问界<small>AITO</small></span><span class="brand-card-tag">赛力斯华为联合设计</span></span>
+      </button>
+      <button type="button" class="brand-card" data-slug="xiaomiev" data-group="小米集团" data-status="building" aria-haspopup="dialog" aria-label="小米汽车官网设计档案" style="--tint:#1d1d1f">
+        <img class="brand-card-img" src="https://s1.xiaomiev.com/activity-outer-assets/0328/images/n70_20260907/pc/n90.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="brand-card-mark" aria-hidden="true">Xiaomi EV</span><span class="brand-card-shade"></span>
+        <span class="brand-card-badges"><span class="pill pill--gray">复刻制作中</span></span>
+        <span class="brand-card-text"><span class="brand-card-name">小米汽车<small>Xiaomi EV</small></span><span class="brand-card-tag">小米汽车</span></span>
+      </button>
+      <button type="button" class="brand-card" data-slug="lixiang" data-group="造车新势力" data-status="live" aria-haspopup="dialog" aria-label="理想汽车官网设计档案" style="--tint:#191919">
+        <img class="brand-card-img" src="https://p.ampmake.com/lilibrary/711614947747780/ed8bb56e-32a3-4073-8172-f0eb23d321d7.jpg@d_progressive" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="brand-card-mark" aria-hidden="true">Li Auto</span><span class="brand-card-shade"></span>
+        <span class="brand-card-badges"><span class="pill pill--blue">1:1 复刻</span></span>
+        <span class="brand-card-text"><span class="brand-card-name">理想汽车<small>Li Auto</small></span><span class="brand-card-tag">创造移动的家，创造幸福的家</span></span>
+      </button>
+      <button type="button" class="brand-card" data-slug="leapmotor" data-group="造车新势力" data-status="live" aria-haspopup="dialog" aria-label="零跑汽车官网设计档案" style="--tint:#0b3b8c">
+        <img class="brand-card-img" src="https://ueapp-oss-static.leapmotor.com/img/web/webBannerConfigPicture/20261119/550990e3a6df4529b2182429cfb94a88.jpg?x-oss-process=image/format,webp" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="brand-card-mark" aria-hidden="true">Leapmotor</span><span class="brand-card-shade"></span>
+        <span class="brand-card-badges"><span class="pill pill--blue">1:1 复刻</span></span>
+        <span class="brand-card-text"><span class="brand-card-name">零跑汽车<small>Leapmotor</small></span><span class="brand-card-tag">零跑汽车</span></span>
+      </button>
+      <button type="button" class="brand-card" data-slug="nio" data-group="造车新势力" data-status="live" aria-haspopup="dialog" aria-label="蔚来官网设计档案" style="--tint:#00263a">
+        <img class="brand-card-img" src="https://cdn-public.nio.com/www-nio-cn/cms/zh_CN/page_new_homepage/1748155909545-1748155908238-5F2840021DD50F71.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="brand-card-mark" aria-hidden="true">NIO</span><span class="brand-card-shade"></span>
+        <span class="brand-card-badges"><span class="pill pill--blue">1:1 复刻</span></span>
+        <span class="brand-card-text"><span class="brand-card-name">蔚来<small>NIO</small></span><span class="brand-card-tag">NIO蔚来汽车官方网站</span></span>
+      </button>
+      <button type="button" class="brand-card" data-slug="xiaopeng" data-group="造车新势力" data-status="building" aria-haspopup="dialog" aria-label="小鹏汽车官网设计档案" style="--tint:#0c0e12">
+        <img class="brand-card-img" src="https://xps01.xiaopeng.com/cms/material/pic/2026/10-28/pic_20261028101223_62513.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="brand-card-mark" aria-hidden="true">XPENG</span><span class="brand-card-shade"></span>
+        <span class="brand-card-badges"><span class="pill pill--gray">复刻制作中</span></span>
+        <span class="brand-card-text"><span class="brand-card-name">小鹏汽车<small>XPENG</small></span><span class="brand-card-tag">未来出行探索者</span></span>
+      </button>
+      <button type="button" class="brand-card" data-slug="galaxy" data-group="吉利系" data-status="live" aria-haspopup="dialog" aria-label="吉利银河官网设计档案" style="--tint:#1c3f94">
+        <img class="brand-card-img" src="https://dm30webimages.geely.com/GeelyPromotion/AYINHE/M7/2026/1126/kv.pc1.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="brand-card-mark" aria-hidden="true">Geely Galaxy</span><span class="brand-card-shade"></span>
+        <span class="brand-card-badges"><span class="pill pill--blue">1:1 复刻</span></span>
+        <span class="brand-card-text"><span class="brand-card-name">吉利银河<small>Geely Galaxy</small></span><span class="brand-card-tag">新能源架构造车引领者</span></span>
+      </button>
+      <button type="button" class="brand-card" data-slug="deepal" data-group="长安系" data-status="live" aria-haspopup="dialog" aria-label="深蓝汽车官网设计档案" style="--tint:#14213d">
+        <img class="brand-card-img" src="https://files.deepal.com.cn/operate/official/2005476769730994178/202611/E426FF6C5710EE9EF2DDD2390FDE1011.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="brand-card-mark" aria-hidden="true">DEEPAL</span><span class="brand-card-shade"></span>
+        <span class="brand-card-badges"><span class="pill pill--blue">1:1 复刻</span></span>
+        <span class="brand-card-text"><span class="brand-card-name">深蓝汽车<small>DEEPAL</small></span><span class="brand-card-tag">科技深蓝 先达未来</span></span>
+      </button>
+      <button type="button" class="brand-card" data-slug="zeekr" data-group="吉利系" data-status="live" aria-haspopup="dialog" aria-label="极氪官网设计档案" style="--tint:#101820">
+        <img class="brand-card-img" src="https://zeekrlife-oss.zeekrlife.com/frontend/atom/atom_json/JSON-1732771792090/%C3%A9%C2%A6%C2%96%C3%A5%C2%B1%C2%8F-2fe899e999041445594d7e4bf920d06e.jpg?x-oss-process=image/format,webp" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="brand-card-mark" aria-hidden="true">ZEEKR</span><span class="brand-card-shade"></span>
+        <span class="brand-card-badges"><span class="pill pill--blue">1:1 复刻</span></span>
+        <span class="brand-card-text"><span class="brand-card-name">极氪<small>ZEEKR</small></span><span class="brand-card-tag">极氪官网</span></span>
+      </button>
+      <button type="button" class="brand-card brand-card--plain" data-slug="sgmw" data-group="上汽系" data-status="limited" aria-haspopup="dialog" aria-label="上汽通用五菱官网设计档案" style="--tint:#0a2f6b">
+        <span class="brand-card-mark" aria-hidden="true">SGMW</span><span class="brand-card-shade"></span>
+        <span class="brand-card-badges"><span class="pill pill--gray">仅本地预览</span></span>
+        <span class="brand-card-text"><span class="brand-card-name">上汽通用五菱<small>SGMW</small></span><span class="brand-card-tag">人民需要什么，五菱就造什么！</span></span>
+      </button>
+      <button type="button" class="brand-card" data-slug="changan" data-group="长安系" data-status="live" aria-haspopup="dialog" aria-label="长安汽车官网设计档案" style="--tint:#1f4e9a">
+        <img class="brand-card-img" src="https://www.changan.com.cn/uploads/chan_photosthumb/0b9d2744beee4627bfd3217c1b1eb40d.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="brand-card-mark" aria-hidden="true">Changan</span><span class="brand-card-shade"></span>
+        <span class="brand-card-badges"><span class="pill pill--blue">1:1 复刻</span></span>
+        <span class="brand-card-text"><span class="brand-card-name">长安汽车<small>Changan</small></span><span class="brand-card-tag">长安汽车官方网站</span></span>
+      </button>
+      <button type="button" class="brand-card" data-slug="fangchengbao" data-group="比亚迪系" data-status="live" aria-haspopup="dialog" aria-label="方程豹官网设计档案" style="--tint:#0a0a0b">
+        <img class="brand-card-img" src="https://www.fangchengbao.com/material/__CN/fangchengbao/product-detail/shayu/kv/pc-01.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="brand-card-mark" aria-hidden="true">FANGCHENGBAO</span><span class="brand-card-shade"></span>
+        <span class="brand-card-badges"><span class="pill pill--blue">1:1 复刻</span></span>
+        <span class="brand-card-text"><span class="brand-card-name">方程豹<small>FANGCHENGBAO</small></span><span class="brand-card-tag">方程豹汽车官网</span></span>
+      </button>
+      <button type="button" class="brand-card" data-slug="denza" data-group="比亚迪系" data-status="live" aria-haspopup="dialog" aria-label="腾势官网设计档案" style="--tint:#111316">
+        <img class="brand-card-img" src="https://www.denza.com/material/tengshiauto_cn/brand/pc-1215.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="brand-card-mark" aria-hidden="true">DENZA</span><span class="brand-card-shade"></span>
+        <span class="brand-card-badges"><span class="pill pill--blue">1:1 复刻</span></span>
+        <span class="brand-card-text"><span class="brand-card-name">腾势<small>DENZA</small></span><span class="brand-card-tag">科技安全新豪华汽车品牌</span></span>
+      </button>
+      <button type="button" class="brand-card" data-slug="avatr" data-group="长安系" data-status="live" aria-haspopup="dialog" aria-label="阿维塔官网设计档案" style="--tint:#26303a">
+        <img class="brand-card-img" src="https://static.avatr.com/pc-website/images/reev11/v1/pc/banner11.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="brand-card-mark" aria-hidden="true">AVATR</span><span class="brand-card-shade"></span>
+        <span class="brand-card-badges"><span class="pill pill--blue">1:1 复刻</span></span>
+        <span class="brand-card-text"><span class="brand-card-name">阿维塔<small>AVATR</small></span><span class="brand-card-tag">阿维塔汽车官网</span></span>
+      </button>
+      <button type="button" class="brand-card" data-slug="immotors" data-group="上汽系" data-status="live" aria-haspopup="dialog" aria-label="智己汽车官网设计档案" style="--tint:#232934">
+        <img class="brand-card-img" src="https://portal-static.immotors.com/images/portal/1784182742284%2540yhbw4sxu.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="brand-card-mark" aria-hidden="true">IM Motors</span><span class="brand-card-shade"></span>
+        <span class="brand-card-badges"><span class="pill pill--blue">1:1 复刻</span></span>
+        <span class="brand-card-text"><span class="brand-card-name">智己汽车<small>IM Motors</small></span><span class="brand-card-tag">智能时代出行的变革者</span></span>
+      </button>
+      <button type="button" class="brand-card brand-card--plain" data-slug="arcfox" data-group="北汽系" data-status="building" aria-haspopup="dialog" aria-label="极狐官网设计档案" style="--tint:#1c2b3a">
+        <span class="brand-card-mark" aria-hidden="true">ARCFOX</span><span class="brand-card-shade"></span>
+        <span class="brand-card-badges"><span class="pill pill--gray">复刻制作中</span></span>
+        <span class="brand-card-text"><span class="brand-card-name">极狐<small>ARCFOX</small></span><span class="brand-card-tag">蓝谷麦格纳旗下全新生态品牌</span></span>
+      </button>
+      <button type="button" class="brand-card" data-slug="voyah" data-group="东风系" data-status="building" aria-haspopup="dialog" aria-label="岚图官网设计档案" style="--tint:#1d2f4e">
+        <img class="brand-card-img" src="https://www.voyah.com.cn/website/advertisingbanner/image/1ea30c18-f0ea-4b91-9c51-dddc46c589981770618535951.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span class="brand-card-mark" aria-hidden="true">VOYAH</span><span class="brand-card-shade"></span>
+        <span class="brand-card-badges"><span class="pill pill--gray">复刻制作中</span></span>
+        <span class="brand-card-text"><span class="brand-card-name">岚图<small>VOYAH</small></span><span class="brand-card-tag">智慧岚图，成就幸福</span></span>
+      </button>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="patterns">
+      <div class="section-head">
+        <h2>首屏，几乎都在动。</h2>
+        <p class="section-sub">对 19 个官网逐项核对得到的四个事实。数字随数据文件自动计算。</p>
+      </div>
+      <div class="bento">
+        <div class="fact fact--wide"><p class="fact-big">17/19</p><p class="fact-text">首屏采用<b>轮播或视频</b>主视觉</p><p class="fact-sub">轮播 11 · 视频 6 · 单图 2</p></div>
+        <div class="fact"><p class="fact-big">15/17</p><p class="fact-text">使用<b>固定吸顶</b>导航</p><p class="fact-sub">另有 2 个未确认</p></div>
+        <div class="fact"><p class="fact-big">16/19</p><p class="fact-text">首页设有<b>预约试驾</b>入口</p><p class="fact-sub">按钮或胶囊入口</p></div>
+        <div class="fact"><p class="fact-big">13/19</p><p class="fact-text">在首页公示<b>客服热线</b></p><p class="fact-sub">多为 400 / 95 开头号码</p></div>
+        <div class="fact fact--legend">
+          <div class="legend">
+          <div class="legend-row"><span class="legend-label">轮播主视觉<span>11</span></span><span class="legend-names">比亚迪、特斯拉、问界、小米汽车、小鹏汽车、吉利银河、长安汽车、方程豹、阿维塔、极狐、岚图</span></div>
+          <div class="legend-row"><span class="legend-label">视频主视觉<span>6</span></span><span class="legend-names">理想汽车、零跑汽车、蔚来、深蓝汽车、上汽通用五菱、腾势</span></div>
+          <div class="legend-row"><span class="legend-label">单图主视觉<span>2</span></span><span class="legend-names">极氪、智己汽车</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-head">
+        <h2>带源码的参考库。</h2>
+        <p class="section-sub">在 GitHub 检索并人工筛出的 43 个相关项目：官网复刻与展厅、3D 看车、苹果风与 Liquid Glass，以及围绕这些品牌的社区开源生态。星标数为 2026-12-13 的快照。</p>
+      </div>
+      <div class="seg-control" role="group" aria-label="项目分类"><button type="button" class="seg is-on" data-cat="all" aria-pressed="true">全部<span>43</span></button><button type="button" class="seg" data-cat="replica" aria-pressed="false">汽车官网复刻与展厅<span>10</span></button><button type="button" class="seg" data-cat="3d" aria-pressed="false">3D 看车与配置器<span>7</span></button><button type="button" class="seg" data-cat="apple" aria-pressed="false">苹果风与 Liquid Glass<span>10</span></button><button type="button" class="seg" data-cat="community" aria-pressed="false">品牌社区开源生态<span>16</span></button></div>
+      <div class="proj-grid" id="projGrid">
+        <a class="proj reveal" href="https://github.com/VadimNotJustDev/TeslaClone" target="_blank" rel="noopener noreferrer" data-category="replica">
+        <span class="proj-top"><span class="proj-name">TeslaClone</span><span class="proj-stars" title="81 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>81</span></span>
+        <span class="proj-owner">VadimNotJustDev</span>
+        <span class="proj-note">特斯拉官网首页复刻</span>
+        
+        <span class="proj-meta"><span>JavaScript</span><span>最近推送 2021-02</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/rocketseat-content/youtube-clone-tesla-homepage" target="_blank" rel="noopener noreferrer" data-category="replica">
+        <span class="proj-top"><span class="proj-name">youtube-clone-tesla-homepage</span><span class="proj-stars" title="37 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>37</span></span>
+        <span class="proj-owner">rocketseat-content</span>
+        <span class="proj-note">特斯拉首页 UI 复刻教学项目</span>
+        <span class="proj-desc">Tesla Homepage UI Clone</span>
+        <span class="proj-meta"><span>TypeScript</span><span>最近推送 2020-09</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/ksowah/TESLA-CLONE" target="_blank" rel="noopener noreferrer" data-category="replica">
+        <span class="proj-top"><span class="proj-name">TESLA-CLONE</span><span class="proj-stars" title="33 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>33</span></span>
+        <span class="proj-owner">ksowah</span>
+        <span class="proj-note">React 实现的特斯拉官网复刻</span>
+        <span class="proj-desc">This is a cloned website of the official tesla page built with react js</span>
+        <span class="proj-meta"><span>JavaScript</span><span>最近推送 2022-03</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/FryTiger01/Tesla-Website-Clone" target="_blank" rel="noopener noreferrer" data-category="replica">
+        <span class="proj-top"><span class="proj-name">Tesla-Website-Clone</span><span class="proj-stars" title="11 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>11</span></span>
+        <span class="proj-owner">FryTiger01</span>
+        <span class="proj-note">原生 HTML / CSS / JS 复刻特斯拉官网</span>
+        <span class="proj-desc">cloning website tesla for html , css ,  javascript</span>
+        <span class="proj-meta"><span>HTML</span><span>最近推送 2022-06</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/KaygNas/su7-webgpu" target="_blank" rel="noopener noreferrer" data-category="replica">
+        <span class="proj-top"><span class="proj-name">su7-webgpu</span><span class="proj-stars" title="2 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>2</span></span>
+        <span class="proj-owner">KaygNas</span>
+        <span class="proj-note">尝试复刻小米 SU7 官网，基于 WebGPU</span>
+        <span class="proj-desc">Attempt to replicate xiaomi su7 website</span>
+        <span class="proj-meta"><span>TypeScript</span><span>最近推送 2024-05</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/yutianyaonb-66/Xpeng-Automotive" target="_blank" rel="noopener noreferrer" data-category="replica">
+        <span class="proj-top"><span class="proj-name">Xpeng-Automotive</span><span class="proj-stars" title="1 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>1</span></span>
+        <span class="proj-owner">yutianyaonb-66</span>
+        <span class="proj-note">模仿小鹏官网的练习型 Web 应用</span>
+        <span class="proj-desc">This project is a practice web application that mimics the XPeng Motors official website. It is built using Next.js and demonstrates modern React features, serv</span>
+        <span class="proj-meta"><span>TypeScript</span><span>最近推送 2025-09</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/Luscion/Zeekr-Project-" target="_blank" rel="noopener noreferrer" data-category="replica">
+        <span class="proj-top"><span class="proj-name">Zeekr-Project-</span><span class="proj-stars" title="0 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>0</span></span>
+        <span class="proj-owner">Luscion</span>
+        <span class="proj-note">极氪官网的实验性设计</span>
+        <span class="proj-desc">Experimental design for Zeekr EV website</span>
+        <span class="proj-meta"><span>SCSS</span><span>最近推送 2024-10</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/Eslamraafat1/Car" target="_blank" rel="noopener noreferrer" data-category="replica">
+        <span class="proj-top"><span class="proj-name">Car</span><span class="proj-stars" title="3 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>3</span></span>
+        <span class="proj-owner">Eslamraafat1</span>
+        <span class="proj-note">Next.js + Three.js 的滚动驱动汽车展示站</span>
+        <span class="proj-desc">Animated car showcase website with scroll-driven effects. Next.js, Three.js, GSAP, Anime.js, Framer Motion and Lenis smooth scrolling.</span>
+        <span class="proj-meta"><span>TypeScript</span><span>最近推送 2026-11</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/bedimcode/landing-page-lamborghini" target="_blank" rel="noopener noreferrer" data-category="replica">
+        <span class="proj-top"><span class="proj-name">landing-page-lamborghini</span><span class="proj-stars" title="41 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>41</span></span>
+        <span class="proj-owner">bedimcode</span>
+        <span class="proj-note">响应式汽车落地页（HTML / CSS / JS）</span>
+        <span class="proj-desc">Responsive Car Landing Page HTML CSS And JavaScript</span>
+        <span class="proj-meta"><span>SCSS</span><span>最近推送 2023-11</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/wulinjun007/zeekr-9x-showroom" target="_blank" rel="noopener noreferrer" data-category="replica">
+        <span class="proj-top"><span class="proj-name">zeekr-9x-showroom</span><span class="proj-stars" title="1 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>1</span></span>
+        <span class="proj-owner">wulinjun007 · <em>本站作者</em></span>
+        <span class="proj-note">极氪 9X 交互式 Three.js 展厅（本站作者的项目）</span>
+        <span class="proj-desc">ZEEKR 9X interactive Three.js showroom: materials, HMI scenarios, model inspection and adaptive rendering</span>
+        <span class="proj-meta"><span>TypeScript</span><span>最近推送 2026-09</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/rendercodeninja/automotive-configurator" target="_blank" rel="noopener noreferrer" data-category="3d">
+        <span class="proj-top"><span class="proj-name">automotive-configurator</span><span class="proj-stars" title="129 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>129</span></span>
+        <span class="proj-owner">rendercodeninja</span>
+        <span class="proj-note">WebGL 外观配置演示</span>
+        <span class="proj-desc">A web demo app for configuring the visual look of a retail car using WebGL rendering. The project was created using ThreeJS WebGL library with model formats in</span>
+        <span class="proj-meta"><span>JavaScript</span><span>最近推送 2024-02</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/Prajyot-Desai/AutoVerse" target="_blank" rel="noopener noreferrer" data-category="3d">
+        <span class="proj-top"><span class="proj-name">AutoVerse</span><span class="proj-stars" title="25 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>25</span></span>
+        <span class="proj-owner">Prajyot-Desai</span>
+        <span class="proj-note">React + TypeScript 的 3D 展厅与配置器</span>
+        <span class="proj-desc">A premium 3D car showroom and configurator built with React, TypeScript, and Three.js. Explore vehicles, customize colours and options, compare specifications,</span>
+        <span class="proj-meta"><span>TypeScript</span><span>最近推送 2026-11</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/AlterClassIO/react-car-configurator" target="_blank" rel="noopener noreferrer" data-category="3d">
+        <span class="proj-top"><span class="proj-name">react-car-configurator</span><span class="proj-stars" title="30 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>30</span></span>
+        <span class="proj-owner">AlterClassIO</span>
+        <span class="proj-note">React 课程项目：车辆配置器起始代码</span>
+        <span class="proj-desc">Starter code for the React Hooks course project</span>
+        <span class="proj-meta"><span>JavaScript</span><span>最近推送 2021-03</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/longtv2222/3D-Car-Viewer" target="_blank" rel="noopener noreferrer" data-category="3d">
+        <span class="proj-top"><span class="proj-name">3D-Car-Viewer</span><span class="proj-stars" title="22 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>22</span></span>
+        <span class="proj-owner">longtv2222</span>
+        <span class="proj-note">React 3D 看车与换色</span>
+        <span class="proj-desc">A React app for viewing 3D cars and changing cars colors!</span>
+        <span class="proj-meta"><span>TypeScript</span><span>最近推送 2026-03</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/droduit/react-audi-configurator" target="_blank" rel="noopener noreferrer" data-category="3d">
+        <span class="proj-top"><span class="proj-name">react-audi-configurator</span><span class="proj-stars" title="8 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>8</span></span>
+        <span class="proj-owner">droduit</span>
+        <span class="proj-note">React 奥迪车型配置器</span>
+        <span class="proj-desc">React app to configure Audi cars in a wink. Distinguish clearly the differences between colors and options</span>
+        <span class="proj-meta"><span>JavaScript</span><span>最近推送 2020-10</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/Yechuanjie/xiaomi-su7" target="_blank" rel="noopener noreferrer" data-category="3d">
+        <span class="proj-top"><span class="proj-name">xiaomi-su7</span><span class="proj-stars" title="77 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>77</span></span>
+        <span class="proj-owner">Yechuanjie</span>
+        <span class="proj-note">小米 SU7 3D 模型演示</span>
+        <span class="proj-desc">🚗 小米 SU7 3D 模型演示</span>
+        <span class="proj-meta"><span>TypeScript</span><span>最近推送 2026-12</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/carcutter/cars-webplayer-js" target="_blank" rel="noopener noreferrer" data-category="3d">
+        <span class="proj-top"><span class="proj-name">cars-webplayer-js</span><span class="proj-stars" title="17 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>17</span></span>
+        <span class="proj-owner">carcutter</span>
+        <span class="proj-note">可嵌入网页的沉浸式看车 WebPlayer（厂商 SDK）</span>
+        <span class="proj-desc">WebPlayer: CarCutter&#39;s immersive car showrooms in any website, as a framework-agnostic web component.</span>
+        <span class="proj-meta"><span>TypeScript</span><span>最近推送 2026-12</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/rdev/liquid-glass-react" target="_blank" rel="noopener noreferrer" data-category="apple">
+        <span class="proj-top"><span class="proj-name">liquid-glass-react</span><span class="proj-stars" title="6940 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>6.9k</span></span>
+        <span class="proj-owner">rdev</span>
+        <span class="proj-note">Apple Liquid Glass 效果的 React 实现</span>
+        <span class="proj-desc">Apple&#39;s Liquid Glass effect for React</span>
+        <span class="proj-meta"><span>TypeScript</span><span>最近推送 2025-06</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/bilalgursen/liquid-glass" target="_blank" rel="noopener noreferrer" data-category="apple">
+        <span class="proj-top"><span class="proj-name">liquid-glass</span><span class="proj-stars" title="6372 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>6.4k</span></span>
+        <span class="proj-owner">bilalgursen</span>
+        <span class="proj-note">React 玻璃质感控件集</span>
+        <span class="proj-desc">Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics.</span>
+        <span class="proj-meta"><span>TypeScript</span><span>最近推送 2026-12</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/VII-Cae/hyalite--liquid-glass" target="_blank" rel="noopener noreferrer" data-category="apple">
+        <span class="proj-top"><span class="proj-name">hyalite--liquid-glass</span><span class="proj-stars" title="288 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>288</span></span>
+        <span class="proj-owner">VII-Cae</span>
+        <span class="proj-note">Web 端折射式液态玻璃：SDF 镜片贴图 + SVG 位移</span>
+        <span class="proj-desc">Real refraction liquid glass for the web: SDF lens maps + SVG displacement + backdrop-filter. One file, no WebGL.</span>
+        <span class="proj-meta"><span>JavaScript</span><span>最近推送 2026-09</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/zakisheriff/Liquid-Glass" target="_blank" rel="noopener noreferrer" data-category="apple">
+        <span class="proj-top"><span class="proj-name">Liquid-Glass</span><span class="proj-stars" title="351 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>351</span></span>
+        <span class="proj-owner">zakisheriff</span>
+        <span class="proj-note">面向网站的 Liquid Glass（React / Next.js）</span>
+        <span class="proj-desc">Apple&#39;s iOS 26/27 Liquid Glass for Website (React/Next js)</span>
+        <span class="proj-meta"><span>TypeScript</span><span>最近推送 2026-11</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/kubai087/glasswork" target="_blank" rel="noopener noreferrer" data-category="apple">
+        <span class="proj-top"><span class="proj-name">glasswork</span><span class="proj-stars" title="141 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>141</span></span>
+        <span class="proj-owner">kubai087</span>
+        <span class="proj-note">可拆解、可复制的 Liquid Glass CSS 材质</span>
+        <span class="proj-desc">A liquid glass material you can take apart, tune and copy as CSS: a refracting thick rim, wallpaper-adaptive ink and live wallpapers, in a playground.</span>
+        <span class="proj-meta"><span>JavaScript</span><span>最近推送 2026-11</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/nikdelvin/liquid-glass" target="_blank" rel="noopener noreferrer" data-category="apple">
+        <span class="proj-top"><span class="proj-name">liquid-glass</span><span class="proj-stars" title="122 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>122</span></span>
+        <span class="proj-owner">nikdelvin</span>
+        <span class="proj-note">Apple Liquid Glass 效果复现</span>
+        <span class="proj-desc">🫧 Pixel-perfect recreation of Apple&#39;s iOS 26 Liquid Glass effect using only CSS and SVG filters. Includes LiquidGlass containers, LiquidText, and LiquidButton c</span>
+        <span class="proj-meta"><span>Astro</span><span>最近推送 2025-12</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/adrianhajdin/gsap_macbook_landing" target="_blank" rel="noopener noreferrer" data-category="apple">
+        <span class="proj-top"><span class="proj-name">gsap_macbook_landing</span><span class="proj-stars" title="218 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>218</span></span>
+        <span class="proj-owner">adrianhajdin</span>
+        <span class="proj-note">苹果风落地页：React + Three.js + GSAP</span>
+        <span class="proj-desc">Apple-style website built with React, Three.js, GSAP, and TailwindCSS. Create immersive 3D product scenes with realistic lighting, scroll-triggered animations,</span>
+        <span class="proj-meta"><span>JavaScript</span><span>最近推送 2025-10</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/sanidhyy/apple-clone" target="_blank" rel="noopener noreferrer" data-category="apple">
+        <span class="proj-top"><span class="proj-name">apple-clone</span><span class="proj-stars" title="173 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>173</span></span>
+        <span class="proj-owner">sanidhyy</span>
+        <span class="proj-note">iPhone 风格的 Three.js + GSAP 动效网站</span>
+        <span class="proj-desc">Modern iPhone 15 inspired website using Three.js and GSAP animations.</span>
+        <span class="proj-meta"><span>JavaScript</span><span>最近推送 2026-12</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/bisrat-lab/apple-website-replica-with-React" target="_blank" rel="noopener noreferrer" data-category="apple">
+        <span class="proj-top"><span class="proj-name">apple-website-replica-with-React</span><span class="proj-stars" title="27 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>27</span></span>
+        <span class="proj-owner">bisrat-lab</span>
+        <span class="proj-note">React 复刻 Apple 官网</span>
+        <span class="proj-desc">Apple Replica Website with React</span>
+        <span class="proj-meta"><span>JavaScript</span><span>最近推送 2026-02</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/this-ezzy/apple-clone-typescript" target="_blank" rel="noopener noreferrer" data-category="apple">
+        <span class="proj-top"><span class="proj-name">apple-clone-typescript</span><span class="proj-stars" title="12 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>12</span></span>
+        <span class="proj-owner">this-ezzy</span>
+        <span class="proj-note">TypeScript 复刻 Apple 网站页面</span>
+        <span class="proj-desc">Apple Clone is a meticulously crafted replica of one of Apple&#39;s website designs, aimed at showcasing and selling Apple products. This project seamlessly integra</span>
+        <span class="proj-meta"><span>TypeScript</span><span>最近推送 2023-07</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/timdorr/tesla-api" target="_blank" rel="noopener noreferrer" data-category="community">
+        <span class="proj-top"><span class="proj-name">tesla-api</span><span class="proj-stars" title="2073 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>2.1k</span></span>
+        <span class="proj-owner">timdorr</span>
+        <span class="proj-note">非官方的特斯拉车主 API 文档（Ruby gem）</span>
+        <span class="proj-desc">🚘 A Ruby gem and unofficial documentation of Tesla&#39;s JSON API for the Model S, 3, X, and Y.</span>
+        <span class="proj-meta"><span>Ruby</span><span>最近推送 2026-03</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/shihabal3amri/DiAuto" target="_blank" rel="noopener noreferrer" data-category="community">
+        <span class="proj-top"><span class="proj-name">DiAuto</span><span class="proj-stars" title="604 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>604</span></span>
+        <span class="proj-owner">shihabal3amri</span>
+        <span class="proj-note">比亚迪 DiLink 的无线 / USB Android Auto 接收端</span>
+        <span class="proj-desc">Wireless and USB Android Auto receiver for BYD DiLink. No extra phone app or dongle.</span>
+        <span class="proj-meta"><span>Kotlin</span><span>最近推送 2026-11</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/AndyShaman/BYDMate" target="_blank" rel="noopener noreferrer" data-category="community">
+        <span class="proj-top"><span class="proj-name">BYDMate</span><span class="proj-stars" title="591 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>591</span></span>
+        <span class="proj-owner">AndyShaman</span>
+        <span class="proj-note">比亚迪 DiLink 车机应用</span>
+        <span class="proj-desc">BYD DiLink app (3.0/5.0/5.1, UI7): split screen 1/3+2/3, navigation on instrument cluster, Yandex Navigator on HUD, blind-spot cameras, Russian voice AI agent,</span>
+        <span class="proj-meta"><span>Kotlin</span><span>最近推送 2026-12</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/jkaberg/hass-byd-vehicle" target="_blank" rel="noopener noreferrer" data-category="community">
+        <span class="proj-top"><span class="proj-name">hass-byd-vehicle</span><span class="proj-stars" title="357 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>357</span></span>
+        <span class="proj-owner">jkaberg</span>
+        <span class="proj-note">比亚迪车辆 Home Assistant 集成</span>
+        <span class="proj-desc">Custom HASS integration for BYD vehicles.</span>
+        <span class="proj-meta"><span>Python</span><span>最近推送 2026-12</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/C3H3-AI/ha-lixiang" target="_blank" rel="noopener noreferrer" data-category="community">
+        <span class="proj-top"><span class="proj-name">ha-lixiang</span><span class="proj-stars" title="33 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>33</span></span>
+        <span class="proj-owner">C3H3-AI</span>
+        <span class="proj-note">理想汽车 Home Assistant 集成</span>
+        <span class="proj-desc">理想汽车 Home Assistant 集成 —— 实时车辆状态 + 远程控制 + Lovelace 卡片</span>
+        <span class="proj-meta"><span>Python</span><span>最近推送 2026-12</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/egordanilenko/ha-voyah-ru" target="_blank" rel="noopener noreferrer" data-category="community">
+        <span class="proj-top"><span class="proj-name">ha-voyah-ru</span><span class="proj-stars" title="16 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>16</span></span>
+        <span class="proj-owner">egordanilenko</span>
+        <span class="proj-note">岚图车辆 Home Assistant 集成（俄语社区）</span>
+        <span class="proj-desc">Custom Home Assistant integration for Voyah vehicles via Voyah Assist API</span>
+        <span class="proj-meta"><span>Python</span><span>最近推送 2026-10</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/xor777/denza-lab" target="_blank" rel="noopener noreferrer" data-category="community">
+        <span class="proj-top"><span class="proj-name">denza-lab</span><span class="proj-stars" title="17 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>17</span></span>
+        <span class="proj-owner">xor777</span>
+        <span class="proj-note">腾势车机 companion 应用</span>
+        <span class="proj-desc">Denza Apps – a useful companion app for Denza cars, running on the BYD DiLink head unit. Plus the remote tooling and reverse-engineering research behind it.</span>
+        <span class="proj-meta"><span>Kotlin</span><span>最近推送 2026-11</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/qwec01/ARCFOX_dbc" target="_blank" rel="noopener noreferrer" data-category="community">
+        <span class="proj-top"><span class="proj-name">ARCFOX_dbc</span><span class="proj-stars" title="7 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>7</span></span>
+        <span class="proj-owner">qwec01</span>
+        <span class="proj-note">极狐汽车 CAN 总线 DBC 文件</span>
+        <span class="proj-desc">极狐汽车IBUS2总线及BMS总线DBC文件</span>
+        <span class="proj-meta"><span>—</span><span>最近推送 2024-03</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/borconi/openzeekr" target="_blank" rel="noopener noreferrer" data-category="community">
+        <span class="proj-top"><span class="proj-name">openzeekr</span><span class="proj-stars" title="96 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>96</span></span>
+        <span class="proj-owner">borconi</span>
+        <span class="proj-note">极氪（欧盟）Android companion 应用</span>
+        <span class="proj-desc">Clean Android companion app for Zeekr (EU) - cloud remote control + BLE digital-key research. Bring your own keys.</span>
+        <span class="proj-meta"><span>Kotlin</span><span>最近推送 2026-12</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/Fryyyyy/zeekr_ev_api" target="_blank" rel="noopener noreferrer" data-category="community">
+        <span class="proj-top"><span class="proj-name">zeekr_ev_api</span><span class="proj-stars" title="52 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>52</span></span>
+        <span class="proj-owner">Fryyyyy</span>
+        <span class="proj-note">极氪车辆 API（社区）</span>
+        <span class="proj-desc">API for interacting with Zeekr EVs</span>
+        <span class="proj-meta"><span>Python</span><span>最近推送 2026-12</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/andreadegiovine/homeassistant-stellantis-vehicles" target="_blank" rel="noopener noreferrer" data-category="community">
+        <span class="proj-top"><span class="proj-name">homeassistant-stellantis-vehicles</span><span class="proj-stars" title="318 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>318</span></span>
+        <span class="proj-owner">andreadegiovine</span>
+        <span class="proj-note">Stellantis 车型 Home Assistant 集成（含零跑）</span>
+        <span class="proj-desc">Integrate Stellantis vehicles on Home Assistant (Leapmotor, PSA, Uconnect)</span>
+        <span class="proj-meta"><span>Python</span><span>最近推送 2026-12</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/ProtossBlaster/leapmotor-mate" target="_blank" rel="noopener noreferrer" data-category="community">
+        <span class="proj-top"><span class="proj-name">leapmotor-mate</span><span class="proj-stars" title="155 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>155</span></span>
+        <span class="proj-owner">ProtossBlaster</span>
+        <span class="proj-note">零跑行程记录、充电日志与远程控制</span>
+        <span class="proj-desc">Trip tracking, charge logging and remote control for Leapmotor vehicles (B05/B10/C10/T03 — battery-electric and REEV range-extender) — Home Assistant add-on or</span>
+        <span class="proj-meta"><span>Python</span><span>最近推送 2026-12</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/kerniger/leapmotor-ha" target="_blank" rel="noopener noreferrer" data-category="community">
+        <span class="proj-top"><span class="proj-name">leapmotor-ha</span><span class="proj-stars" title="85 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>85</span></span>
+        <span class="proj-owner">kerniger</span>
+        <span class="proj-note">零跑车辆非官方 Home Assistant 集成</span>
+        <span class="proj-desc">Unofficial Home Assistant integration for Leapmotor vehicles</span>
+        <span class="proj-meta"><span>Python</span><span>最近推送 2026-10</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/markoceri/leapconnect" target="_blank" rel="noopener noreferrer" data-category="community">
+        <span class="proj-top"><span class="proj-name">leapconnect</span><span class="proj-stars" title="50 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>50</span></span>
+        <span class="proj-owner">markoceri</span>
+        <span class="proj-note">零跑车辆控制 Web 应用</span>
+        <span class="proj-desc">Web application to control your leapmotor vehicle</span>
+        <span class="proj-meta"><span>Python</span><span>最近推送 2026-12</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/Ponyix/xiaomiev-mate" target="_blank" rel="noopener noreferrer" data-category="community">
+        <span class="proj-top"><span class="proj-name">xiaomiev-mate</span><span class="proj-stars" title="47 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>47</span></span>
+        <span class="proj-owner">Ponyix</span>
+        <span class="proj-note">小米汽车车主的私有化数据管理工具</span>
+        <span class="proj-desc">Xiaomi EV Mate 是一个面向小米汽车车主的私有化数据管理工具，用于统一查看车辆状态、行程记录、充电分析、车况历史、统计数据和月度报告。</span>
+        <span class="proj-meta"><span>Shell</span><span>最近推送 2026-11</span></span>
+      </a>
+        <a class="proj reveal" href="https://github.com/suyunkai/geely-galaxy-assistant" target="_blank" rel="noopener noreferrer" data-category="community">
+        <span class="proj-top"><span class="proj-name">geely-galaxy-assistant</span><span class="proj-stars" title="77 stars"><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6l1.9 4 4.4.6-3.2 3.1.8 4.4L8 11.6l-3.9 2.1.8-4.4L1.7 6.2l4.4-.6z" fill="currentColor"/></svg>77</span></span>
+        <span class="proj-owner">suyunkai</span>
+        <span class="proj-note">吉利银河 App 自动签到脚本，可接入 Home Assistant</span>
+        <span class="proj-desc">吉利银河app青龙面板脚本，可实现自动签到，MQTT接入Homeassistant</span>
+        <span class="proj-meta"><span>JavaScript</span><span>最近推送 2026-04</span></span>
+      </a>
+      </div>
+      <p class="footnote">中文提要为本站整理；仓库描述为原文摘录。中文关键词在 GitHub 搜索中噪声很大，这里的条目全部人工逐个确认过用途。</p>
+    </section>
+
+    <section class="section section--soft" id="global">
+      <div class="section-head">
+        <h2>放眼全球。</h2>
+        <p class="section-sub">16 个品牌的海外或全球站点，以及 9 个常被拿来对标的汽车官网。全部链接于 2026-12-13 逐个访问核验。</p>
+      </div>
+      <h3 class="sub-head">这些品牌的全球站点</h3>
+      <div class="rows">
+        <a class="row" href="https://www.byd.com/" target="_blank" rel="noopener noreferrer">
+        <span class="row-main"><span class="row-title">BYD 全球站<small>比亚迪</small></span><span class="row-sub">国内访问跳转至 /cn</span></span>
+        <span class="row-side"><span>全球</span><span class="row-host">byd.com</span></span><svg class="chev" viewBox="0 0 8 14" aria-hidden="true"><path d="M1.4 1.6 6.6 7l-5.2 5.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </a>
+        <a class="row" href="https://www.byd.com/eu" target="_blank" rel="noopener noreferrer">
+        <span class="row-main"><span class="row-title">BYD Europe<small>比亚迪</small></span><span class="row-sub">Electric Cars, Sedans and SUVs | BYD Europe</span></span>
+        <span class="row-side"><span>欧洲</span><span class="row-host">byd.com</span></span><svg class="chev" viewBox="0 0 8 14" aria-hidden="true"><path d="M1.4 1.6 6.6 7l-5.2 5.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </a>
+        <a class="row" href="https://www.byd.com/au" target="_blank" rel="noopener noreferrer">
+        <span class="row-main"><span class="row-title">BYD Australia<small>比亚迪</small></span><span class="row-sub">Electric Cars, Sedans and SUVs | BYD Australia</span></span>
+        <span class="row-side"><span>澳大利亚</span><span class="row-host">byd.com</span></span><svg class="chev" viewBox="0 0 8 14" aria-hidden="true"><path d="M1.4 1.6 6.6 7l-5.2 5.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </a>
+        <a class="row" href="https://www.byd.com/jp" target="_blank" rel="noopener noreferrer">
+        <span class="row-main"><span class="row-title">BYD Auto Japan<small>比亚迪</small></span><span class="row-sub">BYD Auto Japan 株式会社（日语站）</span></span>
+        <span class="row-side"><span>日本</span><span class="row-host">byd.com</span></span><svg class="chev" viewBox="0 0 8 14" aria-hidden="true"><path d="M1.4 1.6 6.6 7l-5.2 5.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </a>
+        <a class="row" href="https://www.xpeng.com/" target="_blank" rel="noopener noreferrer">
+        <span class="row-main"><span class="row-title">XPENG 全球站<small>小鹏汽车</small></span><span class="row-sub">XPENG – Smart Electric Vehicles, SUVs &amp; MPVs</span></span>
+        <span class="row-side"><span>全球</span><span class="row-host">xpeng.com</span></span><svg class="chev" viewBox="0 0 8 14" aria-hidden="true"><path d="M1.4 1.6 6.6 7l-5.2 5.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </a>
+        <a class="row" href="https://www.xpeng.com/nl" target="_blank" rel="noopener noreferrer">
+        <span class="row-main"><span class="row-title">XPENG Nederland<small>小鹏汽车</small></span><span class="row-sub">XPENG Nederland</span></span>
+        <span class="row-side"><span>荷兰</span><span class="row-host">xpeng.com</span></span><svg class="chev" viewBox="0 0 8 14" aria-hidden="true"><path d="M1.4 1.6 6.6 7l-5.2 5.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </a>
+        <a class="row" href="https://www.xpeng.com/de" target="_blank" rel="noopener noreferrer">
+        <span class="row-main"><span class="row-title">XPENG Deutschland<small>小鹏汽车</small></span><span class="row-sub">XPENG Deutschland</span></span>
+        <span class="row-side"><span>德国</span><span class="row-host">xpeng.com</span></span><svg class="chev" viewBox="0 0 8 14" aria-hidden="true"><path d="M1.4 1.6 6.6 7l-5.2 5.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </a>
+        <a class="row" href="https://www.zeekr.com/" target="_blank" rel="noopener noreferrer">
+        <span class="row-main"><span class="row-title">Zeekr 国际站<small>极氪</small></span><span class="row-sub">Digital House of Zeekr</span></span>
+        <span class="row-side"><span>国际</span><span class="row-host">zeekr.com</span></span><svg class="chev" viewBox="0 0 8 14" aria-hidden="true"><path d="M1.4 1.6 6.6 7l-5.2 5.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </a>
+        <a class="row" href="https://www.nio.com/" target="_blank" rel="noopener noreferrer">
+        <span class="row-main"><span class="row-title">NIO 海外站<small>蔚来</small></span><span class="row-sub">本次核验时自动跳转至 nio.cn</span></span>
+        <span class="row-side"><span>海外</span><span class="row-host">nio.com</span></span><svg class="chev" viewBox="0 0 8 14" aria-hidden="true"><path d="M1.4 1.6 6.6 7l-5.2 5.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </a>
+        <a class="row" href="https://www.voyah.com/" target="_blank" rel="noopener noreferrer">
+        <span class="row-main"><span class="row-title">VOYAH 国际站<small>岚图</small></span><span class="row-sub">英文页面</span></span>
+        <span class="row-side"><span>国际</span><span class="row-host">voyah.com</span></span><svg class="chev" viewBox="0 0 8 14" aria-hidden="true"><path d="M1.4 1.6 6.6 7l-5.2 5.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </a>
+        <a class="row" href="https://www.immotors.hk/" target="_blank" rel="noopener noreferrer">
+        <span class="row-main"><span class="row-title">IM Motors 香港站<small>智己汽车</small></span><span class="row-sub">独立站点</span></span>
+        <span class="row-side"><span>中国香港</span><span class="row-host">immotors.hk</span></span><svg class="chev" viewBox="0 0 8 14" aria-hidden="true"><path d="M1.4 1.6 6.6 7l-5.2 5.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </a>
+        <a class="row" href="https://www.avatr.com/en" target="_blank" rel="noopener noreferrer">
+        <span class="row-main"><span class="row-title">AVATR Global<small>阿维塔</small></span><span class="row-sub">AVATR Global | Intelligent Luxury EV Companion</span></span>
+        <span class="row-side"><span>全球</span><span class="row-host">avatr.com</span></span><svg class="chev" viewBox="0 0 8 14" aria-hidden="true"><path d="M1.4 1.6 6.6 7l-5.2 5.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </a>
+        <a class="row" href="https://www.avatr.hk/" target="_blank" rel="noopener noreferrer">
+        <span class="row-main"><span class="row-title">AVATR 香港站<small>阿维塔</small></span><span class="row-sub">独立站点</span></span>
+        <span class="row-side"><span>中国香港</span><span class="row-host">avatr.hk</span></span><svg class="chev" viewBox="0 0 8 14" aria-hidden="true"><path d="M1.4 1.6 6.6 7l-5.2 5.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </a>
+        <a class="row" href="https://www.deepal.com.au/" target="_blank" rel="noopener noreferrer">
+        <span class="row-main"><span class="row-title">DEEPAL Australia<small>深蓝汽车</small></span><span class="row-sub">World-Class, Luxury Electric Vehicles | DEEPAL Australia</span></span>
+        <span class="row-side"><span>澳大利亚</span><span class="row-host">deepal.com.au</span></span><svg class="chev" viewBox="0 0 8 14" aria-hidden="true"><path d="M1.4 1.6 6.6 7l-5.2 5.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </a>
+        <a class="row" href="https://www.globalchangan.com/" target="_blank" rel="noopener noreferrer">
+        <span class="row-main"><span class="row-title">Changan Global<small>长安汽车</small></span><span class="row-sub">Global CHANGAN | New Energy Vehicles &amp; Smart Electric Vehicles</span></span>
+        <span class="row-side"><span>全球</span><span class="row-host">globalchangan.com</span></span><svg class="chev" viewBox="0 0 8 14" aria-hidden="true"><path d="M1.4 1.6 6.6 7l-5.2 5.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </a>
+        <a class="row" href="https://www.changaneurope.com/" target="_blank" rel="noopener noreferrer">
+        <span class="row-main"><span class="row-title">Changan Europe<small>长安汽车</small></span><span class="row-sub">Home | Changan Europe</span></span>
+        <span class="row-side"><span>欧洲</span><span class="row-host">changaneurope.com</span></span><svg class="chev" viewBox="0 0 8 14" aria-hidden="true"><path d="M1.4 1.6 6.6 7l-5.2 5.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </a>
+      </div>
+      <h3 class="sub-head">全球汽车官网参考</h3>
+      <div class="ref-grid">
+        <a class="ref" href="https://www.porsche.com/usa/" target="_blank" rel="noopener noreferrer"><span class="ref-name">Porsche</span><span class="ref-host">porsche.com</span><span class="ref-title">Porsche United States | Official Website</span></a>
+        <a class="ref" href="https://www.polestar.com/" target="_blank" rel="noopener noreferrer"><span class="ref-name">Polestar</span><span class="ref-host">polestar.com</span><span class="ref-title">Polestar – Electric cars | Polestar US</span></a>
+        <a class="ref" href="https://www.lucidmotors.com/" target="_blank" rel="noopener noreferrer"><span class="ref-name">Lucid Motors</span><span class="ref-host">lucidmotors.com</span><span class="ref-title">Home | Lucid Motors</span></a>
+        <a class="ref" href="https://www.rivian.com/" target="_blank" rel="noopener noreferrer"><span class="ref-name">Rivian</span><span class="ref-host">rivian.com</span><span class="ref-title">Rivian: Electric Vehicles Designed For Adventure</span></a>
+        <a class="ref" href="https://www.mercedes-benz.com/" target="_blank" rel="noopener noreferrer"><span class="ref-name">Mercedes-Benz</span><span class="ref-host">mercedes-benz.com</span><span class="ref-title">Mercedes-Benz Brand Experience</span></a>
+        <a class="ref" href="https://www.audi.com/" target="_blank" rel="noopener noreferrer"><span class="ref-name">Audi</span><span class="ref-host">audi.com</span><span class="ref-title">Discover Audi | audi.com</span></a>
+        <a class="ref" href="https://www.lotuscars.com/" target="_blank" rel="noopener noreferrer"><span class="ref-name">Lotus</span><span class="ref-host">lotuscars.com</span><span class="ref-title">Lotus Cars Official Website</span></a>
+        <a class="ref" href="https://www.ferrari.com/" target="_blank" rel="noopener noreferrer"><span class="ref-name">Ferrari</span><span class="ref-host">ferrari.com</span><span class="ref-title">Official Ferrari website</span></a>
+        <a class="ref" href="https://www.genesis.com/" target="_blank" rel="noopener noreferrer"><span class="ref-name">Genesis</span><span class="ref-host">genesis.com</span><span class="ref-title">Luxury SUVs, Sedans and Electric Vehicles | Genesis</span></a>
+      </div>
+      <h3 class="sub-head">延伸阅读</h3>
+      <div class="rows">
+        <a class="row" href="https://developer.apple.com/design/human-interface-guidelines/" target="_blank" rel="noopener noreferrer">
+        <span class="row-main"><span class="row-title">Apple Human Interface Guidelines</span><span class="row-sub">本站排版、色彩与导航的依据</span></span>
+        <span class="row-side"><span class="row-host">developer.apple.com</span></span><svg class="chev" viewBox="0 0 8 14" aria-hidden="true"><path d="M1.4 1.6 6.6 7l-5.2 5.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </a>
+        <a class="row" href="https://www.apple.com/" target="_blank" rel="noopener noreferrer">
+        <span class="row-main"><span class="row-title">Apple 官网</span><span class="row-sub">大标题、通栏区块与产品瓷片式排版的参照</span></span>
+        <span class="row-side"><span class="row-host">apple.com</span></span><svg class="chev" viewBox="0 0 8 14" aria-hidden="true"><path d="M1.4 1.6 6.6 7l-5.2 5.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </a>
+        <a class="row" href="https://colorwhistle.com/automotive-brand-websites" target="_blank" rel="noopener noreferrer">
+        <span class="row-main"><span class="row-title">Best Automotive Brand Websites 2026</span><span class="row-sub">ColorWhistle 的汽车品牌官网盘点</span></span>
+        <span class="row-side"><span class="row-host">colorwhistle.com</span></span><svg class="chev" viewBox="0 0 8 14" aria-hidden="true"><path d="M1.4 1.6 6.6 7l-5.2 5.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </a>
+      </div>
+      <p class="footnote">未能自动核验、因此没有列入：<ul class="footnote-list"><li>www.tesla.com（拒绝自动化访问）</li><li>www.bmw.com（连接超时）</li><li>www.volvocars.com（拒绝自动化访问）</li><li>www.zeekr.nl / www.zeekr.se（当前网络无法连接）</li><li>www.leapmotor.global（当前网络无法连接）</li></ul></p>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-head">
+        <h2>关于这份研究。</h2>
+        <p class="section-sub">非官方、非营利的前端设计研究。所有品牌名称与官网素材归各自权利方所有。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-col">
+          <h3 class="sub-head">研究方法</h3>
+          <ol class="steps">
+            <li><b>结构提取</b><span>在 1440 × 900 视口逐页读取导航、首屏、版块顺序、字体、颜色变量与媒体地址。</span></li>
+            <li><b>手写复刻</b><span>每个官网用原生 HTML / CSS / JS 重写，不拷贝原站代码，素材以原地址外链。</span></li>
+            <li><b>横向归档</b><span>把首屏形态、吸顶导航、试驾入口、客服热线、配色与字体整理成同一张档案表。</span></li>
+            <li><b>外部检索</b><span>在 GitHub 按主题与品牌名检索并人工筛选，再逐个访问核验全球站点。</span></li>
+          </ol>
+        </div>
+        <div class="about-col">
+          <h3 class="sub-head">已知边界</h3>
+          <ul class="limits">
+            <li>复刻以首屏与版块结构为准，并非逐像素一致；首屏以下的细节还原度因站而异。</li>
+            <li>官网会更新，页面内容是 2026-12-13 前后的快照；外链素材可能失效。</li>
+            <li>上汽通用五菱的图床禁止外链，线上只能显示占位图，因此没有发布它的复刻页。</li>
+            <li>小米、小鹏、极狐、岚图与吉利银河的复刻尚未完成，品牌档案照常可查。</li>
+          </ul>
+        </div>
+      </div>
+      <h3 class="sub-head">复刻状态</h3>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">品牌</th><th scope="col">状态</th><th scope="col">预览</th><th scope="col">说明</th><th scope="col">官网</th></tr></thead>
+          <tbody>
+          <tr><th scope="row">比亚迪<small>BYD</small></th><td><span class="pill pill--blue">1:1 复刻</span></td><td><a href="view/byd.html">打开预览</a></td><td class="table-note">轮播、下拉菜单、社区等版块已复刻。</td><td><a class="table-link" href="https://www.byd.com/cn" target="_blank" rel="noopener noreferrer">byd.com</a></td></tr>
+          <tr><th scope="row">特斯拉<small>Tesla</small></th><td><span class="pill pill--blue">1:1 复刻</span></td><td><a href="view/tesla.html">打开预览</a></td><td class="table-note">含巨型菜单、三张轮播与车型卡片。</td><td><a class="table-link" href="https://www.tesla.cn/" target="_blank" rel="noopener noreferrer">tesla.cn</a></td></tr>
+          <tr><th scope="row">问界<small>AITO</small></th><td><span class="pill pill--blue">1:1 复刻</span></td><td><a href="view/aito.html">打开预览</a></td><td class="table-note">三张首页轮播与车型导航已复刻。</td><td><a class="table-link" href="https://aito.auto/" target="_blank" rel="noopener noreferrer">aito.auto</a></td></tr>
+          <tr><th scope="row">小米汽车<small>Xiaomi EV</small></th><td><span class="pill pill--gray">复刻制作中</span></td><td><span class="table-dim">—</span></td><td class="table-note">页面结构已还原，样式与交互脚本待补。</td><td><a class="table-link" href="https://www.xiaomiev.com/" target="_blank" rel="noopener noreferrer">xiaomiev.com</a></td></tr>
+          <tr><th scope="row">理想汽车<small>Li Auto</small></th><td><span class="pill pill--blue">1:1 复刻</span></td><td><a href="view/lixiang.html">打开预览</a></td><td class="table-note">车型矩阵主视觉与全页版块已复刻。</td><td><a class="table-link" href="https://www.lixiang.com/" target="_blank" rel="noopener noreferrer">lixiang.com</a></td></tr>
+          <tr><th scope="row">零跑汽车<small>Leapmotor</small></th><td><span class="pill pill--blue">1:1 复刻</span></td><td><a href="view/leapmotor.html">打开预览</a></td><td class="table-note">视频主视觉与全系车型导航已复刻。</td><td><a class="table-link" href="https://cn.leapmotor.com/home.html" target="_blank" rel="noopener noreferrer">cn.leapmotor.com</a></td></tr>
+          <tr><th scope="row">蔚来<small>NIO</small></th><td><span class="pill pill--blue">1:1 复刻</span></td><td><a href="view/nio.html">打开预览</a></td><td class="table-note">视频首屏与全系车型版块已复刻。</td><td><a class="table-link" href="https://www.nio.cn/" target="_blank" rel="noopener noreferrer">nio.cn</a></td></tr>
+          <tr><th scope="row">小鹏汽车<small>XPENG</small></th><td><span class="pill pill--gray">复刻制作中</span></td><td><span class="table-dim">—</span></td><td class="table-note">页面结构与样式已还原，交互脚本待补。</td><td><a class="table-link" href="https://www.xiaopeng.com/" target="_blank" rel="noopener noreferrer">xiaopeng.com</a></td></tr>
+          <tr><th scope="row">吉利银河<small>Geely Galaxy</small></th><td><span class="pill pill--blue">1:1 复刻</span></td><td><a href="view/galaxy.html">打开预览</a></td><td class="table-note">九张轮播、智行银河与资讯版块已复刻；轮播为首屏主视觉。</td><td><a class="table-link" href="https://galaxy.geely.com/" target="_blank" rel="noopener noreferrer">galaxy.geely.com</a></td></tr>
+          <tr><th scope="row">深蓝汽车<small>DEEPAL</small></th><td><span class="pill pill--blue">1:1 复刻</span></td><td><a href="view/deepal.html">打开预览</a></td><td class="table-note">视频轮播与车型导航已复刻；资讯缩略图以占位图显示。</td><td><a class="table-link" href="https://www.deepal.com.cn/" target="_blank" rel="noopener noreferrer">deepal.com.cn</a></td></tr>
+          <tr><th scope="row">极氪<small>ZEEKR</small></th><td><span class="pill pill--blue">1:1 复刻</span></td><td><a href="view/zeekr.html">打开预览</a></td><td class="table-note">含 11 个车型切换、服务轮播与资讯卡片。</td><td><a class="table-link" href="https://www.zeekrlife.com/home" target="_blank" rel="noopener noreferrer">zeekrlife.com</a></td></tr>
+          <tr><th scope="row">上汽通用五菱<small>SGMW</small></th><td><span class="pill pill--gray">仅本地预览</span></td><td><span class="table-dim">—</span></td><td class="table-note">原站图床禁止外链，线上无法显示素材，仅本地可完整预览。</td><td><a class="table-link" href="https://www.sgmw.com.cn/" target="_blank" rel="noopener noreferrer">sgmw.com.cn</a></td></tr>
+          <tr><th scope="row">长安汽车<small>Changan</small></th><td><span class="pill pill--blue">1:1 复刻</span></td><td><a href="view/changan.html">打开预览</a></td><td class="table-note">六张全屏轮播与分屏面板已复刻。</td><td><a class="table-link" href="https://www.changan.com.cn/" target="_blank" rel="noopener noreferrer">changan.com.cn</a></td></tr>
+          <tr><th scope="row">方程豹<small>FANGCHENGBAO</small></th><td><span class="pill pill--blue">1:1 复刻</span></td><td><a href="view/fangchengbao.html">打开预览</a></td><td class="table-note">九张轮播、七款车型切换与资讯卡片已复刻。</td><td><a class="table-link" href="https://www.fangchengbao.com/" target="_blank" rel="noopener noreferrer">fangchengbao.com</a></td></tr>
+          <tr><th scope="row">腾势<small>DENZA</small></th><td><span class="pill pill--blue">1:1 复刻</span></td><td><a href="view/denza.html">打开预览</a></td><td class="table-note">品牌视频（可暂停 / 静音）与品牌故事已复刻。</td><td><a class="table-link" href="https://www.denza.com/cn" target="_blank" rel="noopener noreferrer">denza.com</a></td></tr>
+          <tr><th scope="row">阿维塔<small>AVATR</small></th><td><span class="pill pill--blue">1:1 复刻</span></td><td><a href="view/avatr.html">打开预览</a></td><td class="table-note">含七张轮播、车型换色与技术平台切换。</td><td><a class="table-link" href="https://www.avatr.com/" target="_blank" rel="noopener noreferrer">avatr.com</a></td></tr>
+          <tr><th scope="row">智己汽车<small>IM Motors</small></th><td><span class="pill pill--blue">1:1 复刻</span></td><td><a href="view/immotors.html">打开预览</a></td><td class="table-note">按原站页面配置还原 26 组轮播与 6 张通栏图。</td><td><a class="table-link" href="https://www.immotors.com/website/ls9_detail" target="_blank" rel="noopener noreferrer">immotors.com</a></td></tr>
+          <tr><th scope="row">极狐<small>ARCFOX</small></th><td><span class="pill pill--gray">复刻制作中</span></td><td><span class="table-dim">—</span></td><td class="table-note">复刻尚未开始。</td><td><a class="table-link" href="https://www.arcfox.com.cn/" target="_blank" rel="noopener noreferrer">arcfox.com.cn</a></td></tr>
+          <tr><th scope="row">岚图<small>VOYAH</small></th><td><span class="pill pill--gray">复刻制作中</span></td><td><span class="table-dim">—</span></td><td class="table-note">复刻尚未开始。</td><td><a class="table-link" href="https://www.voyah.com.cn/" target="_blank" rel="noopener noreferrer">voyah.com.cn</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-cols">
+      <div class="footer-col"><p class="footer-head">研究</p><a href="#brands">品牌</a><a href="#patterns">设计档案</a><a href="#projects">GitHub 项目</a><a href="#global">全球参考</a><a href="#about">关于</a></div>
+      <div class="footer-col"><p class="footer-head">资源</p><a class="" href="https://github.com/wulinjun007/china-ev-sites-study" target="_blank" rel="noopener noreferrer">GitHub 仓库</a><a class="" href="https://github.com/wulinjun007/china-ev-sites-study/blob/main/CREDITS.md" target="_blank" rel="noopener noreferrer">素材来源与免责声明</a><a class="" href="https://github.com/wulinjun007/china-ev-sites-study/blob/main/RELEASE-REPORT.md" target="_blank" rel="noopener noreferrer">发布报告</a></div>
+      <div class="footer-col"><p class="footer-head">相关项目</p><a class="" href="https://github.com/wulinjun007/zeekr-9x-showroom" target="_blank" rel="noopener noreferrer">极氪 9X Three.js 展厅</a><a class="" href="https://github.com/wulinjun007/hmi-design-knowledge" target="_blank" rel="noopener noreferrer">汽车 HMI 交互设计指南</a></div>
+    </div>
+    <p class="footer-note">本站是独立的设计研究项目，与所列汽车品牌及其母公司不存在隶属、背书或赞助关系。品牌官网的图片与视频均为外链，权利归各自权利方所有。</p>
+    <p class="footer-legal"><span>Copyright © 2026 wulinjun007</span><a href="#top">回到顶部</a></p>
+  </footer>
+
+  <div class="sheet" id="brandSheet" hidden>
+    <div class="sheet-backdrop" data-close></div>
+    <div class="sheet-dialog" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+      <button type="button" class="sheet-close" data-close aria-label="关闭">&#10005;</button>
+      <div class="sheet-body" id="sheetBody"></div>
+    </div>
+  </div>
+
+  <script type="application/json" id="brand-data">[{"slug":"byd","name":"比亚迪","en":"BYD","group":"比亚迪系","url":"https://www.byd.com/cn","tagline":"新能源汽车世界冠军","headline":"第二代海豹07EV","models":["第二代海豹07EV","第三代唐EV","第二代海豹07DM-i","第三代秦PLUS DM-i","2027款海豹06EV","大汉EV"],"sections":["首页轮播","双网车型矩阵","直播回顾","迪友圈社区","App 下载"],"hero":{"type":"carousel","slides":7},"fixedHeader":true,"testDrive":true,"hotline":"400-830-3666","palette":["#111318","#5c6370","#f5f6f8","#ffffff"],"font":"PingFang SC（系统字体）","tint":"#1b1f2a","replica":{"status":"live","note":"轮播、下拉菜单、社区等版块已复刻。"},"heroImg":"https://www.byd.com/material/__CN/domestic-official/order-optional/ocean/haibao/2-haibao-07-ev/ev-p.jpg","globalSites":[{"title":"BYD 全球站","url":"https://www.byd.com/"},{"title":"BYD Europe","url":"https://www.byd.com/eu"},{"title":"BYD Australia","url":"https://www.byd.com/au"},{"title":"BYD Auto Japan","url":"https://www.byd.com/jp"}]},{"slug":"tesla","name":"特斯拉","en":"Tesla","group":"特斯拉","url":"https://www.tesla.cn/","tagline":"纯电动车、太阳能和清洁能源","headline":"Model 3 与 Model Y","models":["Model Y L","Model Y","Model 3","Roadster"],"sections":["首页轮播","车型卡片轮播","金融服务","Tesla 商店","能源产品"],"hero":{"type":"carousel","slides":3,"video":true},"fixedHeader":true,"testDrive":true,"hotline":null,"palette":["#171a20","#393c41","#3e6ae1","#f4f4f4"],"font":"Universal Sans Text","tint":"#171a20","replica":{"status":"live","note":"含巨型菜单、三张轮播与车型卡片。"},"heroImg":"https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Promo-Model-3-Y-Desktop-CN-v3.jpg","globalSites":[]},{"slug":"aito","name":"问界","en":"AITO","group":"鸿蒙智行","url":"https://aito.auto/","tagline":"赛力斯华为联合设计","headline":null,"models":["问界新M5 Ultra","问界M6","问界M7","问界新M8","问界M9"],"sections":["首页轮播","车型","门店","服务","金融"],"hero":{"type":"carousel","slides":3},"fixedHeader":true,"testDrive":true,"hotline":"400-008-9999","palette":["#1a1a1a","#e5e5e5","#f4f5f6","#ffffff"],"font":"HarmonyOS Sans SC","tint":"#26282c","replica":{"status":"live","note":"三张首页轮播与车型导航已复刻。"},"heroImg":"https://aito.auto/dam/content/dam/aito/cn/homepage/main/img/261127/m8-new-pc.webp","globalSites":[]},{"slug":"xiaomiev","name":"小米汽车","en":"Xiaomi EV","group":"小米集团","url":"https://www.xiaomiev.com/","tagline":"小米汽车","headline":null,"models":["SU7","YU7"],"sections":["首页轮播","所有车型","核心技术","小米汽车工厂","门店查询","服务介绍"],"hero":{"type":"carousel"},"fixedHeader":null,"testDrive":true,"hotline":"400-182-6888","palette":[],"font":null,"tint":"#1d1d1f","replica":{"status":"building","note":"页面结构已还原，样式与交互脚本待补。"},"heroImg":"https://s1.xiaomiev.com/activity-outer-assets/0328/images/n70_20260907/pc/n90.png","globalSites":[]},{"slug":"lixiang","name":"理想汽车","en":"Li Auto","group":"造车新势力","url":"https://www.lixiang.com/","tagline":"创造移动的家，创造幸福的家","headline":"新一代理想MEGA","models":["理想MEGA","理想i6","理想i8","理想i9","理想L6","理想L8","理想L9"],"sections":["车型矩阵主视觉","技术","充电","零售中心","服务中心"],"hero":{"type":"video","label":"车型矩阵 · 视频主视觉"},"fixedHeader":true,"testDrive":true,"hotline":"400-686-0900","palette":["#191919","#666666","#f5f5f5","#002d28"],"font":"PingFang SC / SF Pro","tint":"#191919","replica":{"status":"live","note":"车型矩阵主视觉与全页版块已复刻。"},"heroImg":"https://p.ampmake.com/lilibrary/711614947747780/ed8bb56e-32a3-4073-8172-f0eb23d321d7.jpg@d_progressive","globalSites":[]},{"slug":"leapmotor","name":"零跑汽车","en":"Leapmotor","group":"造车新势力","url":"https://cn.leapmotor.com/home.html","tagline":"零跑汽车","headline":"零跑汽车","models":["Lafa5","A10","A05","B01","B10","D99","C16","C11","C10","D19","T03","C01"],"sections":["零跑全系车型","全域自研","零跑智享服务","零跑门店","新闻资讯","下载零跑App"],"hero":{"type":"video"},"fixedHeader":true,"testDrive":true,"hotline":"400-008-1234","palette":["#0b0d10","#333333","#ffffff"],"font":"Arial / PingFang SC","tint":"#0b3b8c","replica":{"status":"live","note":"视频主视觉与全系车型导航已复刻。"},"heroImg":"https://ueapp-oss-static.leapmotor.com/img/web/webBannerConfigPicture/20261119/550990e3a6df4529b2182429cfb94a88.jpg?x-oss-process=image/format,webp","globalSites":[]},{"slug":"nio","name":"蔚来","en":"NIO","group":"造车新势力","url":"https://www.nio.cn/","tagline":"NIO蔚来汽车官方网站","headline":"探索蔚来全系车型","models":["ET9","ET7","ET5","ET5T","ES9","ES8","ES6"],"sections":["全系车型","创新科技","加电与服务","关于蔚来","找到我们"],"hero":{"type":"video"},"fixedHeader":true,"testDrive":true,"hotline":null,"palette":["#000000","#000f16","#8e8e8e","#ffffff"],"font":"BlueSkyStandard（定制字体）","tint":"#00263a","replica":{"status":"live","note":"视频首屏与全系车型版块已复刻。"},"heroImg":"https://cdn-public.nio.com/www-nio-cn/cms/zh_CN/page_new_homepage/1748155909545-1748155908238-5F2840021DD50F71.png","globalSites":[{"title":"NIO 海外站","url":"https://www.nio.com/"}]},{"slug":"xiaopeng","name":"小鹏汽车","en":"XPENG","group":"造车新势力","url":"https://www.xiaopeng.com/","tagline":"未来出行探索者","headline":"MONA L05 正式上市","models":["MONA L05","MONA M03","MONA L03","P7","P7+","G9","G9L","G7","G6","X9"],"sections":["首页轮播","车型","AI科技","充电","门店","金融","售后"],"hero":{"type":"carousel"},"fixedHeader":true,"testDrive":true,"hotline":null,"palette":["#0c0e12","#97d700","#f7f8fa","#ffffff"],"font":"system-ui（系统字体）","tint":"#0c0e12","replica":{"status":"building","note":"页面结构与样式已还原，交互脚本待补。"},"heroImg":"https://xps01.xiaopeng.com/cms/material/pic/2026/10-28/pic_20261028101223_62513.jpg","globalSites":[{"title":"XPENG 全球站","url":"https://www.xpeng.com/"},{"title":"XPENG Nederland","url":"https://www.xpeng.com/nl"},{"title":"XPENG Deutschland","url":"https://www.xpeng.com/de"}]},{"slug":"galaxy","name":"吉利银河","en":"Geely Galaxy","group":"吉利系","url":"https://galaxy.geely.com/","tagline":"新能源架构造车引领者","headline":"吉利银河M7远航家","models":["吉利银河M7远航家","吉利银河M8","全新吉利星愿","吉利银河星耀6 EF","银河战舰700","全新吉利银河E5","吉利银河TT","吉利银河星舰7 EV"],"sections":["首页轮播","车型","关于银河","银河科技生态","预约试驾","App 与公众号"],"hero":{"type":"carousel","slides":8},"fixedHeader":true,"testDrive":true,"hotline":"4006-223-223","palette":["#191919","#3a7ff8","#6e737b","#ffffff"],"font":"HYQiHei-35S","tint":"#1c3f94","replica":{"status":"live","note":"九张轮播、智行银河与资讯版块已复刻；轮播为首屏主视觉。"},"heroImg":"https://dm30webimages.geely.com/GeelyPromotion/AYINHE/M7/2026/1126/kv.pc1.jpg","globalSites":[]},{"slug":"deepal","name":"深蓝汽车","en":"DEEPAL","group":"长安系","url":"https://www.deepal.com.cn/","tagline":"科技深蓝 先达未来","headline":"全新深蓝L07","models":["深蓝L07","深蓝L06","深蓝S07","深蓝G318","深蓝S05","深蓝S09","深蓝SL03"],"sections":["车系视频轮播","品牌","资讯中心","门店信息","预约体验"],"hero":{"type":"video"},"fixedHeader":true,"testDrive":true,"hotline":null,"palette":["#141414","#333333","#f5f6f8","#ffffff"],"font":"SourceHanSans","tint":"#14213d","replica":{"status":"live","note":"视频轮播与车型导航已复刻；资讯缩略图以占位图显示。"},"heroImg":"https://files.deepal.com.cn/operate/official/2005476769730994178/202611/E426FF6C5710EE9EF2DDD2390FDE1011.jpg","globalSites":[{"title":"DEEPAL Australia","url":"https://www.deepal.com.au/"}]},{"slug":"zeekr","name":"极氪","en":"ZEEKR","group":"吉利系","url":"https://www.zeekrlife.com/home","tagline":"极氪官网","headline":"2027款极氪7X · 全球家庭豪华SUV","models":["9X","8X","7X","X","007GT","001","001 FR","007","009","009 光辉系列","MIX"],"sections":["首屏主视觉","全系车型","一站式服务","最新资讯","预约试驾","极氪APP"],"hero":{"type":"image"},"fixedHeader":true,"testDrive":true,"hotline":"400-003-6036","palette":["#fff4e2","#000000","#ff5841","#2175f2"],"font":"PingFang SC（系统字体）","tint":"#101820","replica":{"status":"live","note":"含 11 个车型切换、服务轮播与资讯卡片。"},"heroImg":"https://zeekrlife-oss.zeekrlife.com/frontend/atom/atom_json/JSON-1732771792090/%C3%A9%C2%A6%C2%96%C3%A5%C2%B1%C2%8F-2fe899e999041445594d7e4bf920d06e.jpg?x-oss-process=image/format,webp","globalSites":[{"title":"Zeekr 国际站","url":"https://www.zeekr.com/"}]},{"slug":"sgmw","name":"上汽通用五菱","en":"SGMW","group":"上汽系","url":"https://www.sgmw.com.cn/","tagline":"人民需要什么，五菱就造什么！","headline":null,"models":["五菱红标","五菱银标","华境","宝骏汽车"],"sections":["首页视频","品牌矩阵","品牌中心","人才招聘"],"hero":{"type":"video"},"fixedHeader":false,"testDrive":false,"hotline":"400-861-2345","palette":["#212121","#666666","#ffffff"],"font":"PingFang SC（系统字体）","tint":"#0a2f6b","replica":{"status":"limited","note":"原站图床禁止外链，线上无法显示素材，仅本地可完整预览。"},"heroImg":null,"globalSites":[]},{"slug":"changan","name":"长安汽车","en":"Changan","group":"长安系","url":"https://www.changan.com.cn/","tagline":"长安汽车官方网站","headline":"科技长安 · 智慧伙伴","models":[],"sections":["全屏轮播","科技长安·智慧伙伴","即刻开始愉悦驾乘","省钱 省心 增值"],"hero":{"type":"carousel","slides":6},"fixedHeader":true,"testDrive":false,"hotline":null,"palette":["#3c4650","#ee8e35","#8e8e8e","#ffffff"],"font":"changan（品牌字体）","tint":"#1f4e9a","replica":{"status":"live","note":"六张全屏轮播与分屏面板已复刻。"},"heroImg":"https://www.changan.com.cn/uploads/chan_photosthumb/0b9d2744beee4627bfd3217c1b1eb40d.jpg","globalSites":[{"title":"Changan Global","url":"https://www.globalchangan.com/"},{"title":"Changan Europe","url":"https://www.changaneurope.com/"}]},{"slug":"fangchengbao","name":"方程豹","en":"FANGCHENGBAO","group":"比亚迪系","url":"https://www.fangchengbao.com/","tagline":"方程豹汽车官网","headline":null,"models":["方程豹S","方程豹S GT","钛9","钛7EV闪充版","钛7","钛3","SHARK"],"sections":["首页轮播","全系车型","豹科技","门店","服务","资讯中心","App"],"hero":{"type":"carousel","slides":9},"fixedHeader":true,"testDrive":true,"hotline":null,"palette":["#0a0a0b","#1a1d25","#5c606a","#f4f5f7"],"font":"system-ui（系统字体）","tint":"#0a0a0b","replica":{"status":"live","note":"九张轮播、七款车型切换与资讯卡片已复刻。"},"heroImg":"https://www.fangchengbao.com/material/__CN/fangchengbao/product-detail/shayu/kv/pc-01.jpg","globalSites":[]},{"slug":"denza","name":"腾势","en":"DENZA","group":"比亚迪系","url":"https://www.denza.com/cn","tagline":"科技安全新豪华汽车品牌","headline":"品牌故事","models":[],"sections":["全屏品牌视频","品牌故事","车型全家福","页脚（服务与社交入口）"],"hero":{"type":"video"},"fixedHeader":false,"testDrive":false,"hotline":"950856","palette":["#111316","#ffffff"],"font":"HYQiHei","tint":"#111316","replica":{"status":"live","note":"品牌视频（可暂停 / 静音）与品牌故事已复刻。"},"heroImg":"https://www.denza.com/material/tengshiauto_cn/brand/pc-1215.jpg","globalSites":[]},{"slug":"avatr","name":"阿维塔","en":"AVATR","group":"长安系","url":"https://www.avatr.com/","tagline":"阿维塔汽车官网","headline":"阿维塔 11 · 未来智能豪华SUV","models":["阿维塔 06","阿维塔 06T","阿维塔 07","阿维塔 07L","阿维塔 11","阿维塔 12","阿维塔 011","阿维塔 012","阿维塔 T09 概念版"],"sections":["首页轮播","探索车型（换色）","品牌故事","设计中心","智能电动汽车技术平台","门店 / 补能 / 服务","预约试驾","下载 App"],"hero":{"type":"carousel","slides":7},"fixedHeader":true,"testDrive":true,"hotline":"951990","palette":["#181818","#b4d719","#7e7e7e","#ffffff"],"font":"AVATRFont-Regular（定制字体）","tint":"#26303a","replica":{"status":"live","note":"含七张轮播、车型换色与技术平台切换。"},"heroImg":"https://static.avatr.com/pc-website/images/reev11/v1/pc/banner11.jpg","globalSites":[{"title":"AVATR Global","url":"https://www.avatr.com/en"},{"title":"AVATR 香港站","url":"https://www.avatr.hk/"}]},{"slug":"immotors","name":"智己汽车","en":"IM Motors","group":"上汽系","url":"https://www.immotors.com/website/ls9_detail","tagline":"智能时代出行的变革者","headline":"上汽旗舰 · 智己LS9","models":["智己LS8","智己LS6","智己L6","智己LS9","智己LS7","智己L7"],"sections":["首屏主视觉","一眼不凡的上汽旗舰","四款高定专属车色","内饰与细节","详细配置表","驾控 / 智能 / 豪华 / 安全章节","查看更多"],"hero":{"type":"image","label":"单图主视觉 · 长滚动详情页"},"fixedHeader":true,"testDrive":true,"hotline":"400-100-7777","palette":["#232934","#e57349","#a8abb3","#f5f5f5"],"font":"PingFang SC（系统字体）","tint":"#232934","replica":{"status":"live","note":"按原站页面配置还原 26 组轮播与 6 张通栏图。"},"heroImg":"https://portal-static.immotors.com/images/portal/1784182742284%2540yhbw4sxu.jpg","globalSites":[{"title":"IM Motors 香港站","url":"https://www.immotors.hk/"}]},{"slug":"arcfox","name":"极狐","en":"ARCFOX","group":"北汽系","url":"https://www.arcfox.com.cn/","tagline":"蓝谷麦格纳旗下全新生态品牌","headline":"2027款极狐阿尔法S5","models":["27款阿尔法S5","全新阿尔法S5","阿尔法T7","极狐贝塔T1","极狐贝塔S3","全新阿尔法T5"],"sections":["首页轮播","问道","车型","门店","车主服务","金融","资讯"],"hero":{"type":"carousel"},"fixedHeader":null,"testDrive":true,"hotline":"400-000-8899","palette":[],"font":null,"tint":"#1c2b3a","replica":{"status":"building","note":"复刻尚未开始。"},"heroImg":null,"globalSites":[]},{"slug":"voyah","name":"岚图","en":"VOYAH","group":"东风系","url":"https://www.voyah.com.cn/","tagline":"智慧岚图，成就幸福","headline":"2027款岚图泰山 · 中式旗舰纯电大六座","models":[],"sections":["首页轮播","岚图品牌","车型","门店中心","智慧岚图","岚图汽车App","岚图服务"],"hero":{"type":"carousel","slides":7},"fixedHeader":true,"testDrive":true,"hotline":"400-888-8488","palette":[],"font":null,"tint":"#1d2f4e","replica":{"status":"building","note":"复刻尚未开始。"},"heroImg":"https://www.voyah.com.cn/website/advertisingbanner/image/1ea30c18-f0ea-4b91-9c51-dddc46c589981770618535951.png","globalSites":[{"title":"VOYAH 国际站","url":"https://www.voyah.com/"}]}]</script>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

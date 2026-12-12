@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="no-referrer">
+  <title>比亚迪汽车官方网站首页 - 新能源汽车世界冠军</title>
+  <meta name="description" content="比亚迪汽车官方网站，探索王朝网、海洋网全系新能源车型，预约试驾、在线订购与品牌中心资讯。">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <!-- Fixed Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <nav class="header-nav" aria-label="主导航">
+        <a class="nav-link" href="https://www.byd.com/cn/dynasty-home" target="_blank" rel="noopener noreferrer">王朝</a>
+        <a class="nav-link" href="https://www.byd.com/cn/ocean-home" target="_blank" rel="noopener noreferrer">海洋</a>
+        <a class="nav-link" href="https://www.byd.com/cn/service-support" target="_blank" rel="noopener noreferrer">服务支持</a>
+        <a class="nav-link has-mega" href="https://www.byd.com/cn/brand-center/industries-and-businesses" target="_blank" rel="noopener noreferrer" data-mega="brand" aria-haspopup="true" aria-expanded="false">品牌中心</a>
+        <a class="nav-link has-mega" href="https://www.byd.com/cn/race-track/race-zhengzhou" target="_blank" rel="noopener noreferrer" data-mega="racetrack" aria-haspopup="true" aria-expanded="false">赛车场</a>
+        <a class="nav-link" href="https://www.byd.com/cn/live-list" target="_blank" rel="noopener noreferrer">直播</a>
+      </nav>
+
+      <a class="header-logo" href="#top" aria-label="比亚迪汽车首页">
+        <img src="https://www.byd.com/material/domestic-official/header/logo.png" alt="BYD 比亚迪">
+      </a>
+
+      <div class="header-actions">
+        <button type="button" class="action-link" id="openSearchBtn" aria-label="站内搜索">
+          <svg class="action-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <circle cx="9" cy="9" r="5.5"/>
+            <path d="M13.2 13.2L17 17" stroke-linecap="round"/>
+          </svg>
+          <span>搜索</span>
+        </button>
+
+        <div class="region-wrap">
+          <button type="button" class="action-link" id="regionToggleBtn" aria-haspopup="true" aria-expanded="false">
+            <svg class="action-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <circle cx="10" cy="10" r="7"/>
+              <ellipse cx="10" cy="10" rx="3.2" ry="7"/>
+              <path d="M3.5 7.5h13M3.5 12.5h13"/>
+            </svg>
+            <span>中国大陆</span>
+          </button>
+          <div class="region-popover" id="regionPopover" role="menu" hidden>
+            <div class="region-popover-title">选择国家或地区</div>
+            <a href="https://www.byd.com/cn" target="_blank" rel="noopener noreferrer" class="region-item is-active" role="menuitem">中国大陆 (简体中文)</a>
+            <a href="https://www.byd.com/hk" target="_blank" rel="noopener noreferrer" class="region-item" role="menuitem">中国香港 (繁體中文)</a>
+            <a href="https://www.byd.com/en" target="_blank" rel="noopener noreferrer" class="region-item" role="menuitem">Global (English)</a>
+            <a href="https://www.byd.com/eu" target="_blank" rel="noopener noreferrer" class="region-item" role="menuitem">Europe (English)</a>
+          </div>
+        </div>
+
+        <a class="action-link" href="https://www.byd.com/cn/login" target="_blank" rel="noopener noreferrer">登录 / 注册</a>
+
+        <button type="button" class="header-cta" data-open-testdrive="第二代海豹07EV">预约试驾</button>
+      </div>
+    </div>
+
+    <!-- Mega Dropdown: 品牌中心 -->
+    <div class="mega-panel" id="mega-brand" role="region" aria-label="品牌中心导航">
+      <div class="mega-inner">
+        <div class="mega-grid">
+          <a class="mega-card" href="https://www.byd.com/cn/brand-center/industries-and-businesses" target="_blank" rel="noopener noreferrer">
+            <div class="mega-thumb">
+              <img src="https://www.byd.com/material/domestic-official/header/brand-center/6-1.jpg" alt="两个不只">
+            </div>
+            <div class="mega-card-meta">
+              <span class="mega-card-title">两个不只</span>
+              <span class="mega-card-sub">全产业链与多元布局</span>
+            </div>
+          </a>
+          <a class="mega-card" href="https://www.byd.com/cn/brand-center/leading-in-technology-security-branding-markets" target="_blank" rel="noopener noreferrer">
+            <div class="mega-thumb">
+              <img src="https://www.byd.com/material/domestic-official/header/brand-center/6-2.jpg" alt="四大领先">
+            </div>
+            <div class="mega-card-meta">
+              <span class="mega-card-title">四大领先</span>
+              <span class="mega-card-sub">技术 · 安全 · 品牌 · 市场</span>
+            </div>
+          </a>
+          <a class="mega-card" href="https://www.byd.com/cn/brand-center/linking-and-eco-building" target="_blank" rel="noopener noreferrer">
+            <div class="mega-thumb">
+              <img src="https://www.byd.com/material/domestic-official/header/brand-center/6-3.jpg" alt="链接共建">
+            </div>
+            <div class="mega-card-meta">
+              <span class="mega-card-title">链接共建</span>
+              <span class="mega-card-sub">绿色生态与社会责任</span>
+            </div>
+          </a>
+          <a class="mega-card" href="https://www.byd.com/cn/brand-center/branded-videos-and-events" target="_blank" rel="noopener noreferrer">
+            <div class="mega-thumb">
+              <img src="https://www.byd.com/material/domestic-official/header/brand-center/6-4.jpg" alt="一路向前">
+            </div>
+            <div class="mega-card-meta">
+              <span class="mega-card-title">一路向前</span>
+              <span class="mega-card-sub">品牌影像与重要活动</span>
+            </div>
+          </a>
+        </div>
+        <div class="mega-aside">
+          <div class="mega-aside-label">品牌动态</div>
+          <a class="mega-aside-link" href="https://www.byd.com/cn/news" target="_blank" rel="noopener noreferrer">
+            <span>新闻资讯</span>
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3.5L10.5 8 6 12.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="mega-aside-link" href="https://www.byd.com/cn/live-list" target="_blank" rel="noopener noreferrer">
+            <span>发布会直播</span>
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3.5L10.5 8 6 12.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mega Dropdown: 赛车场 -->
+    <div class="mega-panel" id="mega-racetrack" role="region" aria-label="赛车场导航">
+      <div class="mega-inner">
+        <div class="mega-grid">
+          <a class="mega-card" href="https://www.byd.com/cn/race-track/race-zhengzhou" target="_blank" rel="noopener noreferrer">
+            <div class="mega-thumb">
+              <img src="https://www.byd.com/material/domestic-official/racetrack/daohang/zhengzhou.jpg" alt="比亚迪郑州赛车场">
+            </div>
+            <div class="mega-card-meta">
+              <span class="mega-card-title">比亚迪郑州赛车场</span>
+              <span class="mega-card-sub">河南省</span>
+            </div>
+          </a>
+          <a class="mega-card" href="https://www.byd.com/cn/race-track/race-hefei" target="_blank" rel="noopener noreferrer">
+            <div class="mega-thumb">
+              <img src="https://www.byd.com/material/domestic-official/racetrack/daohang/hefie-daohang.jpg" alt="比亚迪合肥赛车场">
+            </div>
+            <div class="mega-card-meta">
+              <span class="mega-card-title">比亚迪合肥赛车场</span>
+              <span class="mega-card-sub">安徽省</span>
+            </div>
+          </a>
+          <a class="mega-card" href="https://www.byd.com/cn/race-track/race-shaoxing-new" target="_blank" rel="noopener noreferrer">
+            <div class="mega-thumb">
+              <img src="https://www.byd.com/material/__CN/domestic-official/racetrack/daohang/shao-xing-1118-1.jpg" alt="比亚迪绍兴赛车场">
+            </div>
+            <div class="mega-card-meta">
+              <span class="mega-card-title">比亚迪绍兴赛车场</span>
+              <span class="mega-card-sub">浙江省</span>
+            </div>
+          </a>
+          <a class="mega-card" href="https://www.byd.com/cn/race-track/race-shaoxing-yueye" target="_blank" rel="noopener noreferrer">
+            <div class="mega-thumb">
+              <img src="https://www.byd.com/material/__CN/domestic-official/racetrack/daohang/yue-ye-1118-1.jpg" alt="比亚迪绍兴自然越野体验中心">
+            </div>
+            <div class="mega-card-meta">
+              <span class="mega-card-title">比亚迪绍兴自然越野体验中心</span>
+              <span class="mega-card-sub">浙江省</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section 1: Full-Viewport 100vh Hero Carousel -->
+    <section class="hero" id="heroCarousel" aria-roledescription="carousel" aria-label="主推车型轮播">
+      <div class="hero-slides" id="heroSlides">
+        <article class="hero-slide is-active" data-index="0" data-title="第二代海豹07EV">
+          <img class="hero-bg" src="https://www.byd.com/material/__CN/domestic-official/order-optional/ocean/haibao/2-haibao-07-ev/ev-p.jpg" alt="第二代海豹07EV">
+          <div class="hero-scrim"></div>
+          <div class="hero-content">
+            <h1 class="hero-title">第二代海豹07EV</h1>
+            <div class="hero-actions">
+              <a class="hero-btn hero-btn-glass" href="https://www.byd.com/cn/ocean-home/models/haibao/2-haibao-07-EV" target="_blank" rel="noopener noreferrer">了解详情</a>
+              <button type="button" class="hero-btn hero-btn-glass" data-open-testdrive="第二代海豹07EV">预约试驾</button>
+              <a class="hero-btn hero-btn-solid" href="https://www.byd.com/cn/order-optional?goods_id=10061" target="_blank" rel="noopener noreferrer">立即订购</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="hero-slide" data-index="1" data-title="第三代唐EV">
+          <img class="hero-bg" src="https://www.byd.com/material/__CN/domestic-official/dynasty/product/tang/3-tang-ev/kv/2880x1620-02.jpg" alt="第三代唐EV">
+          <div class="hero-scrim"></div>
+          <div class="hero-content">
+            <h2 class="hero-title">第三代唐EV</h2>
+            <div class="hero-actions">
+              <a class="hero-btn hero-btn-glass" href="https://www.byd.com/cn/dynasty-home" target="_blank" rel="noopener noreferrer">了解详情</a>
+              <button type="button" class="hero-btn hero-btn-glass" data-open-testdrive="第三代唐EV">预约试驾</button>
+              <a class="hero-btn hero-btn-solid" href="https://www.byd.com/cn/order-optional" target="_blank" rel="noopener noreferrer">立即订购</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="hero-slide" data-index="2" data-title="第二代海豹07DM-i">
+          <img class="hero-bg" src="https://www.byd.com/material/__CN/domestic-official/order-optional/ocean/haibao/2-haibao-07-dm-i/dm-p.jpg" alt="第二代海豹07DM-i">
+          <div class="hero-scrim"></div>
+          <div class="hero-content">
+            <h2 class="hero-title">第二代海豹07DM-i</h2>
+            <div class="hero-actions">
+              <a class="hero-btn hero-btn-glass" href="https://www.byd.com/cn/ocean-home" target="_blank" rel="noopener noreferrer">了解详情</a>
+              <button type="button" class="hero-btn hero-btn-glass" data-open-testdrive="第二代海豹07DM-i">预约试驾</button>
+              <a class="hero-btn hero-btn-solid" href="https://www.byd.com/cn/order-optional" target="_blank" rel="noopener noreferrer">立即订购</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="hero-slide" data-index="3" data-title="第三代秦PLUS DM-i">
+          <img class="hero-bg" src="https://www.byd.com/material/__CN/domestic-official/dynasty/product/qin/3-qin-plus-dm-i/kv/2880x1620-02.jpg" alt="第三代秦PLUS DM-i">
+          <div class="hero-scrim"></div>
+          <div class="hero-content">
+            <h2 class="hero-title">第三代秦PLUS DM-i</h2>
+            <div class="hero-actions">
+              <a class="hero-btn hero-btn-glass" href="https://www.byd.com/cn/dynasty-home" target="_blank" rel="noopener noreferrer">了解详情</a>
+              <button type="button" class="hero-btn hero-btn-glass" data-open-testdrive="第三代秦PLUS DM-i">预约试驾</button>
+              <a class="hero-btn hero-btn-solid" href="https://www.byd.com/cn/order-optional" target="_blank" rel="noopener noreferrer">立即订购</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="hero-slide" data-index="4" data-title="2027款海豹06EV">
+          <img class="hero-bg" src="https://www.byd.com/material/__CN/domestic-official/order-optional/ocean/haiou/2-haiou/2880x1620-1.jpg" alt="2027款海豹06EV">
+          <div class="hero-scrim"></div>
+          <div class="hero-content">
+            <h2 class="hero-title">2027款海豹06EV</h2>
+            <div class="hero-actions">
+              <a class="hero-btn hero-btn-glass" href="https://www.byd.com/cn/ocean-home" target="_blank" rel="noopener noreferrer">了解详情</a>
+              <button type="button" class="hero-btn hero-btn-glass" data-open-testdrive="2027款海豹06EV">预约试驾</button>
+              <a class="hero-btn hero-btn-solid" href="https://www.byd.com/cn/order-optional" target="_blank" rel="noopener noreferrer">立即订购</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="hero-slide" data-index="5" data-title="大汉EV">
+          <img class="hero-bg" src="https://www.byd.com/material/__CN/domestic-official/order-optional/dynasty/han/da-han-ev/2880x1620-1.jpg" alt="大汉EV">
+          <div class="hero-scrim"></div>
+          <div class="hero-content">
+            <h2 class="hero-title">大汉EV</h2>
+            <div class="hero-actions">
+              <a class="hero-btn hero-btn-glass" href="https://www.byd.com/cn/dynasty-home" target="_blank" rel="noopener noreferrer">了解详情</a>
+              <button type="button" class="hero-btn hero-btn-glass" data-open-testdrive="大汉EV">预约试驾</button>
+              <a class="hero-btn hero-btn-solid" href="https://www.byd.com/cn/order-optional" target="_blank" rel="noopener noreferrer">立即订购</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="hero-slide" data-index="6" data-title="比亚迪新品发布会">
+          <img class="hero-bg" src="https://www.byd.com/material/domestic-official/live-list/live-detail130/2880-kv-pc2.jpg" alt="比亚迪新品发布会">
+          <div class="hero-scrim"></div>
+          <div class="hero-content">
+            <h2 class="hero-title">比亚迪新品发布会</h2>
+            <div class="hero-actions">
+              <a class="hero-btn hero-btn-glass" href="https://www.byd.com/cn/live-list" target="_blank" rel="noopener noreferrer">了解详情</a>
+              <button type="button" class="hero-btn hero-btn-glass" data-open-testdrive="第二代海豹07EV">预约试驾</button>
+              <a class="hero-btn hero-btn-solid" href="https://www.byd.com/cn/order-optional" target="_blank" rel="noopener noreferrer">立即订购</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Hero Prev / Next Glass Arrows -->
+      <button type="button" class="hero-arrow hero-arrow-prev" id="heroPrev" aria-label="上一张">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <path d="M14.5 6.5L9 12l5.5 5.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+      <button type="button" class="hero-arrow hero-arrow-next" id="heroNext" aria-label="下一张">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <path d="M9.5 6.5L15 12l-5.5 5.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+
+      <!-- Bottom-Left Progress Line & 1 / 7 Counter -->
+      <div class="hero-indicator" aria-label="轮播进度">
+        <div class="hero-progress-track" id="heroProgressTrack" role="progressbar" aria-valuemin="1" aria-valuemax="7" aria-valuenow="1" title="点击切换幻灯片">
+          <div class="hero-progress-fill" id="heroProgressFill"></div>
+        </div>
+        <div class="hero-counter" id="heroCounter">1 / 7</div>
+      </div>
+    </section>
+
+    <!-- Section 2: 王朝 / 海洋 Dual-Brand Showcase -->
+    <section class="brands-section" aria-label="王朝与海洋品牌展示">
+      <div class="container">
+        <div class="brands-grid">
+          <a class="brand-card" href="https://www.byd.com/cn/dynasty-home" target="_blank" rel="noopener noreferrer">
+            <div class="brand-card-top">
+              <img class="brand-emblem" src="https://www.byd.com/material/domestic-official/sy-gaiban-260518/sy/wc.svg" alt="王朝">
+              <p class="brand-desc">国潮豪华 · 匠心传承</p>
+              <span class="brand-more">
+                <span>进入王朝网</span>
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3.5L10.5 8 6 12.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <div class="brand-car-stage">
+              <img class="brand-car-img" src="https://www.byd.com/material/__CN/domestic-official/sy-gaiban-260518/sy/wc-1117-1.png" alt="比亚迪王朝代表车型">
+            </div>
+          </a>
+
+          <a class="brand-card" href="https://www.byd.com/cn/ocean-home" target="_blank" rel="noopener noreferrer">
+            <div class="brand-card-top">
+              <img class="brand-emblem" src="https://www.byd.com/material/domestic-official/sy-gaiban-260518/sy/hy.svg" alt="海洋">
+              <p class="brand-desc">海洋美学 · 智趣随行</p>
+              <span class="brand-more">
+                <span>进入海洋网</span>
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3.5L10.5 8 6 12.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <div class="brand-car-stage">
+              <img class="brand-car-img" src="https://www.byd.com/material/__CN/domestic-official/sy-gaiban-260518/sy/sy-haishi-08-ev.png" alt="比亚迪海洋代表车型">
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: 直播回顾 -->
+    <section class="live-section" aria-label="直播回顾">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-heading-group">
+            <h2 class="section-title">直播回顾</h2>
+            <p class="section-subtitle">精彩时光 邀您共赏</p>
+          </div>
+          <div class="live-controls">
+            <a class="section-all-link" href="https://www.byd.com/cn/live-list" target="_blank" rel="noopener noreferrer">
+              <span>全部直播</span>
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3.5L10.5 8 6 12.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <div class="live-nav-btns">
+              <button type="button" class="circle-nav-btn" id="livePrevBtn" aria-label="查看上一组直播">
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12.5 5.5L8 10l4.5 4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button type="button" class="circle-nav-btn" id="liveNextBtn" aria-label="查看下一组直播">
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7.5 5.5L12 10l-4.5 4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="live-viewport">
+          <div class="live-track" id="liveTrack">
+            <a class="live-card" href="https://www.byd.com/cn/live-list" target="_blank" rel="noopener noreferrer">
+              <div class="live-thumb">
+                <img src="https://www.byd.com/material/__CN/domestic-official/live-list/live-detail163/1029x720.png" alt="海洋重磅旗舰MPV全球首发亮相">
+                <span class="live-badge">精彩回放</span>
+                <span class="live-play-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 6.5v11l9-5.5-9-5.5z"/></svg>
+                </span>
+              </div>
+              <div class="live-body">
+                <h3 class="live-card-title">海洋重磅旗舰MPV全球首发亮相</h3>
+                <div class="live-card-meta">2026-11-27 10:40:00</div>
+              </div>
+            </a>
+
+            <a class="live-card" href="https://www.byd.com/cn/live-list" target="_blank" rel="noopener noreferrer">
+              <div class="live-thumb">
+                <img src="https://www.byd.com/material/__CN/domestic-official/live-list/live-detail162/1123/1029x720.jpg" alt="不止迭代 更创时代——比亚迪第三代唐上市发布会">
+                <span class="live-badge">精彩回放</span>
+                <span class="live-play-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 6.5v11l9-5.5-9-5.5z"/></svg>
+                </span>
+              </div>
+              <div class="live-body">
+                <h3 class="live-card-title">不止迭代 更创时代——比亚迪第三代唐上市发布会</h3>
+                <div class="live-card-meta">上市发布会回放</div>
+              </div>
+            </a>
+
+            <a class="live-card" href="https://www.byd.com/cn/live-list" target="_blank" rel="noopener noreferrer">
+              <div class="live-thumb">
+                <img src="https://www.byd.com/material/__CN/domestic-official/live-list/live-detail161/1029x720.jpg" alt="比亚迪第二代海豹07上市发布会">
+                <span class="live-badge">精彩回放</span>
+                <span class="live-play-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 6.5v11l9-5.5-9-5.5z"/></svg>
+                </span>
+              </div>
+              <div class="live-body">
+                <h3 class="live-card-title">比亚迪第二代海豹07上市发布会</h3>
+                <div class="live-card-meta">上市发布会回放</div>
+              </div>
+            </a>
+
+            <a class="live-card" href="https://www.byd.com/cn/live-list" target="_blank" rel="noopener noreferrer">
+              <div class="live-thumb">
+                <img src="https://www.byd.com/material/__CN/domestic-official/live-list/live-detail160/1029x720.jpg" alt="第二代海鸥上市发布会">
+                <span class="live-badge">精彩回放</span>
+                <span class="live-play-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 6.5v11l9-5.5-9-5.5z"/></svg>
+                </span>
+              </div>
+              <div class="live-body">
+                <h3 class="live-card-title">第二代海鸥上市发布会</h3>
+                <div class="live-card-meta">上市发布会回放</div>
+              </div>
+            </a>
+
+            <a class="live-card" href="https://www.byd.com/cn/live-list" target="_blank" rel="noopener noreferrer">
+              <div class="live-thumb">
+                <img src="https://www.byd.com/material/__CN/domestic-official/live-list/live-detail159/1029x720.jpg" alt="千万王朝 千里大汉——大汉上市发布会">
+                <span class="live-badge">精彩回放</span>
+                <span class="live-play-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 6.5v11l9-5.5-9-5.5z"/></svg>
+                </span>
+              </div>
+              <div class="live-body">
+                <h3 class="live-card-title">千万王朝 千里大汉——大汉上市发布会</h3>
+                <div class="live-card-meta">上市发布会回放</div>
+              </div>
+            </a>
+
+            <a class="live-card" href="https://www.byd.com/cn/live-list" target="_blank" rel="noopener noreferrer">
+              <div class="live-thumb">
+                <img src="https://www.byd.com/material/__CN/domestic-official/live-list/live-detail158/1029%C3%97720.jpg" alt="阔境自从容 海狮08上市发布会">
+                <span class="live-badge">精彩回放</span>
+                <span class="live-play-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 6.5v11l9-5.5-9-5.5z"/></svg>
+                </span>
+              </div>
+              <div class="live-body">
+                <h3 class="live-card-title">阔境自从容 海狮08上市发布会</h3>
+                <div class="live-card-meta">上市发布会回放</div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: 品牌车友社群 -->
+    <section class="community-section" aria-label="品牌车友社群">
+      <div class="container">
+        <div class="community-list">
+          <article class="community-row">
+            <div class="community-text">
+              <h2 class="community-title">我迪朋友们</h2>
+              <p class="community-desc">出行即旅行，加入我们一起遇见最美的风景。</p>
+              <a class="community-link" href="https://www.byd.com/cn/brand-center/branded-videos-and-events" target="_blank" rel="noopener noreferrer">
+                <span>探索社群</span>
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3.5L10.5 8 6 12.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+            <div class="community-media">
+              <img src="https://www.byd.com/material/domestic-official/main-home/new/hantang-car-club.jpg" alt="我迪朋友们车友社群">
+            </div>
+          </article>
+
+          <article class="community-row">
+            <div class="community-text">
+              <h2 class="community-title">汉唐精英荟</h2>
+              <p class="community-desc">汇天下精英，传汉唐风华。</p>
+              <a class="community-link" href="https://www.byd.com/cn/dynasty-home" target="_blank" rel="noopener noreferrer">
+                <span>探索社群</span>
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3.5L10.5 8 6 12.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+            <div class="community-media">
+              <img src="https://www.byd.com/material/domestic-official/main-home/new/hantang-han-tang-club.jpg" alt="汉唐精英荟车友社群">
+            </div>
+          </article>
+
+          <article class="community-row">
+            <div class="community-text">
+              <h2 class="community-title">木兰荟</h2>
+              <p class="community-desc">比亚迪木兰荟致力于与每一位女性用户一同成长，让众多女性相聚于此，汇集思想及力量。</p>
+              <a class="community-link" href="https://www.byd.com/cn/brand-center/linking-and-eco-building" target="_blank" rel="noopener noreferrer">
+                <span>探索社群</span>
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3.5L10.5 8 6 12.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+            <div class="community-media">
+              <img src="https://www.byd.com/material/domestic-official/main-home/new/hantang-mulan.jpg" alt="比亚迪木兰荟女性车友社群">
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: 比亚迪 APP 展示区 -->
+    <section class="app-section" aria-label="下载比亚迪王朝/海洋APP">
+      <div class="container">
+        <div class="app-showcase">
+          <div class="app-phones">
+            <img class="app-phone app-phone-back" src="https://www.byd.com/material/domestic-official/sy-gaiban-260518/dibu/pp-3.png" alt="比亚迪王朝APP界面预览">
+            <img class="app-phone app-phone-front" src="https://www.byd.com/material/domestic-official/sy-gaiban-260518/dibu/byd-3.png" alt="比亚迪海洋APP界面预览">
+          </div>
+
+          <div class="app-info">
+            <h2 class="app-title">下载比亚迪王朝/海洋APP</h2>
+            <p class="app-desc">远程智控爱车、在线选配订购、专属车友社区与一站式维保服务，尽在掌中。</p>
+            <div class="app-qr-block">
+              <div class="app-qr-frame">
+                <img src="https://www.byd.com/material/domestic-official/main-home/new/byd-erweima.png" alt="扫码下载比亚迪王朝/海洋APP">
+              </div>
+              <div class="app-qr-caption">
+                <strong>扫码立即下载</strong>
+                <span>支持 iOS / Android / HarmonyOS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Section 6: 深色官方页脚 -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="footer-logo" href="#top" aria-label="返回比亚迪首页">
+          <img src="https://www.byd.com/material/domestic-official/footer/footer-logo-white.png" alt="BYD 比亚迪">
+        </a>
+        <div class="footer-hotline">
+          <span class="hotline-label">全国服务热线</span>
+          <span class="hotline-num">400-830-3666</span>
+        </div>
+      </div>
+
+      <div class="footer-columns">
+        <div class="footer-col">
+          <a href="https://www.byd.com/cn/find-store?type=dynasty" target="_blank" rel="noopener noreferrer">王朝门店查询</a>
+          <a href="https://www.byd.com/cn/find-store?type=ocean" target="_blank" rel="noopener noreferrer">海洋门店查询</a>
+          <a href="https://www.byd.com/cn/corporate-sales" target="_blank" rel="noopener noreferrer">比亚迪对公</a>
+          <a href="https://www.byd.com/cn/service-support" target="_blank" rel="noopener noreferrer">下载用户手册</a>
+        </div>
+
+        <div class="footer-col">
+          <a href="https://www.byd.com/cn/order-optional" target="_blank" rel="noopener noreferrer">订购流程</a>
+          <a href="https://www.byd.com/cn/buyer-notice" target="_blank" rel="noopener noreferrer">买家须知</a>
+          <a href="https://www.byd.com/cn/transaction-terms" target="_blank" rel="noopener noreferrer">交易条款</a>
+          <a href="https://www.byd.com/cn/live-list" target="_blank" rel="noopener noreferrer">线上活动</a>
+        </div>
+
+        <div class="footer-col">
+          <a href="https://job.byd.com" target="_blank" rel="noopener noreferrer">加入比亚迪</a>
+          <a href="https://www.byd.com/cn/dealer-join" target="_blank" rel="noopener noreferrer">经销商加盟</a>
+          <a href="https://www.byd.com/cn/corporate-sales" target="_blank" rel="noopener noreferrer">大客户服务</a>
+          <a href="https://www.byd.com/cn/privacy-policy" target="_blank" rel="noopener noreferrer">隐私及数据保护</a>
+        </div>
+
+        <div class="footer-col">
+          <a href="https://www.bydglobal.com/cn/index.html" target="_blank" rel="noopener noreferrer">集团官网</a>
+          <a href="https://www.tengshiauto.com" target="_blank" rel="noopener noreferrer">腾势汽车</a>
+          <a href="https://www.yangwangauto.com" target="_blank" rel="noopener noreferrer">仰望汽车</a>
+          <a href="https://www.fangchengbao.com" target="_blank" rel="noopener noreferrer">方程豹汽车</a>
+          <a href="https://www.byd.com/cn/commercial-vehicle" target="_blank" rel="noopener noreferrer">比亚迪商用车</a>
+        </div>
+
+        <div class="footer-col">
+          <a href="https://www.bydafc.com" target="_blank" rel="noopener noreferrer">比亚迪汽金网站</a>
+          <a href="https://www.byd.com/cn/financial-leasing" target="_blank" rel="noopener noreferrer">比亚迪融资租赁</a>
+          <a href="https://open.byd.com" target="_blank" rel="noopener noreferrer">生态开放平台</a>
+          <a href="https://www.byd.com/cn/charging-station" target="_blank" rel="noopener noreferrer">充电桩查询</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-legal">
+          <span>版权所有©比亚迪股份有限公司</span>
+          <span class="legal-sep">|</span>
+          <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">粤ICP备10216027号</a>
+          <span class="legal-sep">|</span>
+          <a href="https://www.byd.com/cn/business-license" target="_blank" rel="noopener noreferrer">营业执照</a>
+          <span class="legal-sep">|</span>
+          <a href="https://www.byd.com/cn/privacy-policy" target="_blank" rel="noopener noreferrer">隐私政策</a>
+          <span class="legal-sep">|</span>
+          <a href="https://src.byd.com" target="_blank" rel="noopener noreferrer">漏洞安全响应中心</a>
+          <span class="legal-sep">|</span>
+          <a href="https://www.byd.com/cn/battery-recycling" target="_blank" rel="noopener noreferrer">动力电池回收点</a>
+          <span class="legal-sep">|</span>
+          <a href="https://www.byd.com/cn/contact-us" target="_blank" rel="noopener noreferrer">联系我们</a>
+        </div>
+
+        <button type="button" class="back-top-btn" id="backToTopBtn" aria-label="回到顶部">
+          <span>回到顶部</span>
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 12.5V3.5M4 7.5L8 3.5l4 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Bottom-Right Customer Service Button -->
+  <div class="service-float" id="serviceFloat">
+    <div class="service-popover" id="servicePopover" hidden>
+      <div class="service-popover-header">比亚迪客户服务中心</div>
+      <div class="service-popover-row">
+        <span class="service-row-label">服务热线</span>
+        <strong>400-830-3666</strong>
+      </div>
+      <a class="service-popover-link" href="https://www.byd.com/cn/service-support" target="_blank" rel="noopener noreferrer">在线客服与服务支持</a>
+      <a class="service-popover-link" href="https://www.byd.com/cn/find-store" target="_blank" rel="noopener noreferrer">查询附近王朝 / 海洋门店</a>
+      <button type="button" class="service-popover-cta" data-open-testdrive="第二代海豹07EV">快速预约试驾</button>
+    </div>
+    <button type="button" class="service-fab" id="serviceFab" aria-label="在线客服" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <path d="M4.5 13v-1a7.5 7.5 0 0 1 15 0v1" stroke-linecap="round"/>
+        <rect x="3" y="12.5" width="3.5" height="6" rx="1.75"/>
+        <rect x="17.5" y="12.5" width="3.5" height="6" rx="1.75"/>
+        <path d="M18.5 18.5c0 1.4-1.2 2.2-3 2.2h-2" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Search Overlay -->
+  <div class="overlay-backdrop" id="searchOverlay" hidden>
+    <div class="search-panel" role="dialog" aria-modal="true" aria-label="搜索车型与服务">
+      <div class="search-panel-inner">
+        <div class="search-bar-row">
+          <svg class="search-bar-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="9" cy="9" r="5.5"/><path d="M13.2 13.2L17 17" stroke-linecap="round"/></svg>
+          <input type="text" class="search-input" id="searchInput" placeholder="搜索车型、发布会直播、赛车场或品牌资讯..." autocomplete="off">
+          <button type="button" class="overlay-close-btn" id="closeSearchBtn" aria-label="关闭搜索">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 5l10 10M15 5L5 15" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+
+        <div class="search-tags">
+          <span class="search-tags-label">热门搜索：</span>
+          <button type="button" class="search-chip" data-search-term="海豹07EV">第二代海豹07EV</button>
+          <button type="button" class="search-chip" data-search-term="唐EV">第三代唐EV</button>
+          <button type="button" class="search-chip" data-search-term="大汉EV">大汉EV</button>
+          <button type="button" class="search-chip" data-search-term="秦PLUS">第三代秦PLUS DM-i</button>
+          <button type="button" class="search-chip" data-search-term="赛车场">比亚迪赛车场</button>
+        </div>
+
+        <div class="search-results" id="searchResults"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 预约试驾 Modal -->
+  <div class="modal-backdrop" id="testDriveModal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="testDriveTitle">
+      <div class="modal-header">
+        <div>
+          <h3 class="modal-title" id="testDriveTitle">预约试驾</h3>
+          <p class="modal-subtitle">填写您的意向车型与联系方式，专属顾问将尽快与您确认试驾时间</p>
+        </div>
+        <button type="button" class="overlay-close-btn" id="closeTestDriveBtn" aria-label="关闭预约试驾弹窗">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 5l10 10M15 5L5 15" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+
+      <form class="modal-form" id="testDriveForm">
+        <div class="form-group">
+          <label for="tdModel">意向车型</label>
+          <select id="tdModel" name="model" required>
+            <option value="第二代海豹07EV">第二代海豹07EV（海洋网）</option>
+            <option value="第三代唐EV">第三代唐EV（王朝网）</option>
+            <option value="第二代海豹07DM-i">第二代海豹07DM-i（海洋网）</option>
+            <option value="第三代秦PLUS DM-i">第三代秦PLUS DM-i（王朝网）</option>
+            <option value="2027款海豹06EV">2027款海豹06EV（海洋网）</option>
+            <option value="大汉EV">大汉EV（王朝网）</option>
+            <option value="海狮08">海狮08（海洋网）</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="tdCity">所在城市</label>
+            <select id="tdCity" name="city" required>
+              <option value="深圳市">深圳市</option>
+              <option value="北京市">北京市</option>
+              <option value="上海市">上海市</option>
+              <option value="广州市">广州市</option>
+              <option value="杭州市">杭州市</option>
+              <option value="成都市">成都市</option>
+              <option value="郑州市">郑州市</option>
+              <option value="合肥市">合肥市</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="tdName">您的姓名</label>
+            <input type="text" id="tdName" name="name" placeholder="请输入姓名" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="tdPhone">手机号码</label>
+          <input type="tel" id="tdPhone" name="phone" placeholder="请输入11位手机号码" pattern="^1[3-9]\d{9}$" required>
+        </div>
+
+        <div class="modal-actions">
+          <button type="submit" class="modal-submit-btn">立即提交预约</button>
+          <a class="modal-official-link" href="https://www.byd.com/cn/test-driver" target="_blank" rel="noopener noreferrer">前往比亚迪官网预约页</a>
+        </div>
+      </form>
+
+      <div class="modal-success" id="testDriveSuccess" hidden>
+        <div class="success-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.5l4.5 4.5L19 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h4>试驾预约已提交</h4>
+        <p id="testDriveSuccessText">我们已收到您的预约申请，门店顾问将在工作时间内与您联系。</p>
+        <div class="modal-actions">
+          <button type="button" class="modal-submit-btn" id="resetTestDriveBtn">完成并返回</button>
+          <a class="modal-official-link" href="https://www.byd.com/cn/test-driver" target="_blank" rel="noopener noreferrer">访问官方试驾页面</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
