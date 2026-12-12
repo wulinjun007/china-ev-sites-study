@@ -16,6 +16,7 @@ const read = (name) => JSON.parse(fs.readFileSync(path.join(ROOT, "data", name),
 const brandsDoc = read("brands.json");
 const projectsDoc = read("projects.json");
 const globalDoc = read("global.json");
+const specsDoc = read("specs.json");
 const heroes = read("hero.json");
 
 const globalSites = (slug) =>
@@ -52,6 +53,49 @@ const STATUS = {
   building: { label: "复刻制作中", cls: "pill--gray" },
   limited: { label: "仅本地预览", cls: "pill--gray" },
 };
+
+/* ---------- design specs ---------- */
+const specBrand = (slug) => brands.find((b) => b.slug === slug);
+const heroText = (b) =>
+  b.hero.type === "carousel" ? "轮播" + (b.hero.slides ? " · " + b.hero.slides + " 张" : "")
+  : b.hero.type === "video" ? "视频" : "单图";
+const cssBlock = (vars) =>
+  ":root {\n" + Object.entries(vars).map(([k, v]) => "  --" + k + ": " + v + ";").join("\n") + "\n}";
+const specList = specsDoc.brands.filter((s) => s.tokens);
+const specMissing = specsDoc.brands.filter((s) => !s.tokens);
+const specCss = Object.fromEntries(specList.map((s) => [s.slug, { name: s.name, css: cssBlock(s.tokens.variables) }]));
+
+const specCards = specList
+  .map((s) => {
+    const b = specBrand(s.slug) || {};
+    const t = s.tokens;
+    const swatches = t.colors
+      .map(
+        (c) =>
+          `<button type="button" class="spec-swatch" data-copy="${esc(c.value)}" title="--${esc(c.name)} · 点击复制"><i style="--sw:${esc(c.value)}"></i><span>${esc(c.value)}</span></button>`
+      )
+      .join("");
+    const grid = [t.gutter ? "边距 " + t.gutter : "", t.container ? "容器 " + t.container : ""].filter(Boolean).join(" · ") || "—";
+    return `<article class="spec-card">
+        <div class="spec-head"><h3 class="spec-name">${esc(s.name)}<small>${esc(s.en)}</small></h3><span class="pill pill--gray">${Object.keys(t.variables).length} 个变量</span></div>
+        <p class="spec-feel">${esc(s.feel)}</p>
+        <div class="spec-swatches">${swatches || '<span class="spec-empty">样式表中没有独立颜色变量</span>'}</div>
+        <dl class="spec-meta">
+          <div><dt>字体</dt><dd title="${esc(t.font)}">${esc(t.font || "—")}</dd></div>
+          <div><dt>页头</dt><dd>${esc(t.header || "—")}</dd></div>
+          <div><dt>圆角</dt><dd>${esc(t.radii.join(" · ") || "—")}</dd></div>
+          <div><dt>字号</dt><dd title="${esc(t.sizes.join(" / "))}">${esc(t.sizes.join(" / ") || "—")}</dd></div>
+          <div><dt>栅格</dt><dd title="${esc(grid)}">${esc(grid)}</dd></div>
+          <div><dt>首屏</dt><dd>${esc(b.hero ? heroText(b) : "—")}</dd></div>
+        </dl>
+        <div class="spec-card-actions"><button type="button" class="spec-copy" data-spec="${s.slug}">复制 CSS 变量</button><a class="spec-link" href="#brand-${s.slug}">查看档案${chevron}</a></div>
+      </article>`;
+  })
+  .join("\n      ");
+
+const specMissingText = specMissing.length
+  ? "尚未提取：" + specMissing.map((s) => s.name).join("、") + "（复刻未完成，样式表还未落地）。"
+  : "";
 
 /* ---------- brand grid ---------- */
 const groups = [...new Set(brands.map((b) => b.group))];
@@ -154,6 +198,7 @@ const statusRows = brands
 const NAV = [
   ["brands", "品牌"],
   ["patterns", "设计档案"],
+  ["specs", "规范"],
   ["projects", "GitHub 项目"],
   ["global", "全球参考"],
   ["about", "关于"],
@@ -258,6 +303,21 @@ const index = `<!DOCTYPE html>
       </div>
     </section>
 
+    <section class="section" id="specs">
+      <div class="section-head">
+        <h2>把规范拿出来用。</h2>
+        <p class="section-sub">从 ${specList.length} 个复刻站的样式表里机械提取的设计 token——颜色、字体、字号、圆角、页头高度与栅格，每张卡附一句设计感受。点任意色值复制，点「复制 CSS 变量」把整组变量拿去用。</p>
+        <div class="spec-actions-bar">
+          <button type="button" class="btn" id="copyAllSpecs">复制全部 CSS</button>
+          <a class="btn btn--ghost" href="data/specs.json" download="ev-sites-specs.json">下载 specs.json${arrow}</a>
+        </div>
+      </div>
+      <div class="spec-grid">
+      ${specCards}
+      </div>
+      <p class="footnote">${esc(specMissingText)} 提取方式：读取各站的 <code>style.css</code>，取 <code>:root</code> 自定义属性、实际使用的字号与圆角、页头高度和页边距；设计感受为本站撰写的观察，不是官网文案。</p>
+    </section>
+
     <section class="section" id="projects">
       <div class="section-head">
         <h2>带源码的参考库。</h2>
@@ -337,6 +397,8 @@ const index = `<!DOCTYPE html>
     <p class="footer-legal"><span>Copyright © 2026 wulinjun007</span><a href="#top">回到顶部</a></p>
   </footer>
 
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
   <div class="sheet" id="brandSheet" hidden>
     <div class="sheet-backdrop" data-close></div>
     <div class="sheet-dialog" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
@@ -347,6 +409,7 @@ const index = `<!DOCTYPE html>
     </div>
   </div>
 
+  <script type="application/json" id="spec-data">${JSON.stringify(specCss).replace(/</g, "\\u003c")}</script>
   <script type="application/json" id="brand-data">${JSON.stringify(brands).replace(/</g, "\\u003c")}</script>
   <script src="assets/app.js" defer></script>
 </body>

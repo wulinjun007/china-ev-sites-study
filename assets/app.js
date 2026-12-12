@@ -12,6 +12,14 @@
     String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+  // design tokens embedded by tools/build.mjs (keyed by brand slug)
+  let specCss = {};
+  try {
+    specCss = JSON.parse(document.getElementById("spec-data").textContent);
+  } catch (e) {
+    specCss = {};
+  }
+
   /* ---------- global nav: burger + scroll spy ---------- */
   const nav = $(".globalnav");
   const burger = $("#navBurger");
@@ -220,7 +228,7 @@
             true
           )}
         </div>
-        <p class="sheet-note">复刻说明：${esc(b.replica.note)} 档案字段抓取于官网，为页面快照；配色取自官网样式表中的颜色变量。</p>
+        <p class="sheet-note">复刻说明：${esc(b.replica.note)} 档案字段抓取于官网，为页面快照；配色取自官网样式表中的颜色变量。${specCss[b.slug] ? '<br><a href="#specs" class="sheet-spec-link">在「规范」区复制这个品牌的 CSS 变量 →</a>' : ""}</p>
       </div>`;
   }
 
@@ -329,4 +337,53 @@
       projects.forEach((p) => (p.hidden = cat !== "all" && p.dataset.category !== cat));
     })
   );
+  /* ---------- design specs: copy swatches / variables ---------- */
+  const toastEl = document.getElementById("toast");
+  let toastTimer = null;
+  function showToast(msg) {
+    if (!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add("is-show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toastEl.classList.remove("is-show"), 1800);
+  }
+  async function copyText(text, okMsg) {
+    try {
+      await navigator.clipboard.writeText(text);
+      showToast(okMsg);
+    } catch (e) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        showToast(okMsg);
+      } catch (err) {
+        showToast("复制失败，请手动选择");
+      }
+      ta.remove();
+    }
+  }
+  document.querySelectorAll(".spec-swatch").forEach((btn) =>
+    btn.addEventListener("click", () => copyText(btn.dataset.copy, "已复制色值 " + btn.dataset.copy))
+  );
+  document.querySelectorAll(".spec-copy").forEach((btn) =>
+    btn.addEventListener("click", () => {
+      const item = specCss[btn.dataset.spec];
+      if (item) copyText(item.css, "已复制「" + item.name + "」的 CSS 变量");
+    })
+  );
+  const copyAll = document.getElementById("copyAllSpecs");
+  if (copyAll) {
+    copyAll.addEventListener("click", () => {
+      const all = Object.keys(specCss)
+        .map((k) => "/* " + specCss[k].name + " */\n" + specCss[k].css)
+        .join("\n\n");
+      copyText(all, "已复制 " + Object.keys(specCss).length + " 个品牌的 CSS 变量");
+    });
+  }
 })();

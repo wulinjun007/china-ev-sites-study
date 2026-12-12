@@ -1,0 +1,928 @@
+{
+ "note": "设计 token 由各复刻站样式表机械提取（CSS 自定义属性、实际使用的字号/圆角、页头高度、栅格）；设计感受为本站撰写的观察，非官网文案。未完成复刻的品牌暂无 token。",
+ "fetched": "2026-12-13",
+ "source": "../sites/<slug>/style.css（复刻站样式表）",
+ "brands": [
+  {
+   "slug": "byd",
+   "name": "比亚迪",
+   "en": "BYD",
+   "group": "比亚迪系",
+   "feel": "明亮通透的蓝白科技感：大面积天光产品图配轻量导航，信息密度高但节奏稳。",
+   "status": "live",
+   "tokens": {
+    "colors": [
+     {
+      "name": "color-ink",
+      "value": "#111318"
+     },
+     {
+      "name": "color-ink-secondary",
+      "value": "#5c6370"
+     },
+     {
+      "name": "color-ink-muted",
+      "value": "#848c99"
+     },
+     {
+      "name": "color-surface",
+      "value": "#ffffff"
+     },
+     {
+      "name": "color-surface-soft",
+      "value": "#f5f6f8"
+     },
+     {
+      "name": "color-surface-subtle",
+      "value": "#eef0f4"
+     }
+    ],
+    "font": "\"PingFang SC\", \"Microsoft YaHei\", \"Hiragino Sans GB\", Arial, sans-serif",
+    "header": "68px",
+    "gutter": "clamp(28px, 4.4vw, 64px)",
+    "container": "1320px",
+    "radii": [
+     "4px",
+     "50%",
+     "3px"
+    ],
+    "sizes": [
+     "13.5px",
+     "14px",
+     "13px",
+     "16px",
+     "14.5px"
+    ],
+    "variables": {
+     "font-sans": "\"PingFang SC\", \"Microsoft YaHei\", \"Hiragino Sans GB\", Arial, sans-serif",
+     "color-ink": "#111318",
+     "color-ink-secondary": "#5c6370",
+     "color-ink-muted": "#848c99",
+     "color-surface": "#ffffff",
+     "color-surface-soft": "#f5f6f8",
+     "color-surface-subtle": "#eef0f4",
+     "color-footer-bg": "#111318",
+     "color-border": "rgba(17, 19, 24, 0.08)",
+     "header-height": "68px",
+     "gutter-x": "clamp(28px, 4.4vw, 64px)",
+     "container-max": "1320px",
+     "ease-out-expo": "cubic-bezier(0.22, 1, 0.36, 1)",
+     "slide-duration": "6000ms"
+    }
+   }
+  },
+  {
+   "slug": "tesla",
+   "name": "特斯拉",
+   "en": "Tesla",
+   "group": "特斯拉",
+   "feel": "极简到近乎克制——黑白灰、几乎不写卖点，让车与影像自己说话。",
+   "status": "live",
+   "tokens": {
+    "colors": [
+     {
+      "name": "body",
+      "value": "#393c41"
+     },
+     {
+      "name": "muted",
+      "value": "#5c5e62"
+     },
+     {
+      "name": "blue",
+      "value": "#3e6ae1"
+     },
+     {
+      "name": "card",
+      "value": "#f4f4f4"
+     }
+    ],
+    "font": "\"Universal Sans Text\", \"PingFang SC\", \"Microsoft YaHei\", -apple-system, BlinkMacSystemFont",
+    "header": "56px",
+    "gutter": "48px",
+    "container": "",
+    "radii": [
+     "4px",
+     "8px",
+     "50%"
+    ],
+    "sizes": [
+     "14px",
+     "20px",
+     "34px",
+     "16px",
+     "56px"
+    ],
+    "variables": {
+     "dark": "#171a20",
+     "body": "#393c41",
+     "muted": "#5c5e62",
+     "blue": "#3e6ae1",
+     "line": "#d0d1d2",
+     "card": "#f4f4f4",
+     "header-h": "56px",
+     "page-x": "48px"
+    }
+   }
+  },
+  {
+   "slug": "aito",
+   "name": "问界",
+   "en": "AITO",
+   "group": "鸿蒙智行",
+   "feel": "华为式的秩序感：克制的黑白、统一栅格，车型区块像一份产品说明书。",
+   "status": "live",
+   "tokens": {
+    "colors": [
+     {
+      "name": "color-ink",
+      "value": "#1a1a1a"
+     },
+     {
+      "name": "color-muted",
+      "value": "rgba(0, 0, 0, 0.52)"
+     },
+     {
+      "name": "color-surface",
+      "value": "#f4f5f6"
+     }
+    ],
+    "font": "'HarmonyOS Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue",
+    "header": "64px",
+    "gutter": "40px",
+    "container": "",
+    "radii": [
+     "12px",
+     "2px"
+    ],
+    "sizes": [
+     "12px",
+     "16px",
+     "13px",
+     "15px",
+     "14px"
+    ],
+    "variables": {
+     "color-black": "#000000",
+     "color-white": "#ffffff",
+     "color-ink": "#1a1a1a",
+     "color-muted": "rgba(0, 0, 0, 0.52)",
+     "color-border": "#e5e5e5",
+     "color-surface": "#f4f5f6",
+     "gutter": "40px",
+     "header-height": "64px",
+     "ease-aito": "cubic-bezier(0.4, 0, 0.2, 1)",
+     "ease-underline": "cubic-bezier(0.165, 0.84, 0.44, 1)"
+    }
+   }
+  },
+  {
+   "slug": "xiaomiev",
+   "name": "小米汽车",
+   "en": "Xiaomi EV",
+   "group": "小米集团",
+   "feel": "高饱和主视觉配大字报排版，深色首屏先把性能和情绪推到你面前。",
+   "status": "building",
+   "tokens": null
+  },
+  {
+   "slug": "lixiang",
+   "name": "理想汽车",
+   "en": "Li Auto",
+   "group": "造车新势力",
+   "feel": "家庭叙事驱动的暖调摄影，横滑车型墙把「家」排在参数之前。",
+   "status": "live",
+   "tokens": {
+    "colors": [
+     {
+      "name": "color-ink",
+      "value": "#191919"
+     },
+     {
+      "name": "color-muted",
+      "value": "#666666"
+     },
+     {
+      "name": "color-subtle",
+      "value": "#999999"
+     },
+     {
+      "name": "color-surface",
+      "value": "#f5f5f5"
+     },
+     {
+      "name": "color-footer-bg",
+      "value": "#141414"
+     },
+     {
+      "name": "color-footer-meta",
+      "value": "#8c8985"
+     }
+    ],
+    "font": "\"PingFang SC\", \"SF Pro SC\", \"SF Pro Display\", \"Helvetica Neue\", \"Microsoft YaHei\", \"Segoe ",
+    "header": "54px",
+    "gutter": "",
+    "container": "1110px",
+    "radii": [
+     "6px",
+     "8px",
+     "50%"
+    ],
+    "sizes": [
+     "12px",
+     "12.5px",
+     "13px",
+     "11px",
+     "11.5px"
+    ],
+    "variables": {
+     "color-white": "#ffffff",
+     "color-ink": "#191919",
+     "color-muted": "#666666",
+     "color-subtle": "#999999",
+     "color-surface": "#f5f5f5",
+     "color-surface-hover": "#eceef0",
+     "color-footer-bg": "#141414",
+     "color-footer-meta": "#8c8985",
+     "color-accent": "#002d28",
+     "ease-luxury": "cubic-bezier(0.22, 1, 0.36, 1)",
+     "header-height": "54px",
+     "container-width": "1110px"
+    }
+   }
+  },
+  {
+   "slug": "leapmotor",
+   "name": "零跑汽车",
+   "en": "Leapmotor",
+   "group": "造车新势力",
+   "feel": "深色视频开场加荧光点缀，想把性价比讲出科技感。",
+   "status": "live",
+   "tokens": {
+    "colors": [
+     {
+      "name": "ink",
+      "value": "#333"
+     },
+     {
+      "name": "paper",
+      "value": "#fff"
+     },
+     {
+      "name": "night",
+      "value": "#0b0d10"
+     },
+     {
+      "name": "glass",
+      "value": "rgba(10, 12, 16, 0.86)"
+     }
+    ],
+    "font": "Arial / PingFang SC",
+    "header": "",
+    "gutter": "63px",
+    "container": "",
+    "radii": [
+     "10px",
+     "5px",
+     "50%"
+    ],
+    "sizes": [
+     "14px",
+     "12.6px",
+     "12px",
+     "20px",
+     "16px"
+    ],
+    "variables": {
+     "font": "Arial, \"PingFang SC\", \"Microsoft YaHei\", -apple-system, \"Segoe UI\", sans-serif",
+     "ink": "#333",
+     "paper": "#fff",
+     "night": "#0b0d10",
+     "glass": "rgba(10, 12, 16, 0.86)",
+     "hairline": "rgba(255, 255, 255, 0.6)",
+     "gutter": "63px",
+     "ease-out": "cubic-bezier(0.22, 1, 0.36, 1)",
+     "ease-slide": "cubic-bezier(0.77, 0, 0.18, 1)"
+    }
+   }
+  },
+  {
+   "slug": "nio",
+   "name": "蔚来",
+   "en": "NIO",
+   "group": "造车新势力",
+   "feel": "影院式暗场与定制字体，留白多、文字少，强调品牌气质而非配置罗列。",
+   "status": "live",
+   "tokens": {
+    "colors": [
+     {
+      "name": "ink",
+      "value": "#000"
+     },
+     {
+      "name": "ink-soft",
+      "value": "#111"
+     },
+     {
+      "name": "navy",
+      "value": "#000f16"
+     },
+     {
+      "name": "grey-sub",
+      "value": "#8e8e8e"
+     },
+     {
+      "name": "grey-text",
+      "value": "#7d7d7d"
+     },
+     {
+      "name": "grey-foot",
+      "value": "#5a5a5a"
+     }
+    ],
+    "font": "BlueSkyStandard, \"Helvetica Neue\", Helvetica, Arial, \"PingFang SC\", \"Hiragino Sans GB\", \"M",
+    "header": "62px",
+    "gutter": "",
+    "container": "",
+    "radii": [],
+    "sizes": [
+     "12px",
+     "14px",
+     "28px",
+     "13px",
+     "16px"
+    ],
+    "variables": {
+     "ink": "#000",
+     "ink-soft": "#111",
+     "navy": "#000f16",
+     "grey-sub": "#8e8e8e",
+     "grey-text": "#7d7d7d",
+     "grey-foot": "#5a5a5a",
+     "grey-note": "#939799",
+     "width": "1280px",
+     "header-h": "62px",
+     "ease": "cubic-bezier(.22, .61, .36, 1)"
+    }
+   }
+  },
+  {
+   "slug": "xiaopeng",
+   "name": "小鹏汽车",
+   "en": "XPENG",
+   "group": "造车新势力",
+   "feel": "年轻化的荧光绿与卡片堆叠，信息流式首页，浏览节奏快。",
+   "status": "building",
+   "tokens": {
+    "colors": [
+     {
+      "name": "text-muted",
+      "value": "rgba(0, 0, 0, 0.6)"
+     },
+     {
+      "name": "text-subtle",
+      "value": "rgb(102, 102, 102)"
+     },
+     {
+      "name": "text-faint",
+      "value": "rgba(0, 0, 0, 0.3)"
+     },
+     {
+      "name": "accent-lime",
+      "value": "#97d700"
+     },
+     {
+      "name": "accent-sage",
+      "value": "rgb(131, 159, 95)"
+     },
+     {
+      "name": "bg-light",
+      "value": "#ffffff"
+     }
+    ],
+    "font": "system, -apple-system, \"system-ui\", \"PingFang SC\", \"Segoe UI\", \"Microsoft YaHei\", \"Hiragin",
+    "header": "60px",
+    "gutter": "",
+    "container": "1332px",
+    "radii": [
+     "50%",
+     "4px",
+     "999px"
+    ],
+    "sizes": [
+     "14px",
+     "13px",
+     "16px",
+     "12px",
+     "32px"
+    ],
+    "variables": {
+     "text-dark": "rgba(0, 0, 0, 0.9)",
+     "text-muted": "rgba(0, 0, 0, 0.6)",
+     "text-subtle": "rgb(102, 102, 102)",
+     "text-faint": "rgba(0, 0, 0, 0.3)",
+     "accent-lime": "#97d700",
+     "accent-sage": "rgb(131, 159, 95)",
+     "bg-light": "#ffffff",
+     "bg-surface": "#f7f8fa",
+     "bg-dark": "#0c0e12",
+     "header-h": "60px",
+     "container-w": "1332px",
+     "ease-xp": "cubic-bezier(0.22, 1, 0.36, 1)"
+    }
+   }
+  },
+  {
+   "slug": "galaxy",
+   "name": "吉利银河",
+   "en": "Geely Galaxy",
+   "group": "吉利系",
+   "feel": "森林与露营场景铺生活方式叙事，半透明导航、图文压满首屏。",
+   "status": "live",
+   "tokens": {
+    "colors": [
+     {
+      "name": "color-ink",
+      "value": "rgb(25, 25, 25)"
+     },
+     {
+      "name": "color-ink-slate",
+      "value": "rgb(43, 47, 54)"
+     },
+     {
+      "name": "color-ink-policy",
+      "value": "rgb(49, 49, 49)"
+     },
+     {
+      "name": "color-ink-body",
+      "value": "rgb(51, 51, 51)"
+     },
+     {
+      "name": "color-ink-footer",
+      "value": "rgb(16, 16, 16)"
+     },
+     {
+      "name": "color-muted",
+      "value": "#6e737b"
+     }
+    ],
+    "font": "\"HYQiHei-35S\", \"Microsoft YaHei\", \"PingFang SC\", 微软雅黑, sans-serif",
+    "header": "48px",
+    "gutter": "",
+    "container": "",
+    "radii": [
+     "3px",
+     "2px",
+     "50%"
+    ],
+    "sizes": [
+     "13.5px",
+     "12px",
+     "22.5px",
+     "13px",
+     "18.375px"
+    ],
+    "variables": {
+     "font-main": "\"HYQiHei-35S\", \"Microsoft YaHei\", \"PingFang SC\", 微软雅黑, sans-serif",
+     "color-white": "#ffffff",
+     "color-ink": "rgb(25, 25, 25)",
+     "color-ink-slate": "rgb(43, 47, 54)",
+     "color-ink-policy": "rgb(49, 49, 49)",
+     "color-ink-body": "rgb(51, 51, 51)",
+     "color-ink-footer": "rgb(16, 16, 16)",
+     "color-muted": "#6e737b",
+     "color-blue": "rgb(58, 127, 248)",
+     "header-h": "48px",
+     "ease-out": "cubic-bezier(0.22, 1, 0.36, 1)"
+    }
+   }
+  },
+  {
+   "slug": "deepal",
+   "name": "深蓝汽车",
+   "en": "DEEPAL",
+   "group": "长安系",
+   "feel": "深色底配高对比产品图，车系轮播像发布会舞台的追光。",
+   "status": "live",
+   "tokens": {
+    "colors": [
+     {
+      "name": "color-dark-text",
+      "value": "rgb(51, 51, 51)"
+     },
+     {
+      "name": "color-muted-date",
+      "value": "rgb(113, 113, 113)"
+     },
+     {
+      "name": "color-footer-muted",
+      "value": "rgb(158, 158, 158)"
+     },
+     {
+      "name": "color-disclaimer",
+      "value": "rgb(202, 205, 213)"
+     },
+     {
+      "name": "color-footer-bg",
+      "value": "#141414"
+     },
+     {
+      "name": "color-app-bg",
+      "value": "#f5f6f8"
+     }
+    ],
+    "font": "\"SourceHanSans-370\", \"Source Han Sans SC\", \"Noto Sans SC\", \"PingFang SC\", \"Microsoft YaHei",
+    "header": "50px",
+    "gutter": "",
+    "container": "",
+    "radii": [
+     "2px"
+    ],
+    "sizes": [
+     "14px",
+     "12px",
+     "18px",
+     "13px",
+     "32px"
+    ],
+    "variables": {
+     "color-white": "#ffffff",
+     "color-dark-text": "rgb(51, 51, 51)",
+     "color-near-black": "rgb(17, 17, 17)",
+     "color-muted-date": "rgb(113, 113, 113)",
+     "color-footer-muted": "rgb(158, 158, 158)",
+     "color-disclaimer": "rgb(202, 205, 213)",
+     "color-footer-bg": "#141414",
+     "color-app-bg": "#f5f6f8",
+     "header-height": "50px",
+     "ease-out": "cubic-bezier(0.22, 1, 0.36, 1)"
+    }
+   }
+  },
+  {
+   "slug": "zeekr",
+   "name": "极氪",
+   "en": "ZEEKR",
+   "group": "吉利系",
+   "feel": "奶油底色与橙红点缀，产品图精修、排版偏杂志感。",
+   "status": "live",
+   "tokens": {
+    "colors": [
+     {
+      "name": "cream",
+      "value": "#fff4e2"
+     },
+     {
+      "name": "ink",
+      "value": "#000"
+     },
+     {
+      "name": "accent",
+      "value": "#ff5841"
+     },
+     {
+      "name": "link",
+      "value": "#2175f2"
+     }
+    ],
+    "font": "\"PingFang SC\", \"Microsoft YaHei\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-seri",
+    "header": "",
+    "gutter": "18px",
+    "container": "",
+    "radii": [
+     "50%",
+     "749px",
+     "75px"
+    ],
+    "sizes": [
+     "12px",
+     "15px",
+     "18px",
+     "36px",
+     "10.5px"
+    ],
+    "variables": {
+     "cream": "#fff4e2",
+     "ink": "#000",
+     "accent": "#ff5841",
+     "link": "#2175f2",
+     "line": "rgba(0, 0, 0, 0.15)",
+     "page-x": "18px"
+    }
+   }
+  },
+  {
+   "slug": "sgmw",
+   "name": "上汽通用五菱",
+   "en": "SGMW",
+   "group": "上汽系",
+   "feel": "白底务实、四宫格品牌矩阵，最接近传统企业官网的一版。",
+   "status": "limited",
+   "tokens": {
+    "colors": [
+     {
+      "name": "ink",
+      "value": "#212121"
+     },
+     {
+      "name": "muted",
+      "value": "#666666"
+     },
+     {
+      "name": "dim",
+      "value": "#999999"
+     }
+    ],
+    "font": "PingFangSC, \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+    "header": "",
+    "gutter": "150px",
+    "container": "",
+    "radii": [
+     "3px"
+    ],
+    "sizes": [
+     "12.75px",
+     "14.25px",
+     "30px",
+     "13.5px",
+     "11.25px"
+    ],
+    "variables": {
+     "ink": "#212121",
+     "muted": "#666666",
+     "dim": "#999999",
+     "page-x": "150px"
+    }
+   }
+  },
+  {
+   "slug": "changan",
+   "name": "长安汽车",
+   "en": "Changan",
+   "group": "长安系",
+   "feel": "全屏影像配橙色强调，面板式滚动像在翻一叠演示文稿。",
+   "status": "live",
+   "tokens": {
+    "colors": [
+     {
+      "name": "ink",
+      "value": "#3c4650"
+     },
+     {
+      "name": "accent",
+      "value": "#ee8e35"
+     },
+     {
+      "name": "muted",
+      "value": "#8e8e8e"
+     }
+    ],
+    "font": "changan, \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+    "header": "53px",
+    "gutter": "",
+    "container": "",
+    "radii": [
+     "7.5px"
+    ],
+    "sizes": [
+     "13.5px",
+     "27px",
+     "36px",
+     "15px",
+     "12px"
+    ],
+    "variables": {
+     "ink": "#3c4650",
+     "accent": "#ee8e35",
+     "muted": "#8e8e8e",
+     "header-h": "53px"
+    }
+   }
+  },
+  {
+   "slug": "fangchengbao",
+   "name": "方程豹",
+   "en": "FANGCHENGBAO",
+   "group": "比亚迪系",
+   "feel": "黑底硬派影像与金属字标，越野气质最重。",
+   "status": "live",
+   "tokens": {
+    "colors": [
+     {
+      "name": "ink",
+      "value": "#1a1d25"
+     },
+     {
+      "name": "muted",
+      "value": "#5c606a"
+     },
+     {
+      "name": "soft",
+      "value": "#a1a6af"
+     },
+     {
+      "name": "light",
+      "value": "#f4f5f7"
+     }
+    ],
+    "font": "-apple-system, \"system-ui\", \"Helvetica Neue\", Helvetica, \"Segoe UI\", Arial, Roboto, \"PingF",
+    "header": "",
+    "gutter": "180px",
+    "container": "",
+    "radii": [
+     "4px",
+     "2px",
+     "8px"
+    ],
+    "sizes": [
+     "12px",
+     "18px",
+     "10.5px",
+     "24px",
+     "48px"
+    ],
+    "variables": {
+     "ink": "#1a1d25",
+     "muted": "#5c606a",
+     "soft": "#a1a6af",
+     "dark": "#0a0a0b",
+     "light": "#f4f5f7",
+     "page-x": "180px"
+    }
+   }
+  },
+  {
+   "slug": "denza",
+   "name": "腾势",
+   "en": "DENZA",
+   "group": "比亚迪系",
+   "feel": "几乎只有一条品牌片与一段品牌宣言，极简到有仪式感。",
+   "status": "live",
+   "tokens": {
+    "colors": [
+     {
+      "name": "bg",
+      "value": "#111316"
+     },
+     {
+      "name": "ink",
+      "value": "#ffffff"
+     },
+     {
+      "name": "ink-mid",
+      "value": "rgba(255, 255, 255, 0.55)"
+     },
+     {
+      "name": "ink-dim",
+      "value": "rgba(255, 255, 255, 0.3)"
+     }
+    ],
+    "font": "\"HYQiHei\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", -apple-system, sans-serif",
+    "header": "",
+    "gutter": "",
+    "container": "",
+    "radii": [
+     "50%",
+     "6px",
+     "4px"
+    ],
+    "sizes": [
+     "14px",
+     "32px",
+     "16px",
+     "11px",
+     "13px"
+    ],
+    "variables": {
+     "bg": "#111316",
+     "ink": "#ffffff",
+     "ink-mid": "rgba(255, 255, 255, 0.55)",
+     "ink-dim": "rgba(255, 255, 255, 0.3)",
+     "border": "rgba(255, 255, 255, 0.45)"
+    }
+   }
+  },
+  {
+   "slug": "avatr",
+   "name": "阿维塔",
+   "en": "AVATR",
+   "group": "长安系",
+   "feel": "冷灰建筑场景加荧光绿细节点缀，克制的高级感。",
+   "status": "live",
+   "tokens": {
+    "colors": [
+     {
+      "name": "ink",
+      "value": "#181818"
+     },
+     {
+      "name": "body",
+      "value": "#333333"
+     },
+     {
+      "name": "muted",
+      "value": "#7e7e7e"
+     },
+     {
+      "name": "soft",
+      "value": "#bfbfbf"
+     },
+     {
+      "name": "lime",
+      "value": "#b4d719"
+     }
+    ],
+    "font": "\"AVATRFont-Regular\", \"PingFang SC\", \"Helvetica Neue\", \"Microsoft YaHei\", sans-serif",
+    "header": "64px",
+    "gutter": "",
+    "container": "",
+    "radii": [
+     "4px",
+     "50%",
+     "2px"
+    ],
+    "sizes": [
+     "14px",
+     "13px",
+     "16px",
+     "12px",
+     "44px"
+    ],
+    "variables": {
+     "ink": "#181818",
+     "body": "#333333",
+     "muted": "#7e7e7e",
+     "soft": "#bfbfbf",
+     "lime": "#b4d719",
+     "header-h": "64px"
+    }
+   }
+  },
+  {
+   "slug": "immotors",
+   "name": "智己汽车",
+   "en": "IM Motors",
+   "group": "上汽系",
+   "feel": "长滚动详情页，白底按章节叙事，结构像一本产品手册。",
+   "status": "live",
+   "tokens": {
+    "colors": [
+     {
+      "name": "ink",
+      "value": "#232934"
+     },
+     {
+      "name": "accent",
+      "value": "#e57349"
+     },
+     {
+      "name": "dot",
+      "value": "#a8abb3"
+     }
+    ],
+    "font": "\"PingFang SC\", \"Helvetica Neue\", Helvetica, Arial, \"Hiragino Sans GB\", \"Microsoft YaHei\", ",
+    "header": "60px",
+    "gutter": "64px",
+    "container": "",
+    "radii": [
+     "4px",
+     "50%",
+     "100px"
+    ],
+    "sizes": [
+     "12px",
+     "16px",
+     "14px",
+     "24px",
+     "18px"
+    ],
+    "variables": {
+     "ink": "#232934",
+     "line": "#4f545d",
+     "accent": "#e57349",
+     "dot": "#a8abb3",
+     "page-x": "64px",
+     "header-h": "60px"
+    }
+   }
+  },
+  {
+   "slug": "arcfox",
+   "name": "极狐",
+   "en": "ARCFOX",
+   "group": "北汽系",
+   "feel": "明亮的粉橙天空与白车，潮流感强，首屏直接把价格摆出来。",
+   "status": "building",
+   "tokens": null
+  },
+  {
+   "slug": "voyah",
+   "name": "岚图",
+   "en": "VOYAH",
+   "group": "东风系",
+   "feel": "雪山实景与代言人，暖调画面讲家庭与远方。",
+   "status": "building",
+   "tokens": null
+  }
+ ]
+}
